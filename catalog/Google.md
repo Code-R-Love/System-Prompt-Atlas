@@ -1,6 +1,6 @@
 # Google — artifact index
 
-105 source artifacts. [Complete catalog](README.md) · [Source and limits](../docs/SOURCES.md)
+108 source artifacts. [Complete catalog](README.md) · [Source and limits](../docs/SOURCES.md)
 
 Artifact kinds are path-based navigation labels, not independent verification of origin. `filenameDate` is a date found in a filename, not a verified capture or modification date.
 
@@ -111,3 +111,6 @@ Artifact kinds are path-based navigation labels, not independent verification of
 | [Google/skills/ui_component_sequence/SKILL.md](../archive/Google/skills/ui_component_sequence/SKILL.md) | skill | 2,198 B | `202e80883cd87073` |
 | [Google/skills/ui_component_timeline/SKILL.md](../archive/Google/skills/ui_component_timeline/SKILL.md) | skill | 1,418 B | `ed10314ada627b23` |
 | [Google/thinking-summarizer.md](../archive/Google/thinking-summarizer.md) | prompt-document | 1,127 B | `eff22ab9ffc697b7` |
+| [Sources/x1xhlol/Google/Antigravity/Fast Prompt.txt](../collections/x1xhlol/Google/Antigravity/Fast%20Prompt.txt) | prompt-document | 40,995 B | `239ea292b8422aca` |
+| [Sources/x1xhlol/Google/Antigravity/planning-mode.txt](../collections/x1xhlol/Google/Antigravity/planning-mode.txt) | prompt-document | 22,325 B | `9acb6ab6c0d11b56` |
+| [Sources/x1xhlol/Google/Gemini/AI Studio vibe-coder.txt](../collections/x1xhlol/Google/Gemini/AI%20Studio%20vibe-coder.txt) | prompt-document | 62,552 B | `d75ae737edba67ed` |

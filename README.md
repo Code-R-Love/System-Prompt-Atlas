@@ -1,11 +1,11 @@
 <p align="center"><img src="assets/banner.svg" alt="System Prompt Atlas — the instructions behind the interface" width="100%"></p>
 
-<p align="center"><strong>A complete source archive. A better way to explore it.</strong><br>System prompts, skills, tool instructions, and supporting files — organized for reading and research.</p>
+<p align="center"><strong>Public captures. Open-source prompt templates. One traceable catalog.</strong><br>Explore by product, source, provenance, or task — with exact files and preserved notices.</p>
 
 <p align="center">
   <a href="https://github.com/Code-R-Love/System-Prompt-Atlas/actions/workflows/ci.yml"><img src="https://github.com/Code-R-Love/System-Prompt-Atlas/actions/workflows/ci.yml/badge.svg" alt="Archive verification"></a>
-  <img src="https://img.shields.io/badge/artifacts-3,303-a6e3c2?style=flat-square&amp;labelColor=172a3a" alt="3,303 artifacts">
-  <img src="https://img.shields.io/badge/provider_groups-17-a6e3c2?style=flat-square&amp;labelColor=172a3a" alt="17 provider groups">
+  <img src="https://img.shields.io/badge/artifacts-3,502-a6e3c2?style=flat-square&amp;labelColor=172a3a" alt="3,502 artifacts">
+  <img src="https://img.shields.io/badge/provider_groups-56-a6e3c2?style=flat-square&amp;labelColor=172a3a" alt="56 provider groups">
   <img src="https://img.shields.io/badge/Python-3.11%2B-a6e3c2?style=flat-square&amp;labelColor=172a3a" alt="Python 3.11 or newer">
 </p>
 
@@ -13,7 +13,7 @@
 
 ## What is System Prompt Atlas?
 
-An independent repository maintained by **[Code-R-Love](https://github.com/Code-R-Love)** for exploring publicly collected AI instructions. It contains the complete file snapshot of **[asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks)** at a pinned commit, together with original indexing, discovery, comparison, and verification tools.
+An independent repository maintained by **[Code-R-Love](https://github.com/Code-R-Love)** for exploring AI instructions across **8 pinned repositories**. It preserves the complete snapshot of **[asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks)** and adds selected public captures from x1xhlol plus prompt files published by Codex, Cline, Aider, Goose, Continue, and Gemini CLI.
 
 The archive's collectors and contributors deserve credit for the source material. This project adds a research and navigation layer; it does not claim the inherited captures as original discoveries. Provider names and model labels follow the source collection and are not independently authenticated here.
 
@@ -21,13 +21,17 @@ The archive's collectors and contributors deserve credit for the source material
 
 | Included | Count | What this means |
 | --- | ---: | --- |
-| Complete source artifacts | **3,303** | Every Git blob in the pinned snapshot, including support files |
-| Provider groups | **17** | Upstream directory groups; Misc is a mixed collection |
-| Prompt documents | **616** | Text documents classified by path, not verified unique system prompts |
+| Total indexed artifacts | **3,502** | Complete primary snapshot plus selected additional files and notices |
+| Source repositories | **8** | Each pinned to a commit with per-file origin and license metadata |
+| Product/provider groups | **56** | Navigation groups mix products, companies, and Misc; not a company count |
+| Added source files | **199** | Includes required license notices; [all additions](catalog/NEW_SOURCES.md) |
+| Added prompt/template/tool files | **189** | Excludes license notices; includes runtime source fragments |
+| New distinct contents | **193** | New byte sequences beyond the primary snapshot after cross-source deduplication |
+| Prompt documents | **753** | Text documents classified by path, not verified unique system prompts |
 | Skill entry documents | **428** | Files named SKILL.md |
 | Tool documents | **29** | Tool-related text documents inferred from paths |
-| Distinct file contents | **3,103** | Unique byte sequences, not semantic prompt families |
-| Duplicate-content groups | **117** | 200 additional copies have identical content |
+| Distinct file contents | **3,296** | Unique byte sequences, not semantic prompt families |
+| Duplicate-content groups | **120** | 206 additional copies have identical content |
 
 Source commit: [`b805324127e6`](https://github.com/asgeirtj/system_prompts_leaks/tree/b805324127e6ba43fda2d1d39b4c8633d6ffe3dd) · committed **2026-12-27** · [Import and provenance record](sources/upstream.json).
 
@@ -42,33 +46,85 @@ Source commit: [`b805324127e6`](https://github.com/asgeirtj/system_prompts_leaks
 | Portable JSON, CSV, and JSONL | Use the archive in notebooks, scripts, or a local data pipeline | [JSON](catalog/index.json) · [CSV](catalog/index.csv) |
 | Source identity checks | Check every file against the pinned Git blob and generated indexes | `python atlas.py verify` |
 | Duplicate detection | Avoid counting identical files as independent examples | [Duplicate groups](catalog/duplicates.json) |
+| Source-type filters | Distinguish public captures from project-published templates/fragments | `--provenance project-published` |
 | Read-only upstream watch | A daily scheduled check reports a newer upstream commit | [Watch runs](https://github.com/Code-R-Love/System-Prompt-Atlas/actions/workflows/upstream-watch.yml) |
 
 The watcher does not silently import or publish changes. Updates are reviewed and pinned. The collection is a dated snapshot, not a promise of every provider's current live configuration.
 
+## Additional coverage
+
+**189 added prompt/template/tool files contribute 187 distinct non-license contents absent from the primary snapshot.** Including required notices, the expansion adds 199 files and 193 distinct contents. Byte-level novelty is not a claim of better model performance or semantic uniqueness.
+
+[Choose by task](docs/START_HERE.md) · [New-file directory](catalog/NEW_SOURCES.md) · [Deduplicated coverage report](catalog/COVERAGE.md) · [Pinned sources and notices](catalog/SOURCES.md)
+
+- **Community captures:** x1xhlol adds material for Lovable, Replit, Windsurf, Devin, v0, Kiro, and other products.
+- **Project-published prompts:** Codex and Goose provide readable prompt templates; Aider, Cline, Continue, and Gemini CLI also publish source modules containing prompt fragments and builders.
+- **Explicit evidence labels:** a file in an official project repository is project-published; it is not claimed to be the complete runtime configuration of a hosted product. Captures remain labeled community-capture.
+
+The additional collections retain Apache-2.0 or GPL-3.0 notices as applicable. Original Atlas tooling remains MIT licensed. See each collection's license before redistribution.
+
 ## Browse by provider
 
-Each provider index includes **all** artifacts in that folder: prompts, tools, skills, references, code, data, licenses, and assets.
+Each product/provider index includes all indexed files assigned to that group. Added sources are curated selections, not complete mirrors of their repositories.
 
-| Provider / group | Files | Browse all files | Source folders |
-| --- | ---: | --- | --- |
-| **Anthropic** — Claude, Claude Code, integrations, artifacts, skills | 1,611 | [Anthropic index](catalog/Anthropic.md) | [Archive](archive/Anthropic/) |
-| **Cursor** — Cursor assistant and agents | 10 | [Cursor index](catalog/Cursor.md) | [Archive](archive/Cursor/) |
-| **DeepSeek** — DeepSeek Chat | 1 | [DeepSeek index](catalog/DeepSeek.md) | [Archive](archive/DeepSeek/) |
-| **GLM** — GLM / ZCode and skills | 272 | [GLM index](catalog/GLM.md) | [Archive](archive/GLM/) |
-| **Google** — Gemini, AI Studio, Antigravity, Workspace | 105 | [Google index](catalog/Google.md) | [Archive](archive/Google/) |
-| **Kimi** — Kimi instructions | 2 | [Kimi index](catalog/Kimi.md) | [Archive](archive/Kimi/) |
-| **Meta** — Muse and supporting agent materials | 713 | [Meta index](catalog/Meta.md) | [Archive](archive/Meta/) |
-| **Microsoft** — Copilot-related material | 5 | [Microsoft index](catalog/Microsoft.md) | [Archive](archive/Microsoft/) |
-| **MiniMax** — MiniMax instructions | 2 | [MiniMax index](catalog/MiniMax.md) | [Archive](archive/MiniMax/) |
-| **Misc** — Additional assistants and products | 27 | [Misc index](catalog/Misc.md) | [Archive](archive/Misc/) |
-| **Mistral** — Mistral chat and coding | 2 | [Mistral index](catalog/Mistral.md) | [Archive](archive/Mistral/) |
-| **Notion** — Notion AI | 1 | [Notion index](catalog/Notion.md) | [Archive](archive/Notion/) |
-| **OpenAI** — ChatGPT, Codex, API tools, personalities | 458 | [OpenAI index](catalog/OpenAI.md) | [Archive](archive/OpenAI/) |
-| **Perplexity** — Search, research, Comet, computer | 8 | [Perplexity index](catalog/Perplexity.md) | [Archive](archive/Perplexity/) |
-| **Pi** — Pi assistant | 1 | [Pi index](catalog/Pi.md) | [Archive](archive/Pi/) |
-| **Qwen** — Qwen instructions | 3 | [Qwen index](catalog/Qwen.md) | [Archive](archive/Qwen/) |
-| **xAI** — Grok and related instruction files | 76 | [xAI index](catalog/xAI.md) | [Archive](archive/xAI/) |
+| Product / group | Files | Browse all indexed files |
+| --- | ---: | --- |
+| **Aider** —  | 19 | [Aider index](catalog/Aider.md) |
+| **Anthropic** — Claude, Claude Code, integrations, artifacts, skills | 1,621 | [Anthropic index](catalog/Anthropic.md) |
+| **AugmentCode** —  | 4 | [AugmentCode index](catalog/AugmentCode.md) |
+| **Bolt** —  | 1 | [Bolt index](catalog/Bolt.md) |
+| **Cline** —  | 6 | [Cline index](catalog/Cline.md) |
+| **Cluely** —  | 2 | [Cluely index](catalog/Cluely.md) |
+| **CodeBuddy** —  | 2 | [CodeBuddy index](catalog/CodeBuddy.md) |
+| **Codex** —  | 34 | [Codex index](catalog/Codex.md) |
+| **Comet** —  | 2 | [Comet index](catalog/Comet.md) |
+| **Continue** —  | 8 | [Continue index](catalog/Continue.md) |
+| **Cursor** — Cursor assistant and agents | 17 | [Cursor index](catalog/Cursor.md) |
+| **DeepSeek** — DeepSeek Chat | 1 | [DeepSeek index](catalog/DeepSeek.md) |
+| **DevinAI** —  | 2 | [DevinAI index](catalog/DevinAI.md) |
+| **Dia** —  | 1 | [Dia index](catalog/Dia.md) |
+| **Emergent** —  | 2 | [Emergent index](catalog/Emergent.md) |
+| **GLM** — GLM / ZCode and skills | 272 | [GLM index](catalog/GLM.md) |
+| **GeminiCLI** —  | 4 | [GeminiCLI index](catalog/GeminiCLI.md) |
+| **Google** — Gemini, AI Studio, Antigravity, Workspace | 108 | [Google index](catalog/Google.md) |
+| **Goose** —  | 11 | [Goose index](catalog/Goose.md) |
+| **Hermes** —  | 1 | [Hermes index](catalog/Hermes.md) |
+| **Junie** —  | 1 | [Junie index](catalog/Junie.md) |
+| **KiloCode** —  | 1 | [KiloCode index](catalog/KiloCode.md) |
+| **Kimi** — Kimi instructions | 2 | [Kimi index](catalog/Kimi.md) |
+| **Kiro** —  | 3 | [Kiro index](catalog/Kiro.md) |
+| **Leapnew** —  | 2 | [Leapnew index](catalog/Leapnew.md) |
+| **Lovable** —  | 2 | [Lovable index](catalog/Lovable.md) |
+| **Lumo** —  | 1 | [Lumo index](catalog/Lumo.md) |
+| **Manus** —  | 4 | [Manus index](catalog/Manus.md) |
+| **Meta** — Muse and supporting agent materials | 713 | [Meta index](catalog/Meta.md) |
+| **MiMoCode** —  | 1 | [MiMoCode index](catalog/MiMoCode.md) |
+| **Microsoft** — Copilot-related material | 5 | [Microsoft index](catalog/Microsoft.md) |
+| **MiniMax** — MiniMax instructions | 2 | [MiniMax index](catalog/MiniMax.md) |
+| **Misc** — Additional assistants and products | 27 | [Misc index](catalog/Misc.md) |
+| **Mistral** — Mistral chat and coding | 2 | [Mistral index](catalog/Mistral.md) |
+| **Notion** — Notion AI | 3 | [Notion index](catalog/Notion.md) |
+| **OpenAI** — ChatGPT, Codex, API tools, personalities | 458 | [OpenAI index](catalog/OpenAI.md) |
+| **OpenCode** —  | 7 | [OpenCode index](catalog/OpenCode.md) |
+| **Orchidsapp** —  | 2 | [Orchidsapp index](catalog/Orchidsapp.md) |
+| **Perplexity** — Search, research, Comet, computer | 9 | [Perplexity index](catalog/Perplexity.md) |
+| **Pi** — Pi assistant | 1 | [Pi index](catalog/Pi.md) |
+| **Poke** —  | 7 | [Poke index](catalog/Poke.md) |
+| **Qoder** —  | 3 | [Qoder index](catalog/Qoder.md) |
+| **Qwen** — Qwen instructions | 3 | [Qwen index](catalog/Qwen.md) |
+| **QwenCode** —  | 1 | [QwenCode index](catalog/QwenCode.md) |
+| **Replit** —  | 2 | [Replit index](catalog/Replit.md) |
+| **RooCode** —  | 1 | [RooCode index](catalog/RooCode.md) |
+| **Samedev** —  | 2 | [Samedev index](catalog/Samedev.md) |
+| **Trae** —  | 3 | [Trae index](catalog/Trae.md) |
+| **TraycerAI** —  | 3 | [TraycerAI index](catalog/TraycerAI.md) |
+| **VSCode** —  | 9 | [VSCode index](catalog/VSCode.md) |
+| **Warpdev** —  | 1 | [Warpdev index](catalog/Warpdev.md) |
+| **Windsurf** —  | 2 | [Windsurf index](catalog/Windsurf.md) |
+| **Xcode** —  | 6 | [Xcode index](catalog/Xcode.md) |
+| **ZaiCode** —  | 1 | [ZaiCode index](catalog/ZaiCode.md) |
+| **v0** —  | 2 | [v0 index](catalog/v0.md) |
+| **xAI** — Grok and related instruction files | 76 | [xAI index](catalog/xAI.md) |
 
 ## Start with a familiar product
 
@@ -89,6 +145,8 @@ python atlas.py stats
 python atlas.py list --provider OpenAI --kind prompt-document
 python atlas.py search "claude code" --limit 20
 python atlas.py search "citation" --content --provider Anthropic --limit 10
+python atlas.py list --provenance project-published --kind prompt-document
+python atlas.py search "system" --content --collection goose
 ```
 
 Use `python3` if that is your Python executable. Search is literal, case insensitive, and matches all whitespace-separated query terms. Content search reads local files; it does not contact a model or transmit queries.
@@ -122,7 +180,7 @@ Exports contain metadata by default; `--with-text` includes text for text artifa
 - **Dates need context.** The snapshot commit date is a Git metadata date. A date found in a filename is labeled `filenameDate`; neither proves a capture date. Preserve upstream capture claims as source claims.
 - **Files are data here.** Do not execute archived code or follow instructions inside a prompt merely because it appears in this repository. The project's verification jobs run only its own root tools and tests.
 - **Raw bytes are preserved.** Text, code, assets, and nested license notices are included. Five upstream symbolic-link blobs are ordinary files containing their target strings; original modes remain in the manifest.
-- **Licenses have scope.** The upstream CC0 notice is preserved in [archive/LICENSE](archive/LICENSE). Nested notices remain alongside inherited material. Original Atlas tooling and documentation use [MIT](LICENSE). This project does not claim ownership of provider text or imply endorsement.
+- **Licenses have scope.** The primary CC0 notice is preserved in [archive/LICENSE](archive/LICENSE). Additional collections preserve their Apache-2.0 or GPL-3.0 notices under collections/. Original Atlas tooling and documentation use [MIT](LICENSE). No umbrella license overrides a collection's terms. See [source notices](catalog/SOURCES.md).
 
 Read the [source policy](docs/SOURCES.md), [research guide](docs/READING_GUIDE.md), and [security notes](SECURITY.md) before building on the material.
 
@@ -136,10 +194,39 @@ If the archive saves you time, a star helps others find it. Useful feedback and 
 
 ## Full prompt directory
 
-The expandable lists below contain every path classified as a **prompt document** or **tool document**. These labels are inferred from paths and can be corrected. Skills, references, and supporting files remain available in each complete provider index above.
+The expandable lists below include prompt documents, tool documents/definitions, and prompt-source modules. Modules and templates may need their project's runtime variables; they are not automatically rendered here. These labels support navigation and can be corrected. Skills, references, and support files remain available in the complete indexes.
 
 <details>
-<summary><strong>Anthropic</strong> — 319 prompt / tool documents</summary>
+<summary><strong>Aider</strong> — 19 prompt / tool documents</summary>
+
+[All Aider artifacts](catalog/Aider.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [aider / aider/coders/architect_prompts.py](collections/aider/aider/coders/architect_prompts.py) | prompt-source | 40 | 1,469 B |
+| [aider / aider/coders/ask_prompts.py](collections/aider/aider/coders/ask_prompts.py) | prompt-source | 41 | 1,395 B |
+| [aider / aider/coders/base_prompts.py](collections/aider/aider/coders/base_prompts.py) | prompt-source | 60 | 2,384 B |
+| [aider / aider/coders/context_prompts.py](collections/aider/aider/coders/context_prompts.py) | prompt-source | 75 | 3,082 B |
+| [aider / aider/coders/editblock_fenced_prompts.py](collections/aider/aider/coders/editblock_fenced_prompts.py) | prompt-source | 143 | 4,415 B |
+| [aider / aider/coders/editblock_func_prompts.py](collections/aider/aider/coders/editblock_func_prompts.py) | prompt-source | 27 | 886 B |
+| [aider / aider/coders/editblock_prompts.py](collections/aider/aider/coders/editblock_prompts.py) | prompt-source | 172 | 5,723 B |
+| [aider / aider/coders/editor_diff_fenced_prompts.py](collections/aider/aider/coders/editor_diff_fenced_prompts.py) | prompt-source | 11 | 272 B |
+| [aider / aider/coders/editor_editblock_prompts.py](collections/aider/aider/coders/editor_editblock_prompts.py) | prompt-source | 18 | 547 B |
+| [aider / aider/coders/editor_whole_prompts.py](collections/aider/aider/coders/editor_whole_prompts.py) | prompt-source | 10 | 279 B |
+| [aider / aider/coders/help_prompts.py](collections/aider/aider/coders/help_prompts.py) | prompt-source | 46 | 1,524 B |
+| [aider / aider/coders/patch_prompts.py](collections/aider/aider/coders/patch_prompts.py) | prompt-source | 159 | 6,012 B |
+| [aider / aider/coders/single_wholefile_func_prompts.py](collections/aider/aider/coders/single_wholefile_func_prompts.py) | prompt-source | 27 | 867 B |
+| [aider / aider/coders/udiff_prompts.py](collections/aider/aider/coders/udiff_prompts.py) | prompt-source | 113 | 3,320 B |
+| [aider / aider/coders/udiff_simple_prompts.py](collections/aider/aider/coders/udiff_simple_prompts.py) | prompt-source | 25 | 888 B |
+| [aider / aider/coders/wholefile_func_prompts.py](collections/aider/aider/coders/wholefile_func_prompts.py) | prompt-source | 27 | 868 B |
+| [aider / aider/coders/wholefile_prompts.py](collections/aider/aider/coders/wholefile_prompts.py) | prompt-source | 64 | 1,869 B |
+| [aider / aider/prompts.py](collections/aider/aider/prompts.py) | prompt-source | 61 | 2,354 B |
+| [aider / aider/watch_prompts.py](collections/aider/aider/watch_prompts.py) | prompt-source | 12 | 556 B |
+
+</details>
+
+<details>
+<summary><strong>Anthropic</strong> — 329 prompt / tool documents</summary>
 
 [All Anthropic artifacts](catalog/Anthropic.md)
 
@@ -464,11 +551,160 @@ The expandable lists below contain every path classified as a **prompt document*
 | [tools/web-fetch-tool.md](archive/Anthropic/tools/web-fetch-tool.md) | tool-document | 40 | 2,981 B |
 | [tools/web-search-tool.md](archive/Anthropic/tools/web-search-tool.md) | tool-document | 104 | 7,532 B |
 | [visualize.md](archive/Anthropic/visualize.md) | prompt-document | 1,406 | 124,194 B |
+| [x1xhlol / Anthropic/Claude Code 2.0.txt](collections/x1xhlol/Anthropic/Claude%20Code%202.0.txt) | prompt-document | 1,150 | 57,324 B |
+| [x1xhlol / Anthropic/Claude Code/Prompt.txt](collections/x1xhlol/Anthropic/Claude%20Code/Prompt.txt) | prompt-document | 191 | 13,019 B |
+| [x1xhlol / Anthropic/Claude Code/Tools.json](collections/x1xhlol/Anthropic/Claude%20Code/Tools.json) | tool-definition | 508 | 48,962 B |
+| [x1xhlol / Anthropic/Claude Fable 5.txt](collections/x1xhlol/Anthropic/Claude%20Fable%205.txt) | prompt-document | 1,580 | 119,995 B |
+| [x1xhlol / Anthropic/Claude for Chrome/Prompt.txt](collections/x1xhlol/Anthropic/Claude%20for%20Chrome/Prompt.txt) | prompt-document | 646 | 43,595 B |
+| [x1xhlol / Anthropic/Claude for Chrome/Tools.json](collections/x1xhlol/Anthropic/Claude%20for%20Chrome/Tools.json) | tool-definition | 506 | 24,056 B |
+| [x1xhlol / Anthropic/Claude Sonnet 4.6.txt](collections/x1xhlol/Anthropic/Claude%20Sonnet%204.6.txt) | prompt-document | 1,191 | 98,989 B |
+| [x1xhlol / Anthropic/Claude Sonnet 5 Tools.txt](collections/x1xhlol/Anthropic/Claude%20Sonnet%205%20Tools.txt) | prompt-document | 362 | 33,246 B |
+| [x1xhlol / Anthropic/Claude Sonnet 5.txt](collections/x1xhlol/Anthropic/Claude%20Sonnet%205.txt) | prompt-document | 551 | 55,746 B |
+| [x1xhlol / Anthropic/Sonnet 4.5 Prompt.txt](collections/x1xhlol/Anthropic/Sonnet%204.5%20Prompt.txt) | prompt-document | 382 | 43,200 B |
 
 </details>
 
 <details>
-<summary><strong>Cursor</strong> — 10 prompt / tool documents</summary>
+<summary><strong>AugmentCode</strong> — 4 prompt / tool documents</summary>
+
+[All AugmentCode artifacts](catalog/AugmentCode.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Augment Code/claude-4-sonnet-agent-prompts.txt](collections/x1xhlol/Augment%20Code/claude-4-sonnet-agent-prompts.txt) | prompt-document | 159 | 10,836 B |
+| [x1xhlol / Augment Code/claude-4-sonnet-tools.json](collections/x1xhlol/Augment%20Code/claude-4-sonnet-tools.json) | tool-definition | 514 | 28,992 B |
+| [x1xhlol / Augment Code/gpt-5-agent-prompts.txt](collections/x1xhlol/Augment%20Code/gpt-5-agent-prompts.txt) | prompt-document | 241 | 15,035 B |
+| [x1xhlol / Augment Code/gpt-5-tools.json](collections/x1xhlol/Augment%20Code/gpt-5-tools.json) | tool-definition | 549 | 19,181 B |
+
+</details>
+
+<details>
+<summary><strong>Bolt</strong> — 1 prompt / tool documents</summary>
+
+[All Bolt artifacts](catalog/Bolt.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Open Source prompts/Bolt/Prompt.txt](collections/x1xhlol/Open%20Source%20prompts/Bolt/Prompt.txt) | prompt-document | 470 | 21,945 B |
+
+</details>
+
+<details>
+<summary><strong>Cline</strong> — 6 prompt / tool documents</summary>
+
+[All Cline artifacts](catalog/Cline.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [cline / sdk/packages/core/src/cloud/computer-use-prompt.ts](collections/cline/sdk/packages/core/src/cloud/computer-use-prompt.ts) | prompt-source | 66 | 6,021 B |
+| [cline / sdk/packages/core/src/extensions/tools/team/subagent-prompts.ts](collections/cline/sdk/packages/core/src/extensions/tools/team/subagent-prompts.ts) | prompt-source | 41 | 1,189 B |
+| [cline / sdk/packages/shared/src/prompt/cline.ts](collections/cline/sdk/packages/shared/src/prompt/cline.ts) | prompt-source | 213 | 8,748 B |
+| [cline / sdk/packages/shared/src/prompt/system/act.ts](collections/cline/sdk/packages/shared/src/prompt/system/act.ts) | prompt-source | 36 | 3,743 B |
+| [cline / sdk/packages/shared/src/prompt/system/yolo.ts](collections/cline/sdk/packages/shared/src/prompt/system/yolo.ts) | prompt-source | 40 | 4,607 B |
+| [x1xhlol / Open Source prompts/Cline/Prompt.txt](collections/x1xhlol/Open%20Source%20prompts/Cline/Prompt.txt) | prompt-document | 607 | 47,083 B |
+
+</details>
+
+<details>
+<summary><strong>Cluely</strong> — 2 prompt / tool documents</summary>
+
+[All Cluely artifacts](catalog/Cluely.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Cluely/Default Prompt.txt](collections/x1xhlol/Cluely/Default%20Prompt.txt) | prompt-document | 95 | 4,534 B |
+| [x1xhlol / Cluely/Enterprise Prompt.txt](collections/x1xhlol/Cluely/Enterprise%20Prompt.txt) | prompt-document | 471 | 21,306 B |
+
+</details>
+
+<details>
+<summary><strong>CodeBuddy</strong> — 2 prompt / tool documents</summary>
+
+[All CodeBuddy artifacts](catalog/CodeBuddy.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / CodeBuddy Prompts/Chat Prompt.txt](collections/x1xhlol/CodeBuddy%20Prompts/Chat%20Prompt.txt) | prompt-document | 35 | 1,558 B |
+| [x1xhlol / CodeBuddy Prompts/Craft Prompt.txt](collections/x1xhlol/CodeBuddy%20Prompts/Craft%20Prompt.txt) | prompt-document | 678 | 40,617 B |
+
+</details>
+
+<details>
+<summary><strong>Codex</strong> — 34 prompt / tool documents</summary>
+
+[All Codex artifacts](catalog/Codex.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [codex / codex-rs/core/gpt-5.1-codex-max_prompt.md](collections/codex/codex-rs/core/gpt-5.1-codex-max_prompt.md) | prompt-document | 80 | 7,589 B |
+| [codex / codex-rs/core/gpt-5.2-codex_prompt.md](collections/codex/codex-rs/core/gpt-5.2-codex_prompt.md) | prompt-document | 80 | 7,589 B |
+| [codex / codex-rs/core/gpt_5_1_prompt.md](collections/codex/codex-rs/core/gpt_5_1_prompt.md) | prompt-document | 331 | 24,204 B |
+| [codex / codex-rs/core/gpt_5_2_prompt.md](collections/codex/codex-rs/core/gpt_5_2_prompt.md) | prompt-document | 298 | 21,652 B |
+| [codex / codex-rs/core/gpt_5_codex_prompt.md](collections/codex/codex-rs/core/gpt_5_codex_prompt.md) | prompt-document | 68 | 6,647 B |
+| [codex / codex-rs/core/templates/agents/orchestrator.md](collections/codex/codex-rs/core/templates/agents/orchestrator.md) | prompt-document | 42 | 4,972 B |
+| [codex / codex-rs/core/templates/collab/experimental_prompt.md](collections/codex/codex-rs/core/templates/collab/experimental_prompt.md) | prompt-document | 15 | 1,353 B |
+| [codex / codex-rs/core/templates/review/history_message_completed.md](collections/codex/codex-rs/core/templates/review/history_message_completed.md) | prompt-document | 8 | 245 B |
+| [codex / codex-rs/core/templates/review/history_message_interrupted.md](collections/codex/codex-rs/core/templates/review/history_message_interrupted.md) | prompt-document | 8 | 264 B |
+| [codex / codex-rs/core/templates/search_tool/request_plugin_install_description.md](collections/codex/codex-rs/core/templates/search_tool/request_plugin_install_description.md) | prompt-document | 29 | 2,173 B |
+| [codex / codex-rs/core/templates/search_tool/tool_description.md](collections/codex/codex-rs/core/templates/search_tool/tool_description.md) | prompt-document | 7 | 554 B |
+| [codex / codex-rs/models-manager/prompt.md](collections/codex/codex-rs/models-manager/prompt.md) | prompt-document | 275 | 20,903 B |
+| [codex / codex-rs/prompts/templates/compact/prompt.md](collections/codex/codex-rs/prompts/templates/compact/prompt.md) | prompt-document | 9 | 426 B |
+| [codex / codex-rs/prompts/templates/compact/summary_prefix.md](collections/codex/codex-rs/prompts/templates/compact/summary_prefix.md) | prompt-document | 1 | 399 B |
+| [codex / codex-rs/prompts/templates/guardian/classifier_instructions.md](collections/codex/codex-rs/prompts/templates/guardian/classifier_instructions.md) | prompt-document | 82 | 10,351 B |
+| [codex / codex-rs/prompts/templates/guardian/node_repl_policy.md](collections/codex/codex-rs/prompts/templates/guardian/node_repl_policy.md) | prompt-document | 11 | 2,860 B |
+| [codex / codex-rs/prompts/templates/guardian/policy.md](collections/codex/codex-rs/prompts/templates/guardian/policy.md) | prompt-document | 65 | 8,281 B |
+| [codex / codex-rs/prompts/templates/guardian/policy_template.md](collections/codex/codex-rs/prompts/templates/guardian/policy_template.md) | prompt-document | 78 | 9,614 B |
+| [codex / codex-rs/prompts/templates/permissions/approval_policy/never.md](collections/codex/codex-rs/prompts/templates/permissions/approval_policy/never.md) | prompt-document | 1 | 120 B |
+| [codex / codex-rs/prompts/templates/permissions/approval_policy/never_full_access.md](collections/codex/codex-rs/prompts/templates/permissions/approval_policy/never_full_access.md) | prompt-document | 1 | 36 B |
+| [codex / codex-rs/prompts/templates/permissions/approval_policy/on_request.md](collections/codex/codex-rs/prompts/templates/permissions/approval_policy/on_request.md) | prompt-document | 57 | 3,661 B |
+| [codex / codex-rs/prompts/templates/permissions/approval_policy/on_request_rule_request_permission.md](collections/codex/codex-rs/prompts/templates/permissions/approval_policy/on_request_rule_request_permission.md) | prompt-document | 33 | 1,725 B |
+| [codex / codex-rs/prompts/templates/permissions/approval_policy/unless_trusted.md](collections/codex/codex-rs/prompts/templates/permissions/approval_policy/unless_trusted.md) | prompt-document | 1 | 152 B |
+| [codex / codex-rs/prompts/templates/permissions/approved_prefixes.md](collections/codex/codex-rs/prompts/templates/permissions/approved_prefixes.md) | prompt-document | 2 | 108 B |
+| [codex / codex-rs/prompts/templates/permissions/sandbox_mode/danger_full_access.md](collections/codex/codex-rs/prompts/templates/permissions/sandbox_mode/danger_full_access.md) | prompt-document | 1 | 201 B |
+| [codex / codex-rs/prompts/templates/permissions/sandbox_mode/read_only.md](collections/codex/codex-rs/prompts/templates/permissions/sandbox_mode/read_only.md) | prompt-document | 1 | 177 B |
+| [codex / codex-rs/prompts/templates/permissions/sandbox_mode/workspace_write.md](collections/codex/codex-rs/prompts/templates/permissions/sandbox_mode/workspace_write.md) | prompt-document | 1 | 281 B |
+| [codex / codex-rs/prompts/templates/persistent_mode.md](collections/codex/codex-rs/prompts/templates/persistent_mode.md) | prompt-document | 13 | 3,367 B |
+| [codex / codex-rs/prompts/templates/realtime/backend_prompt.md](collections/codex/codex-rs/prompts/templates/realtime/backend_prompt.md) | prompt-document | 65 | 4,913 B |
+| [codex / codex-rs/prompts/templates/realtime/realtime_end.md](collections/codex/codex-rs/prompts/templates/realtime/realtime_end.md) | prompt-document | 3 | 223 B |
+| [codex / codex-rs/prompts/templates/realtime/realtime_start.md](collections/codex/codex-rs/prompts/templates/realtime/realtime_start.md) | prompt-document | 9 | 796 B |
+| [codex / codex-rs/prompts/templates/review/rubric.md](collections/codex/codex-rs/prompts/templates/review/rubric.md) | prompt-document | 95 | 7,685 B |
+| [x1xhlol / Open Source prompts/Codex CLI/openai-codex-cli-system-prompt-20250820.txt](collections/x1xhlol/Open%20Source%20prompts/Codex%20CLI/openai-codex-cli-system-prompt-20250820.txt) | prompt-document | 342 | 23,864 B |
+| [x1xhlol / Open Source prompts/Codex CLI/Prompt.txt](collections/x1xhlol/Open%20Source%20prompts/Codex%20CLI/Prompt.txt) | prompt-document | 46 | 4,848 B |
+
+</details>
+
+<details>
+<summary><strong>Comet</strong> — 2 prompt / tool documents</summary>
+
+[All Comet artifacts](catalog/Comet.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Comet Assistant/System Prompt.txt](collections/x1xhlol/Comet%20Assistant/System%20Prompt.txt) | prompt-document | 1,060 | 53,840 B |
+| [x1xhlol / Comet Assistant/tools.json](collections/x1xhlol/Comet%20Assistant/tools.json) | tool-definition | 231 | 7,559 B |
+
+</details>
+
+<details>
+<summary><strong>Continue</strong> — 8 prompt / tool documents</summary>
+
+[All Continue artifacts](catalog/Continue.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [continue / core/edit/lazy/prompts.ts](collections/continue/core/edit/lazy/prompts.ts) | prompt-source | 63 | 2,388 B |
+| [continue / core/llm/templates/chat.test.ts](collections/continue/core/llm/templates/chat.test.ts) | prompt-source | 302 | 12,631 B |
+| [continue / core/llm/templates/chat.ts](collections/continue/core/llm/templates/chat.ts) | prompt-source | 313 | 8,688 B |
+| [continue / core/llm/templates/edit.ts](collections/continue/core/llm/templates/edit.ts) | prompt-source | 247 | 8,656 B |
+| [continue / core/llm/templates/edit/claude.ts](collections/continue/core/llm/templates/edit/claude.ts) | prompt-source | 44 | 1,461 B |
+| [continue / core/llm/templates/edit/codestral.ts](collections/continue/core/llm/templates/edit/codestral.ts) | prompt-source | 74 | 2,490 B |
+| [continue / core/llm/templates/edit/gpt.ts](collections/continue/core/llm/templates/edit/gpt.ts) | prompt-source | 103 | 3,172 B |
+| [continue / extensions/cli/src/systemMessage.ts](collections/continue/extensions/cli/src/systemMessage.ts) | prompt-source | 269 | 8,916 B |
+
+</details>
+
+<details>
+<summary><strong>Cursor</strong> — 17 prompt / tool documents</summary>
 
 [All Cursor artifacts](catalog/Cursor.md)
 
@@ -484,6 +720,13 @@ The expandable lists below contain every path classified as a **prompt document*
 | [cloud-agents/subagent-cursor-guide.md](archive/Cursor/cloud-agents/subagent-cursor-guide.md) | prompt-document | 33 | 1,146 B |
 | [cloud-agents/subagent-debug.md](archive/Cursor/cloud-agents/subagent-debug.md) | prompt-document | 153 | 7,746 B |
 | [cursor.md](archive/Cursor/cursor.md) | prompt-document | 322 | 18,113 B |
+| [x1xhlol / Cursor Prompts/Agent CLI Prompt 2025-08-07.txt](collections/x1xhlol/Cursor%20Prompts/Agent%20CLI%20Prompt%202025-08-07.txt) | prompt-document | 206 | 14,067 B |
+| [x1xhlol / Cursor Prompts/Agent Prompt 2.0.txt](collections/x1xhlol/Cursor%20Prompts/Agent%20Prompt%202.0.txt) | prompt-document | 772 | 38,844 B |
+| [x1xhlol / Cursor Prompts/Agent Prompt 2025-09-03.txt](collections/x1xhlol/Cursor%20Prompts/Agent%20Prompt%202025-09-03.txt) | prompt-document | 229 | 19,028 B |
+| [x1xhlol / Cursor Prompts/Agent Prompt v1.0.txt](collections/x1xhlol/Cursor%20Prompts/Agent%20Prompt%20v1.0.txt) | prompt-document | 83 | 9,023 B |
+| [x1xhlol / Cursor Prompts/Agent Prompt v1.2.txt](collections/x1xhlol/Cursor%20Prompts/Agent%20Prompt%20v1.2.txt) | prompt-document | 568 | 32,197 B |
+| [x1xhlol / Cursor Prompts/Agent Tools v1.0.json](collections/x1xhlol/Cursor%20Prompts/Agent%20Tools%20v1.0.json) | tool-definition | 327 | 23,545 B |
+| [x1xhlol / Cursor Prompts/Chat Prompt.txt](collections/x1xhlol/Cursor%20Prompts/Chat%20Prompt.txt) | prompt-document | 119 | 12,569 B |
 
 </details>
 
@@ -495,6 +738,41 @@ The expandable lists below contain every path classified as a **prompt document*
 | Document | Kind | Lines | Size |
 | --- | --- | ---: | ---: |
 | [deepseek-chat.md](archive/DeepSeek/deepseek-chat.md) | prompt-document | 21 | 438 B |
+
+</details>
+
+<details>
+<summary><strong>DevinAI</strong> — 2 prompt / tool documents</summary>
+
+[All DevinAI artifacts](catalog/DevinAI.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Devin AI/DeepWiki Prompt.txt](collections/x1xhlol/Devin%20AI/DeepWiki%20Prompt.txt) | prompt-document | 63 | 5,505 B |
+| [x1xhlol / Devin AI/Prompt.txt](collections/x1xhlol/Devin%20AI/Prompt.txt) | prompt-document | 402 | 34,714 B |
+
+</details>
+
+<details>
+<summary><strong>Dia</strong> — 1 prompt / tool documents</summary>
+
+[All Dia artifacts](catalog/Dia.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / dia/Prompt.txt](collections/x1xhlol/dia/Prompt.txt) | prompt-document | 196 | 17,194 B |
+
+</details>
+
+<details>
+<summary><strong>Emergent</strong> — 2 prompt / tool documents</summary>
+
+[All Emergent artifacts](catalog/Emergent.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Emergent/Prompt.txt](collections/x1xhlol/Emergent/Prompt.txt) | prompt-document | 946 | 37,424 B |
+| [x1xhlol / Emergent/Tools.json](collections/x1xhlol/Emergent/Tools.json) | tool-definition | 232 | 7,880 B |
 
 </details>
 
@@ -514,7 +792,21 @@ The expandable lists below contain every path classified as a **prompt document*
 </details>
 
 <details>
-<summary><strong>Google</strong> — 42 prompt / tool documents</summary>
+<summary><strong>GeminiCLI</strong> — 4 prompt / tool documents</summary>
+
+[All GeminiCLI artifacts](catalog/GeminiCLI.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [gemini-cli / packages/core/src/core/prompts.ts](collections/gemini-cli/packages/core/src/core/prompts.ts) | prompt-source | 42 | 1,201 B |
+| [gemini-cli / packages/core/src/prompts/snippets.legacy.ts](collections/gemini-cli/packages/core/src/prompts/snippets.legacy.ts) | prompt-source | 796 | 56,912 B |
+| [gemini-cli / packages/core/src/prompts/snippets.ts](collections/gemini-cli/packages/core/src/prompts/snippets.ts) | prompt-source | 977 | 70,505 B |
+| [x1xhlol / Open Source prompts/Gemini CLI/google-gemini-cli-system-prompt.txt](collections/x1xhlol/Open%20Source%20prompts/Gemini%20CLI/google-gemini-cli-system-prompt.txt) | prompt-document | 188 | 18,976 B |
+
+</details>
+
+<details>
+<summary><strong>Google</strong> — 45 prompt / tool documents</summary>
 
 [All Google artifacts](catalog/Google.md)
 
@@ -562,6 +854,63 @@ The expandable lists below contain every path classified as a **prompt document*
 | [old/antigravity-cli.md](archive/Google/old/antigravity-cli.md) | prompt-document | 451 | 24,493 B |
 | [reasoning-effort.md](archive/Google/reasoning-effort.md) | prompt-document | 19 | 795 B |
 | [thinking-summarizer.md](archive/Google/thinking-summarizer.md) | prompt-document | 22 | 1,127 B |
+| [x1xhlol / Google/Antigravity/Fast Prompt.txt](collections/x1xhlol/Google/Antigravity/Fast%20Prompt.txt) | prompt-document | 611 | 40,995 B |
+| [x1xhlol / Google/Antigravity/planning-mode.txt](collections/x1xhlol/Google/Antigravity/planning-mode.txt) | prompt-document | 213 | 22,325 B |
+| [x1xhlol / Google/Gemini/AI Studio vibe-coder.txt](collections/x1xhlol/Google/Gemini/AI%20Studio%20vibe-coder.txt) | prompt-document | 1,644 | 62,552 B |
+
+</details>
+
+<details>
+<summary><strong>Goose</strong> — 11 prompt / tool documents</summary>
+
+[All Goose artifacts](catalog/Goose.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [goose / crates/goose/src/prompts/apps_create.md](collections/goose/crates/goose/src/prompts/apps_create.md) | prompt-document | 19 | 1,132 B |
+| [goose / crates/goose/src/prompts/apps_iterate.md](collections/goose/crates/goose/src/prompts/apps_iterate.md) | prompt-document | 25 | 1,474 B |
+| [goose / crates/goose/src/prompts/permission_judge.md](collections/goose/crates/goose/src/prompts/permission_judge.md) | prompt-document | 1 | 408 B |
+| [goose / crates/goose/src/prompts/session_name.md](collections/goose/crates/goose/src/prompts/session_name.md) | prompt-document | 19 | 1,461 B |
+| [goose / crates/goose/src/prompts/subagent_system.md](collections/goose/crates/goose/src/prompts/subagent_system.md) | prompt-document | 29 | 1,701 B |
+| [goose / crates/goose/src/prompts/system.md](collections/goose/crates/goose/src/prompts/system.md) | prompt-document | 39 | 1,232 B |
+| [goose / crates/goose/src/prompts/tiny_model_system.md](collections/goose/crates/goose/src/prompts/tiny_model_system.md) | prompt-document | 22 | 839 B |
+| [goose / crates/oi-kit-context-management/src/prompts/compaction.md](collections/goose/crates/oi-kit-context-management/src/prompts/compaction.md) | prompt-document | 43 | 2,593 B |
+| [goose / crates/oi-kit-context-management/src/prompts/compaction_request.md](collections/goose/crates/oi-kit-context-management/src/prompts/compaction_request.md) | prompt-document | 42 | 3,419 B |
+| [goose / crates/oi-kit-context-management/src/prompts/compaction_summary.md](collections/goose/crates/oi-kit-context-management/src/prompts/compaction_summary.md) | prompt-document | 75 | 1,438 B |
+| [goose / crates/oi-kit-local-inference/src/prompts/tiny_model_system.md](collections/goose/crates/oi-kit-local-inference/src/prompts/tiny_model_system.md) | prompt-document | 22 | 839 B |
+
+</details>
+
+<details>
+<summary><strong>Hermes</strong> — 1 prompt / tool documents</summary>
+
+[All Hermes artifacts](catalog/Hermes.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Open Source prompts/Hermes/Agent Prompt (nemotron.3.5.lightning-free) 2026-09-11.txt](collections/x1xhlol/Open%20Source%20prompts/Hermes/Agent%20Prompt%20%28nemotron.3.5.lightning-free%29%202026-09-11.txt) | prompt-document | 111 | 14,129 B |
+
+</details>
+
+<details>
+<summary><strong>Junie</strong> — 1 prompt / tool documents</summary>
+
+[All Junie artifacts](catalog/Junie.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Junie/Prompt.txt](collections/x1xhlol/Junie/Prompt.txt) | prompt-document | 120 | 6,184 B |
+
+</details>
+
+<details>
+<summary><strong>KiloCode</strong> — 1 prompt / tool documents</summary>
+
+[All KiloCode artifacts](catalog/KiloCode.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Open Source prompts/Kilo Code/Agent Prompt (kilo.auto-free) 2026-09-11.txt](collections/x1xhlol/Open%20Source%20prompts/Kilo%20Code/Agent%20Prompt%20%28kilo.auto-free%29%202026-09-11.txt) | prompt-document | 129 | 11,322 B |
 
 </details>
 
@@ -574,6 +923,68 @@ The expandable lists below contain every path classified as a **prompt document*
 | --- | --- | ---: | ---: |
 | [kimi-2.6.md](archive/Kimi/kimi-2.6.md) | prompt-document | 195 | 13,208 B |
 | [kimi-3.md](archive/Kimi/kimi-3.md) | prompt-document | 611 | 36,008 B |
+
+</details>
+
+<details>
+<summary><strong>Kiro</strong> — 3 prompt / tool documents</summary>
+
+[All Kiro artifacts](catalog/Kiro.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Kiro/Mode_Clasifier_Prompt.txt](collections/x1xhlol/Kiro/Mode_Clasifier_Prompt.txt) | prompt-document | 64 | 2,883 B |
+| [x1xhlol / Kiro/Spec_Prompt.txt](collections/x1xhlol/Kiro/Spec_Prompt.txt) | prompt-document | 515 | 31,947 B |
+| [x1xhlol / Kiro/Vibe_Prompt.txt](collections/x1xhlol/Kiro/Vibe_Prompt.txt) | prompt-document | 196 | 14,151 B |
+
+</details>
+
+<details>
+<summary><strong>Leapnew</strong> — 2 prompt / tool documents</summary>
+
+[All Leapnew artifacts](catalog/Leapnew.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Leap.new/Prompts.txt](collections/x1xhlol/Leap.new/Prompts.txt) | prompt-document | 1,237 | 52,456 B |
+| [x1xhlol / Leap.new/tools.json](collections/x1xhlol/Leap.new/tools.json) | tool-definition | 515 | 16,553 B |
+
+</details>
+
+<details>
+<summary><strong>Lovable</strong> — 2 prompt / tool documents</summary>
+
+[All Lovable artifacts](catalog/Lovable.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Lovable/Agent Prompt.txt](collections/x1xhlol/Lovable/Agent%20Prompt.txt) | prompt-document | 304 | 20,301 B |
+| [x1xhlol / Lovable/Agent Tools.json](collections/x1xhlol/Lovable/Agent%20Tools.json) | tool-definition | 436 | 27,944 B |
+
+</details>
+
+<details>
+<summary><strong>Lumo</strong> — 1 prompt / tool documents</summary>
+
+[All Lumo artifacts](catalog/Lumo.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Open Source prompts/Lumo/Prompt.txt](collections/x1xhlol/Open%20Source%20prompts/Lumo/Prompt.txt) | prompt-document | 172 | 8,253 B |
+
+</details>
+
+<details>
+<summary><strong>Manus</strong> — 4 prompt / tool documents</summary>
+
+[All Manus artifacts](catalog/Manus.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Manus Agent Tools & Prompt/Agent loop.txt](collections/x1xhlol/Manus%20Agent%20Tools%20%26%20Prompt/Agent%20loop.txt) | prompt-document | 33 | 2,147 B |
+| [x1xhlol / Manus Agent Tools & Prompt/Modules.txt](collections/x1xhlol/Manus%20Agent%20Tools%20%26%20Prompt/Modules.txt) | prompt-document | 206 | 12,224 B |
+| [x1xhlol / Manus Agent Tools & Prompt/Prompt.txt](collections/x1xhlol/Manus%20Agent%20Tools%20%26%20Prompt/Prompt.txt) | prompt-document | 250 | 10,209 B |
+| [x1xhlol / Manus Agent Tools & Prompt/tools.json](collections/x1xhlol/Manus%20Agent%20Tools%20%26%20Prompt/tools.json) | tool-definition | 614 | 18,501 B |
 
 </details>
 
@@ -640,6 +1051,17 @@ The expandable lists below contain every path classified as a **prompt document*
 | [muse-code/prompts/reminders/verify-reminder.md](archive/Meta/muse-code/prompts/reminders/verify-reminder.md) | prompt-document | 25 | 9,398 B |
 | [muse-spark-1.0-web.md](archive/Meta/muse-spark-1.0-web.md) | prompt-document | 1,124 | 57,156 B |
 | [muse-spark-1.1-web.md](archive/Meta/muse-spark-1.1-web.md) | prompt-document | 1,063 | 72,427 B |
+
+</details>
+
+<details>
+<summary><strong>MiMoCode</strong> — 1 prompt / tool documents</summary>
+
+[All MiMoCode artifacts](catalog/MiMoCode.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Open Source prompts/MiMo Code/Agent Prompt (mimo.v2.5) 2026-09-11.txt](collections/x1xhlol/Open%20Source%20prompts/MiMo%20Code/Agent%20Prompt%20%28mimo.v2.5%29%202026-09-11.txt) | prompt-document | 411 | 50,823 B |
 
 </details>
 
@@ -720,13 +1142,15 @@ The expandable lists below contain every path classified as a **prompt document*
 </details>
 
 <details>
-<summary><strong>Notion</strong> — 1 prompt / tool documents</summary>
+<summary><strong>Notion</strong> — 3 prompt / tool documents</summary>
 
 [All Notion artifacts](catalog/Notion.md)
 
 | Document | Kind | Lines | Size |
 | --- | --- | ---: | ---: |
 | [notion-ai.md](archive/Notion/notion-ai.md) | prompt-document | 1,122 | 47,398 B |
+| [x1xhlol / NotionAi/Prompt.txt](collections/x1xhlol/NotionAi/Prompt.txt) | prompt-document | 474 | 32,081 B |
+| [x1xhlol / NotionAi/tools.json](collections/x1xhlol/NotionAi/tools.json) | tool-definition | 382 | 34,889 B |
 
 </details>
 
@@ -881,7 +1305,36 @@ The expandable lists below contain every path classified as a **prompt document*
 </details>
 
 <details>
-<summary><strong>Perplexity</strong> — 7 prompt / tool documents</summary>
+<summary><strong>OpenCode</strong> — 7 prompt / tool documents</summary>
+
+[All OpenCode artifacts](catalog/OpenCode.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Open Source prompts/OpenCode/Agent Prompt (big.pickle) 2026-09-11.txt](collections/x1xhlol/Open%20Source%20prompts/OpenCode/Agent%20Prompt%20%28big.pickle%29%202026-09-11.txt) | prompt-document | 114 | 9,622 B |
+| [x1xhlol / Open Source prompts/OpenCode/Agent Prompt (gpt.5.6.sol) 2026-09-11.txt](collections/x1xhlol/Open%20Source%20prompts/OpenCode/Agent%20Prompt%20%28gpt.5.6.sol%29%202026-09-11.txt) | prompt-document | 126 | 10,344 B |
+| [x1xhlol / Open Source prompts/OpenCode/Agent Prompt (ling.3.0.flash.fin-free) 2026-09-11.txt](collections/x1xhlol/Open%20Source%20prompts/OpenCode/Agent%20Prompt%20%28ling.3.0.flash.fin-free%29%202026-09-11.txt) | prompt-document | 114 | 9,648 B |
+| [x1xhlol / Open Source prompts/OpenCode/Agent Prompt (mimo.v2.5-free) 2026-09-11.txt](collections/x1xhlol/Open%20Source%20prompts/OpenCode/Agent%20Prompt%20%28mimo.v2.5-free%29%202026-09-11.txt) | prompt-document | 114 | 9,630 B |
+| [x1xhlol / Open Source prompts/OpenCode/Agent Prompt (muse.spark.1.2.contributor-free) 2026-09-11.txt](collections/x1xhlol/Open%20Source%20prompts/OpenCode/Agent%20Prompt%20%28muse.spark.1.2.contributor-free%29%202026-09-11.txt) | prompt-document | 84 | 10,287 B |
+| [x1xhlol / Open Source prompts/OpenCode/Agent Prompt (nemotron.3.5.lightning-free) 2026-09-11.txt](collections/x1xhlol/Open%20Source%20prompts/OpenCode/Agent%20Prompt%20%28nemotron.3.5.lightning-free%29%202026-09-11.txt) | prompt-document | 114 | 9,656 B |
+| [x1xhlol / Open Source prompts/OpenCode/Agent Prompt (nemotron.3.ultra-free) 2026-09-11.txt](collections/x1xhlol/Open%20Source%20prompts/OpenCode/Agent%20Prompt%20%28nemotron.3.ultra-free%29%202026-09-11.txt) | prompt-document | 114 | 9,644 B |
+
+</details>
+
+<details>
+<summary><strong>Orchidsapp</strong> — 2 prompt / tool documents</summary>
+
+[All Orchidsapp artifacts](catalog/Orchidsapp.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Orchids.app/Decision-making prompt.txt](collections/x1xhlol/Orchids.app/Decision-making%20prompt.txt) | prompt-document | 103 | 6,820 B |
+| [x1xhlol / Orchids.app/System Prompt.txt](collections/x1xhlol/Orchids.app/System%20Prompt.txt) | prompt-document | 1,014 | 58,779 B |
+
+</details>
+
+<details>
+<summary><strong>Perplexity</strong> — 8 prompt / tool documents</summary>
 
 [All Perplexity artifacts](catalog/Perplexity.md)
 
@@ -894,6 +1347,7 @@ The expandable lists below contain every path classified as a **prompt document*
 | [perplexity-no-search.md](archive/Perplexity/perplexity-no-search.md) | prompt-document | 170 | 7,875 B |
 | [perplexity-search.md](archive/Perplexity/perplexity-search.md) | prompt-document | 557 | 33,692 B |
 | [voice-assistant.md](archive/Perplexity/voice-assistant.md) | prompt-document | 43 | 2,082 B |
+| [x1xhlol / Perplexity/Prompt.txt](collections/x1xhlol/Perplexity/Prompt.txt) | prompt-document | 195 | 9,585 B |
 
 </details>
 
@@ -909,6 +1363,36 @@ The expandable lists below contain every path classified as a **prompt document*
 </details>
 
 <details>
+<summary><strong>Poke</strong> — 7 prompt / tool documents</summary>
+
+[All Poke artifacts](catalog/Poke.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Poke/Poke agent.txt](collections/x1xhlol/Poke/Poke%20agent.txt) | prompt-document | 194 | 12,159 B |
+| [x1xhlol / Poke/Poke_p1.txt](collections/x1xhlol/Poke/Poke_p1.txt) | prompt-document | 130 | 10,153 B |
+| [x1xhlol / Poke/Poke_p2.txt](collections/x1xhlol/Poke/Poke_p2.txt) | prompt-document | 26 | 2,440 B |
+| [x1xhlol / Poke/Poke_p3.txt](collections/x1xhlol/Poke/Poke_p3.txt) | prompt-document | 54 | 5,493 B |
+| [x1xhlol / Poke/Poke_p4.txt](collections/x1xhlol/Poke/Poke_p4.txt) | prompt-document | 55 | 5,890 B |
+| [x1xhlol / Poke/Poke_p5.txt](collections/x1xhlol/Poke/Poke_p5.txt) | prompt-document | 24 | 1,158 B |
+| [x1xhlol / Poke/Poke_p6.txt](collections/x1xhlol/Poke/Poke_p6.txt) | prompt-document | 20 | 1,783 B |
+
+</details>
+
+<details>
+<summary><strong>Qoder</strong> — 3 prompt / tool documents</summary>
+
+[All Qoder artifacts](catalog/Qoder.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Qoder/prompt.txt](collections/x1xhlol/Qoder/prompt.txt) | prompt-document | 377 | 18,620 B |
+| [x1xhlol / Qoder/Quest Action.txt](collections/x1xhlol/Qoder/Quest%20Action.txt) | prompt-document | 190 | 12,357 B |
+| [x1xhlol / Qoder/Quest Design.txt](collections/x1xhlol/Qoder/Quest%20Design.txt) | prompt-document | 504 | 26,165 B |
+
+</details>
+
+<details>
 <summary><strong>Qwen</strong> — 3 prompt / tool documents</summary>
 
 [All Qwen artifacts](catalog/Qwen.md)
@@ -918,6 +1402,159 @@ The expandable lists below contain every path classified as a **prompt document*
 | [qwen3.6-plus.md](archive/Qwen/qwen3.6-plus.md) | prompt-document | 232 | 6,703 B |
 | [qwen3.8-max.md](archive/Qwen/qwen3.8-max.md) | prompt-document | 107 | 2,415 B |
 | [qwen4.0-max.md](archive/Qwen/qwen4.0-max.md) | prompt-document | 187 | 5,441 B |
+
+</details>
+
+<details>
+<summary><strong>QwenCode</strong> — 1 prompt / tool documents</summary>
+
+[All QwenCode artifacts](catalog/QwenCode.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Open Source prompts/Qwen Code/Agent Prompt (gpt.5.6.sol) 2026-09-11.txt](collections/x1xhlol/Open%20Source%20prompts/Qwen%20Code/Agent%20Prompt%20%28gpt.5.6.sol%29%202026-09-11.txt) | prompt-document | 290 | 28,306 B |
+
+</details>
+
+<details>
+<summary><strong>Replit</strong> — 2 prompt / tool documents</summary>
+
+[All Replit artifacts](catalog/Replit.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Replit/Prompt.txt](collections/x1xhlol/Replit/Prompt.txt) | prompt-document | 137 | 8,110 B |
+| [x1xhlol / Replit/Tools.json](collections/x1xhlol/Replit/Tools.json) | tool-definition | 376 | 25,003 B |
+
+</details>
+
+<details>
+<summary><strong>RooCode</strong> — 1 prompt / tool documents</summary>
+
+[All RooCode artifacts](catalog/RooCode.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Open Source prompts/RooCode/Prompt.txt](collections/x1xhlol/Open%20Source%20prompts/RooCode/Prompt.txt) | prompt-document | 665 | 43,961 B |
+
+</details>
+
+<details>
+<summary><strong>Samedev</strong> — 2 prompt / tool documents</summary>
+
+[All Samedev artifacts](catalog/Samedev.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Same.dev/Prompt.txt](collections/x1xhlol/Same.dev/Prompt.txt) | prompt-document | 315 | 34,890 B |
+| [x1xhlol / Same.dev/Tools.json](collections/x1xhlol/Same.dev/Tools.json) | tool-definition | 401 | 22,357 B |
+
+</details>
+
+<details>
+<summary><strong>Trae</strong> — 3 prompt / tool documents</summary>
+
+[All Trae artifacts](catalog/Trae.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Trae/Builder Prompt.txt](collections/x1xhlol/Trae/Builder%20Prompt.txt) | prompt-document | 266 | 18,569 B |
+| [x1xhlol / Trae/Builder Tools.json](collections/x1xhlol/Trae/Builder%20Tools.json) | tool-definition | 221 | 8,264 B |
+| [x1xhlol / Trae/Chat Prompt.txt](collections/x1xhlol/Trae/Chat%20Prompt.txt) | prompt-document | 112 | 8,443 B |
+
+</details>
+
+<details>
+<summary><strong>TraycerAI</strong> — 3 prompt / tool documents</summary>
+
+[All TraycerAI artifacts](catalog/TraycerAI.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Traycer AI/phase_mode_prompts.txt](collections/x1xhlol/Traycer%20AI/phase_mode_prompts.txt) | prompt-document | 46 | 3,842 B |
+| [x1xhlol / Traycer AI/phase_mode_tools.json](collections/x1xhlol/Traycer%20AI/phase_mode_tools.json) | tool-definition | 336 | 18,618 B |
+| [x1xhlol / Traycer AI/plan_mode_tools.json](collections/x1xhlol/Traycer%20AI/plan_mode_tools.json) | tool-definition | 345 | 16,752 B |
+
+</details>
+
+<details>
+<summary><strong>VSCode</strong> — 9 prompt / tool documents</summary>
+
+[All VSCode artifacts](catalog/VSCode.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / VSCode Agent/chat-titles.txt](collections/x1xhlol/VSCode%20Agent/chat-titles.txt) | prompt-document | 12 | 765 B |
+| [x1xhlol / VSCode Agent/claude-sonnet-4.txt](collections/x1xhlol/VSCode%20Agent/claude-sonnet-4.txt) | prompt-document | 130 | 9,910 B |
+| [x1xhlol / VSCode Agent/gemini-2.5-pro.txt](collections/x1xhlol/VSCode%20Agent/gemini-2.5-pro.txt) | prompt-document | 144 | 9,909 B |
+| [x1xhlol / VSCode Agent/gpt-4.1.txt](collections/x1xhlol/VSCode%20Agent/gpt-4.1.txt) | prompt-document | 141 | 11,082 B |
+| [x1xhlol / VSCode Agent/gpt-4o.txt](collections/x1xhlol/VSCode%20Agent/gpt-4o.txt) | prompt-document | 95 | 7,876 B |
+| [x1xhlol / VSCode Agent/gpt-5-mini.txt](collections/x1xhlol/VSCode%20Agent/gpt-5-mini.txt) | prompt-document | 216 | 25,257 B |
+| [x1xhlol / VSCode Agent/gpt-5.txt](collections/x1xhlol/VSCode%20Agent/gpt-5.txt) | prompt-document | 233 | 25,579 B |
+| [x1xhlol / VSCode Agent/nes-tab-completion.txt](collections/x1xhlol/VSCode%20Agent/nes-tab-completion.txt) | prompt-document | 167 | 8,910 B |
+| [x1xhlol / VSCode Agent/Prompt.txt](collections/x1xhlol/VSCode%20Agent/Prompt.txt) | prompt-document | 404 | 21,032 B |
+
+</details>
+
+<details>
+<summary><strong>Warpdev</strong> — 1 prompt / tool documents</summary>
+
+[All Warpdev artifacts](catalog/Warpdev.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Warp.dev/Prompt.txt](collections/x1xhlol/Warp.dev/Prompt.txt) | prompt-document | 163 | 14,595 B |
+
+</details>
+
+<details>
+<summary><strong>Windsurf</strong> — 2 prompt / tool documents</summary>
+
+[All Windsurf artifacts](catalog/Windsurf.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Windsurf/Prompt Wave 11.txt](collections/x1xhlol/Windsurf/Prompt%20Wave%2011.txt) | prompt-document | 125 | 11,699 B |
+| [x1xhlol / Windsurf/Tools Wave 11.txt](collections/x1xhlol/Windsurf/Tools%20Wave%2011.txt) | prompt-document | 382 | 32,843 B |
+
+</details>
+
+<details>
+<summary><strong>Xcode</strong> — 6 prompt / tool documents</summary>
+
+[All Xcode artifacts](catalog/Xcode.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Xcode/DocumentAction.txt](collections/x1xhlol/Xcode/DocumentAction.txt) | prompt-document | 18 | 374 B |
+| [x1xhlol / Xcode/ExplainAction.txt](collections/x1xhlol/Xcode/ExplainAction.txt) | prompt-document | 15 | 245 B |
+| [x1xhlol / Xcode/MessageAction.txt](collections/x1xhlol/Xcode/MessageAction.txt) | prompt-document | 13 | 235 B |
+| [x1xhlol / Xcode/PlaygroundAction.txt](collections/x1xhlol/Xcode/PlaygroundAction.txt) | prompt-document | 20 | 414 B |
+| [x1xhlol / Xcode/PreviewAction.txt](collections/x1xhlol/Xcode/PreviewAction.txt) | prompt-document | 58 | 1,938 B |
+| [x1xhlol / Xcode/System.txt](collections/x1xhlol/Xcode/System.txt) | prompt-document | 69 | 4,009 B |
+
+</details>
+
+<details>
+<summary><strong>ZaiCode</strong> — 1 prompt / tool documents</summary>
+
+[All ZaiCode artifacts](catalog/ZaiCode.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / Z.ai Code/prompt.txt](collections/x1xhlol/Z.ai%20Code/prompt.txt) | prompt-document | 237 | 9,592 B |
+
+</details>
+
+<details>
+<summary><strong>v0</strong> — 2 prompt / tool documents</summary>
+
+[All v0 artifacts](catalog/v0.md)
+
+| Document | Kind | Lines | Size |
+| --- | --- | ---: | ---: |
+| [x1xhlol / v0 Prompts and Tools/Prompt.txt](collections/x1xhlol/v0%20Prompts%20and%20Tools/Prompt.txt) | prompt-document | 989 | 46,186 B |
+| [x1xhlol / v0 Prompts and Tools/Tools.json](collections/x1xhlol/v0%20Prompts%20and%20Tools/Tools.json) | tool-definition | 326 | 28,966 B |
 
 </details>
 
@@ -955,4 +1592,4 @@ The expandable lists below contain every path classified as a **prompt document*
 
 ## Credits
 
-Source collection: **[asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks)** and its contributors. Provider attribution follows that collection. Original Atlas tools, catalog design, and documentation: **[Code-R-Love](https://github.com/Code-R-Love)**, with AI-assisted development. [Provenance](docs/SOURCES.md).
+Source collections and project authors are credited in the **[source registry](catalog/SOURCES.md)**. The primary archive is from asgeirtj/system_prompts_leaks and its contributors; additions preserve their original notices. Original Atlas tools, catalog design, and documentation: **[Code-R-Love](https://github.com/Code-R-Love)**, with AI-assisted development. [Provenance](docs/SOURCES.md).

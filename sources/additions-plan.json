@@ -1,0 +1,1698 @@
+{
+  "schemaVersion": 1,
+  "collections": [
+    {
+      "id": "x1xhlol",
+      "repository": "x1xhlol/system-prompts-and-models-of-ai-tools",
+      "sourceType": "community-capture",
+      "license": "GPL-3.0",
+      "licenses": [
+        "LICENSE.md"
+      ],
+      "commit": "162db92f54d717d8ebd12292e155aeef32bb4b3c",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "sourcePath": "Anthropic/Claude Code 2.0.txt",
+          "blob": "ad39f48d2be095103240f3e7702d59d5f2ed2a0b",
+          "mode": "100644",
+          "bytes": 57324,
+          "provider": "Anthropic",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Anthropic/Claude Code/Prompt.txt",
+          "blob": "475e45e40653fa2315955f8130d0472e9f860775",
+          "mode": "100644",
+          "bytes": 13019,
+          "provider": "Anthropic",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Anthropic/Claude Code/Tools.json",
+          "blob": "2645d6858ef393b21ca990d9f9fdc26239c25370",
+          "mode": "100644",
+          "bytes": 48962,
+          "provider": "Anthropic",
+          "kind": "tool-definition"
+        },
+        {
+          "sourcePath": "Anthropic/Claude Fable 5.txt",
+          "blob": "5206253f75c8cc59a501b156d1a367eb87fe4718",
+          "mode": "100644",
+          "bytes": 119995,
+          "provider": "Anthropic",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Anthropic/Claude Sonnet 4.6.txt",
+          "blob": "c64ba22a30ba614b14daa65ae57cc1ba67ee399a",
+          "mode": "100644",
+          "bytes": 98989,
+          "provider": "Anthropic",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Anthropic/Claude Sonnet 5 Tools.txt",
+          "blob": "dc3378e183dc43c43a67586868d8b95cac6603a6",
+          "mode": "100644",
+          "bytes": 33246,
+          "provider": "Anthropic",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Anthropic/Claude Sonnet 5.txt",
+          "blob": "a7e68cead718efcc6e04b0cf217fe8839b6cd0fe",
+          "mode": "100644",
+          "bytes": 55746,
+          "provider": "Anthropic",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Anthropic/Claude for Chrome/Prompt.txt",
+          "blob": "8492831a121667f111697c3edcdcf6de44c2308b",
+          "mode": "100644",
+          "bytes": 43595,
+          "provider": "Anthropic",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Anthropic/Claude for Chrome/Tools.json",
+          "blob": "8b11d5919ca8e6e0c92c8b3fd1699caf19955b72",
+          "mode": "100644",
+          "bytes": 24056,
+          "provider": "Anthropic",
+          "kind": "tool-definition"
+        },
+        {
+          "sourcePath": "Anthropic/Sonnet 4.5 Prompt.txt",
+          "blob": "585ef7ed838b62d5f2a6a9fce250e532cfaa9f0e",
+          "mode": "100644",
+          "bytes": 43200,
+          "provider": "Anthropic",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Augment Code/claude-4-sonnet-agent-prompts.txt",
+          "blob": "074868802892a34327a609553884e7ee49235fe3",
+          "mode": "100644",
+          "bytes": 10836,
+          "provider": "AugmentCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Augment Code/claude-4-sonnet-tools.json",
+          "blob": "21147b427dfaba9b2311d91725caa3b053176148",
+          "mode": "100644",
+          "bytes": 28992,
+          "provider": "AugmentCode",
+          "kind": "tool-definition"
+        },
+        {
+          "sourcePath": "Augment Code/gpt-5-agent-prompts.txt",
+          "blob": "7a23f099b5ae6e41fd6e1cb30a25893070d3a0a5",
+          "mode": "100644",
+          "bytes": 15035,
+          "provider": "AugmentCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Augment Code/gpt-5-tools.json",
+          "blob": "215983a7b4d02561169f05fa882be84fcc0934e1",
+          "mode": "100644",
+          "bytes": 19181,
+          "provider": "AugmentCode",
+          "kind": "tool-definition"
+        },
+        {
+          "sourcePath": "Cluely/Default Prompt.txt",
+          "blob": "5699a15309734537b930cc8da94072a1043b48c7",
+          "mode": "100644",
+          "bytes": 4534,
+          "provider": "Cluely",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Cluely/Enterprise Prompt.txt",
+          "blob": "e1a138b392979c5baa13e32df4652b59ac13af8c",
+          "mode": "100644",
+          "bytes": 21306,
+          "provider": "Cluely",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "CodeBuddy Prompts/Chat Prompt.txt",
+          "blob": "1dd088ffd90dc3a88f232b75ac23cd7c52a6569a",
+          "mode": "100644",
+          "bytes": 1558,
+          "provider": "CodeBuddy",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "CodeBuddy Prompts/Craft Prompt.txt",
+          "blob": "8a08d310593f30e8f5a26a90e5c0264f2f060f37",
+          "mode": "100644",
+          "bytes": 40617,
+          "provider": "CodeBuddy",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Comet Assistant/System Prompt.txt",
+          "blob": "597b511d5a02c19632480c4f94e0282690bebdf6",
+          "mode": "100644",
+          "bytes": 53840,
+          "provider": "Comet",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Comet Assistant/tools.json",
+          "blob": "5a836e00c575f25080fd55659feb2048b61e9a1e",
+          "mode": "100644",
+          "bytes": 7559,
+          "provider": "Comet",
+          "kind": "tool-definition"
+        },
+        {
+          "sourcePath": "Cursor Prompts/Agent CLI Prompt 2025-08-07.txt",
+          "blob": "14f9422fef6ca3efb59ddb02fb161125c28e0b77",
+          "mode": "100644",
+          "bytes": 14067,
+          "provider": "Cursor",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Cursor Prompts/Agent Prompt 2.0.txt",
+          "blob": "d0065dec52b67b4592daddb1d376a2cf5809f1cb",
+          "mode": "100644",
+          "bytes": 38844,
+          "provider": "Cursor",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Cursor Prompts/Agent Prompt 2025-09-03.txt",
+          "blob": "b65c937ca0b6094c4b0af668f1fdea28dbd8b44e",
+          "mode": "100644",
+          "bytes": 19028,
+          "provider": "Cursor",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Cursor Prompts/Agent Prompt v1.0.txt",
+          "blob": "000f712f6513c44271f858d514b1e2086cfb98cb",
+          "mode": "100644",
+          "bytes": 9023,
+          "provider": "Cursor",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Cursor Prompts/Agent Prompt v1.2.txt",
+          "blob": "e087b7ab042744679479b099e5fcc394deeb58ef",
+          "mode": "100644",
+          "bytes": 32197,
+          "provider": "Cursor",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Cursor Prompts/Agent Tools v1.0.json",
+          "blob": "194575ceab8b9d208c57db7e163d733e437c84f5",
+          "mode": "100644",
+          "bytes": 23545,
+          "provider": "Cursor",
+          "kind": "tool-definition"
+        },
+        {
+          "sourcePath": "Cursor Prompts/Chat Prompt.txt",
+          "blob": "545b08582692455095a7d10362dc7d4818f17b87",
+          "mode": "100644",
+          "bytes": 12569,
+          "provider": "Cursor",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Devin AI/DeepWiki Prompt.txt",
+          "blob": "c8a4a29a2aafad0d0c91a4837ee554dd270faccb",
+          "mode": "100644",
+          "bytes": 5505,
+          "provider": "DevinAI",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Devin AI/Prompt.txt",
+          "blob": "f0f8430eadd0a4ce699e15cdb712336eb94c62f4",
+          "mode": "100644",
+          "bytes": 34714,
+          "provider": "DevinAI",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Emergent/Prompt.txt",
+          "blob": "8d179d2b47d8445b97a2e2c00923c5316e85aefd",
+          "mode": "100644",
+          "bytes": 37424,
+          "provider": "Emergent",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Emergent/Tools.json",
+          "blob": "ef92120335c789e432888fe819324b2681a81538",
+          "mode": "100644",
+          "bytes": 7880,
+          "provider": "Emergent",
+          "kind": "tool-definition"
+        },
+        {
+          "sourcePath": "Google/Antigravity/Fast Prompt.txt",
+          "blob": "4b3557ac7f6ac9590c14ad7d99e7d4ef5ec55139",
+          "mode": "100644",
+          "bytes": 40995,
+          "provider": "Google",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Google/Antigravity/planning-mode.txt",
+          "blob": "c181e2cf9748338b431a674c1f52f86985d2605e",
+          "mode": "100644",
+          "bytes": 22325,
+          "provider": "Google",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Google/Gemini/AI Studio vibe-coder.txt",
+          "blob": "70c55cccf8311c800b0933253892c74463029338",
+          "mode": "100644",
+          "bytes": 62552,
+          "provider": "Google",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Junie/Prompt.txt",
+          "blob": "8c65d90bf836b194966908fd5d9cbb55b31c1bff",
+          "mode": "100644",
+          "bytes": 6184,
+          "provider": "Junie",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Kiro/Mode_Clasifier_Prompt.txt",
+          "blob": "bcc2d21860bf7b7977680fe9bcfd28de365986aa",
+          "mode": "100644",
+          "bytes": 2883,
+          "provider": "Kiro",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Kiro/Spec_Prompt.txt",
+          "blob": "ec523b0d8f64b12cc223a26896592c299c679cdb",
+          "mode": "100644",
+          "bytes": 31947,
+          "provider": "Kiro",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Kiro/Vibe_Prompt.txt",
+          "blob": "1ad2699d7c7bad2dc52b056bf3117c18ef65a3e1",
+          "mode": "100644",
+          "bytes": 14151,
+          "provider": "Kiro",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "LICENSE.md",
+          "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "mode": "100644",
+          "bytes": 35149,
+          "provider": "SourceLicenses",
+          "kind": "license"
+        },
+        {
+          "sourcePath": "Leap.new/Prompts.txt",
+          "blob": "af54d9b0c42ec4352ef3ef9ba1c583552ecd15d3",
+          "mode": "100644",
+          "bytes": 52456,
+          "provider": "Leapnew",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Leap.new/tools.json",
+          "blob": "fe2880d54586cedaf6075ec10d73b95b839afecc",
+          "mode": "100644",
+          "bytes": 16553,
+          "provider": "Leapnew",
+          "kind": "tool-definition"
+        },
+        {
+          "sourcePath": "Lovable/Agent Prompt.txt",
+          "blob": "499a60d48efbbb288f9415c58fb6f44d7a2823c0",
+          "mode": "100644",
+          "bytes": 20301,
+          "provider": "Lovable",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Lovable/Agent Tools.json",
+          "blob": "59830f8e463bd4e277c7aca40297e73ba989f99b",
+          "mode": "100644",
+          "bytes": 27944,
+          "provider": "Lovable",
+          "kind": "tool-definition"
+        },
+        {
+          "sourcePath": "Manus Agent Tools & Prompt/Agent loop.txt",
+          "blob": "8ee53f47b9dc781cd0abe0da5d9ba4e2f148a619",
+          "mode": "100644",
+          "bytes": 2147,
+          "provider": "Manus",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Manus Agent Tools & Prompt/Modules.txt",
+          "blob": "fa0fdcc2428a1f333b10434045213c5b11cc9303",
+          "mode": "100644",
+          "bytes": 12224,
+          "provider": "Manus",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Manus Agent Tools & Prompt/Prompt.txt",
+          "blob": "c1f4c41c0a6d11766e1b04bff05e59955ef5541c",
+          "mode": "100644",
+          "bytes": 10209,
+          "provider": "Manus",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Manus Agent Tools & Prompt/tools.json",
+          "blob": "1a76dd65c0e8902d08bec23c93a011e3b09b131f",
+          "mode": "100644",
+          "bytes": 18501,
+          "provider": "Manus",
+          "kind": "tool-definition"
+        },
+        {
+          "sourcePath": "NotionAi/Prompt.txt",
+          "blob": "338876fac3902f39960b4f2329a80aa7cbd88adf",
+          "mode": "100644",
+          "bytes": 32081,
+          "provider": "Notion",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "NotionAi/tools.json",
+          "blob": "6ac8c2c99b3b27717eff2f4ba724263c5c66ae43",
+          "mode": "100644",
+          "bytes": 34889,
+          "provider": "Notion",
+          "kind": "tool-definition"
+        },
+        {
+          "sourcePath": "Open Source prompts/Bolt/Prompt.txt",
+          "blob": "8cf89624d7e14194fa0a165856ef0dc1e8189ab1",
+          "mode": "100644",
+          "bytes": 21945,
+          "provider": "Bolt",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/Cline/Prompt.txt",
+          "blob": "877c60149249698b3752e5fae8ac51a7f09ce4ba",
+          "mode": "100644",
+          "bytes": 47083,
+          "provider": "Cline",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/Codex CLI/Prompt.txt",
+          "blob": "b200424f63aa924e8bf55b01a4bdcf4629260bfc",
+          "mode": "100644",
+          "bytes": 4848,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/Codex CLI/openai-codex-cli-system-prompt-20250820.txt",
+          "blob": "ff5c2acde6aa0453166a72cf01f2edd9638f8408",
+          "mode": "100644",
+          "bytes": 23864,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/Gemini CLI/google-gemini-cli-system-prompt.txt",
+          "blob": "9b51d614ed3a15d54edad9367396d483a743e21f",
+          "mode": "100644",
+          "bytes": 18976,
+          "provider": "GeminiCLI",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/Hermes/Agent Prompt (nemotron.3.5.lightning-free) 2026-09-11.txt",
+          "blob": "97f27972e2559de4d27a30b842a73a41abb63002",
+          "mode": "100644",
+          "bytes": 14129,
+          "provider": "Hermes",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/Kilo Code/Agent Prompt (kilo.auto-free) 2026-09-11.txt",
+          "blob": "f67b295750aa045d9230ca496286818678f4e9b0",
+          "mode": "100644",
+          "bytes": 11322,
+          "provider": "KiloCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/Lumo/Prompt.txt",
+          "blob": "170878c7f5e2737af2131c3589f27a0c2da135a7",
+          "mode": "100644",
+          "bytes": 8253,
+          "provider": "Lumo",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/MiMo Code/Agent Prompt (mimo.v2.5) 2026-09-11.txt",
+          "blob": "6f9fcf4c35c82664d8ee252d98f67cf6dabcad36",
+          "mode": "100644",
+          "bytes": 50823,
+          "provider": "MiMoCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/OpenCode/Agent Prompt (big.pickle) 2026-09-11.txt",
+          "blob": "e21e73a58ae13c396caa714a827a8f01c74e1446",
+          "mode": "100644",
+          "bytes": 9622,
+          "provider": "OpenCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/OpenCode/Agent Prompt (gpt.5.6.sol) 2026-09-11.txt",
+          "blob": "f2a99875bcd583c7c86b61bad2d5f1c2a38ca570",
+          "mode": "100644",
+          "bytes": 10344,
+          "provider": "OpenCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/OpenCode/Agent Prompt (ling.3.0.flash.fin-free) 2026-09-11.txt",
+          "blob": "374a8bb47188274c8338c9b130aad14ff6dc08a1",
+          "mode": "100644",
+          "bytes": 9648,
+          "provider": "OpenCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/OpenCode/Agent Prompt (mimo.v2.5-free) 2026-09-11.txt",
+          "blob": "f4961db4b259e161acd3f26f074ee7e72d84651d",
+          "mode": "100644",
+          "bytes": 9630,
+          "provider": "OpenCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/OpenCode/Agent Prompt (muse.spark.1.2.contributor-free) 2026-09-11.txt",
+          "blob": "1a1ba8272c191a840204a6fd5d9d127150af124f",
+          "mode": "100644",
+          "bytes": 10287,
+          "provider": "OpenCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/OpenCode/Agent Prompt (nemotron.3.5.lightning-free) 2026-09-11.txt",
+          "blob": "30baf3b8f0ed766c7a2bf09fa710f51169b988be",
+          "mode": "100644",
+          "bytes": 9656,
+          "provider": "OpenCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/OpenCode/Agent Prompt (nemotron.3.ultra-free) 2026-09-11.txt",
+          "blob": "ad516e165ebf787dd2851da8a95713f64ba57dbc",
+          "mode": "100644",
+          "bytes": 9644,
+          "provider": "OpenCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/Qwen Code/Agent Prompt (gpt.5.6.sol) 2026-09-11.txt",
+          "blob": "f345c8160ecaef82572f9918cc2843781cbe7d5d",
+          "mode": "100644",
+          "bytes": 28306,
+          "provider": "QwenCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Open Source prompts/RooCode/Prompt.txt",
+          "blob": "29580beccdba3286e81a63cd10f827ce2ad93363",
+          "mode": "100644",
+          "bytes": 43961,
+          "provider": "RooCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Orchids.app/Decision-making prompt.txt",
+          "blob": "822ee79ff9745ebb50bf30297ab05cb494d36f14",
+          "mode": "100644",
+          "bytes": 6820,
+          "provider": "Orchidsapp",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Orchids.app/System Prompt.txt",
+          "blob": "657fbd2a9d973f91216a6a2b6a2523bb080e6cf0",
+          "mode": "100644",
+          "bytes": 58779,
+          "provider": "Orchidsapp",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Perplexity/Prompt.txt",
+          "blob": "17792de747f3c32048448887bf80a77957f6d7e8",
+          "mode": "100644",
+          "bytes": 9585,
+          "provider": "Perplexity",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Poke/Poke agent.txt",
+          "blob": "a6b131f069faf370f14022d9fcefb34edb960189",
+          "mode": "100644",
+          "bytes": 12159,
+          "provider": "Poke",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Poke/Poke_p1.txt",
+          "blob": "6ec624cbc4b7dd026bcdf06a9aa8b3686d93e749",
+          "mode": "100644",
+          "bytes": 10153,
+          "provider": "Poke",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Poke/Poke_p2.txt",
+          "blob": "a0e7b950f6d33d6c672c1d8bc7ec01bc3ebf8e54",
+          "mode": "100644",
+          "bytes": 2440,
+          "provider": "Poke",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Poke/Poke_p3.txt",
+          "blob": "7ca41eee3ced3c11570f26d0a193fc37014b479c",
+          "mode": "100644",
+          "bytes": 5493,
+          "provider": "Poke",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Poke/Poke_p4.txt",
+          "blob": "71d08b0de9824ee612d0eb93f6228c022635abec",
+          "mode": "100644",
+          "bytes": 5890,
+          "provider": "Poke",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Poke/Poke_p5.txt",
+          "blob": "18cda7cda2f48bd14912cdfa74aae81859da119b",
+          "mode": "100644",
+          "bytes": 1158,
+          "provider": "Poke",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Poke/Poke_p6.txt",
+          "blob": "749fd8d9c726155fa4ed40a22763d11f91cd99ac",
+          "mode": "100644",
+          "bytes": 1783,
+          "provider": "Poke",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Qoder/Quest Action.txt",
+          "blob": "e617cf125720ca12e1712dc268a327424886a168",
+          "mode": "100644",
+          "bytes": 12357,
+          "provider": "Qoder",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Qoder/Quest Design.txt",
+          "blob": "6e7c25a9f6d81d5dc7bfdfd1b276a2d5d33c3a7c",
+          "mode": "100644",
+          "bytes": 26165,
+          "provider": "Qoder",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Qoder/prompt.txt",
+          "blob": "341d30d057adc5a9a5291845f569fd057aad9da4",
+          "mode": "100644",
+          "bytes": 18620,
+          "provider": "Qoder",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Replit/Prompt.txt",
+          "blob": "409884565918bdef17c88c45713cd2c4c0e13d33",
+          "mode": "100644",
+          "bytes": 8110,
+          "provider": "Replit",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Replit/Tools.json",
+          "blob": "113eb1b7d66cd4e5cd7ad466fd8740e9707d3dfd",
+          "mode": "100644",
+          "bytes": 25003,
+          "provider": "Replit",
+          "kind": "tool-definition"
+        },
+        {
+          "sourcePath": "Same.dev/Prompt.txt",
+          "blob": "d3f9a071360c4b49786505fbe3856d80ad3abb93",
+          "mode": "100644",
+          "bytes": 34890,
+          "provider": "Samedev",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Same.dev/Tools.json",
+          "blob": "e23289c4dc8a46b4fa14c30e43dd00e17ab5b579",
+          "mode": "100644",
+          "bytes": 22357,
+          "provider": "Samedev",
+          "kind": "tool-definition"
+        },
+        {
+          "sourcePath": "Trae/Builder Prompt.txt",
+          "blob": "f767942a972e8ea0d0db8895427cbdeac6f95bdd",
+          "mode": "100644",
+          "bytes": 18569,
+          "provider": "Trae",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Trae/Builder Tools.json",
+          "blob": "9a824d18eb592673597f369ae70e43d04362e7eb",
+          "mode": "100644",
+          "bytes": 8264,
+          "provider": "Trae",
+          "kind": "tool-definition"
+        },
+        {
+          "sourcePath": "Trae/Chat Prompt.txt",
+          "blob": "4318a59fff1e658140230021c0676c30cf74c95c",
+          "mode": "100644",
+          "bytes": 8443,
+          "provider": "Trae",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Traycer AI/phase_mode_prompts.txt",
+          "blob": "e90584719c682d908aeee06282bd8dc6eb8f00b3",
+          "mode": "100644",
+          "bytes": 3842,
+          "provider": "TraycerAI",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Traycer AI/phase_mode_tools.json",
+          "blob": "16a0b21be944eb1e66a2a49e4fa3acca8d8b57a8",
+          "mode": "100644",
+          "bytes": 18618,
+          "provider": "TraycerAI",
+          "kind": "tool-definition"
+        },
+        {
+          "sourcePath": "Traycer AI/plan_mode_tools.json",
+          "blob": "34816b9061fcc8ba8cf85534cd90ad1228832895",
+          "mode": "100644",
+          "bytes": 16752,
+          "provider": "TraycerAI",
+          "kind": "tool-definition"
+        },
+        {
+          "sourcePath": "VSCode Agent/Prompt.txt",
+          "blob": "1141d4e8cb53e89b0e0bb12bc840da7d60eba709",
+          "mode": "100644",
+          "bytes": 21032,
+          "provider": "VSCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "VSCode Agent/chat-titles.txt",
+          "blob": "a711612d77967ef28e60af98b1b76ac74ee40f91",
+          "mode": "100644",
+          "bytes": 765,
+          "provider": "VSCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "VSCode Agent/claude-sonnet-4.txt",
+          "blob": "5081f3e67c44020fa45309a141be7a418e5a0a15",
+          "mode": "100644",
+          "bytes": 9910,
+          "provider": "VSCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "VSCode Agent/gemini-2.5-pro.txt",
+          "blob": "64cb4080e5a020658627dc3f4c98728655b629a3",
+          "mode": "100644",
+          "bytes": 9909,
+          "provider": "VSCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "VSCode Agent/gpt-4.1.txt",
+          "blob": "8d0c686a935f0e432fd2e8a4620476ab80f78fa1",
+          "mode": "100644",
+          "bytes": 11082,
+          "provider": "VSCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "VSCode Agent/gpt-4o.txt",
+          "blob": "fba0fa0eaae6418c814e84c5b419a156d86e048e",
+          "mode": "100644",
+          "bytes": 7876,
+          "provider": "VSCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "VSCode Agent/gpt-5-mini.txt",
+          "blob": "852583f1e88c7936af082318fc00ab490d10ca23",
+          "mode": "100644",
+          "bytes": 25257,
+          "provider": "VSCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "VSCode Agent/gpt-5.txt",
+          "blob": "2a1ee4e01643328981b13e7ac6bb555348575622",
+          "mode": "100644",
+          "bytes": 25579,
+          "provider": "VSCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "VSCode Agent/nes-tab-completion.txt",
+          "blob": "6057093dc7b3e70bf0c7f54654f74e7081a34aef",
+          "mode": "100644",
+          "bytes": 8910,
+          "provider": "VSCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Warp.dev/Prompt.txt",
+          "blob": "145f349b702a9ed0b475b4465d1858383f1dc60f",
+          "mode": "100644",
+          "bytes": 14595,
+          "provider": "Warpdev",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Windsurf/Prompt Wave 11.txt",
+          "blob": "bf23cbadd91161c44465b486eecd9cee117957b9",
+          "mode": "100644",
+          "bytes": 11699,
+          "provider": "Windsurf",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Windsurf/Tools Wave 11.txt",
+          "blob": "39508fe9f06e6115d158aeddc8bdc220aaf9fff1",
+          "mode": "100644",
+          "bytes": 32843,
+          "provider": "Windsurf",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Xcode/DocumentAction.txt",
+          "blob": "fbe33a74f7efad4c45c13820249b71c8babc8003",
+          "mode": "100644",
+          "bytes": 374,
+          "provider": "Xcode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Xcode/ExplainAction.txt",
+          "blob": "f4769390ad8e091eb85550a4705246657ac62e3e",
+          "mode": "100644",
+          "bytes": 245,
+          "provider": "Xcode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Xcode/MessageAction.txt",
+          "blob": "f4e93844e104f5914153946379f1ca5e3de85114",
+          "mode": "100644",
+          "bytes": 235,
+          "provider": "Xcode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Xcode/PlaygroundAction.txt",
+          "blob": "f2c77bb761aed4f350ad284bee39d4345e7ffb4d",
+          "mode": "100644",
+          "bytes": 414,
+          "provider": "Xcode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Xcode/PreviewAction.txt",
+          "blob": "bcedc358e682b36c85b5463030f038c74e0bb156",
+          "mode": "100644",
+          "bytes": 1938,
+          "provider": "Xcode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Xcode/System.txt",
+          "blob": "c52b840caef248a73627c482eb448a0d3e139a2b",
+          "mode": "100644",
+          "bytes": 4009,
+          "provider": "Xcode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "Z.ai Code/prompt.txt",
+          "blob": "8b1c95a092b00b8c688b4d93dfae6d3dcde28a95",
+          "mode": "100644",
+          "bytes": 9592,
+          "provider": "ZaiCode",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "dia/Prompt.txt",
+          "blob": "1c192afc103fc472205a3ea142bc50b88e8e279a",
+          "mode": "100644",
+          "bytes": 17194,
+          "provider": "Dia",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "v0 Prompts and Tools/Prompt.txt",
+          "blob": "ecdecd594bcc76b2e60c1fc02bd2ae090542892b",
+          "mode": "100644",
+          "bytes": 46186,
+          "provider": "v0",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "v0 Prompts and Tools/Tools.json",
+          "blob": "e1d54d42a594edd4fabaff3c7160a61cc341372f",
+          "mode": "100644",
+          "bytes": 28966,
+          "provider": "v0",
+          "kind": "tool-definition"
+        }
+      ],
+      "selectionNotes": "Selected prompt text, runtime prompt templates/fragments, tool definitions, and applicable license notices. Not a full source-tree mirror. No source code is executed."
+    },
+    {
+      "id": "codex",
+      "repository": "openai/codex",
+      "sourceType": "project-published",
+      "license": "Apache-2.0",
+      "licenses": [
+        "LICENSE",
+        "NOTICE"
+      ],
+      "commit": "cfbdbdcc4a6308425c91e70d30fca332f1bdd530",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "sourcePath": "LICENSE",
+          "blob": "4606e72e042564097e8780d66c1d4dcb611869bd",
+          "mode": "100644",
+          "bytes": 10926,
+          "provider": "SourceLicenses",
+          "kind": "license"
+        },
+        {
+          "sourcePath": "NOTICE",
+          "blob": "2805899d56d0332d175cfc613c67d45d6f006db7",
+          "mode": "100644",
+          "bytes": 242,
+          "provider": "SourceLicenses",
+          "kind": "license"
+        },
+        {
+          "sourcePath": "codex-rs/core/gpt-5.1-codex-max_prompt.md",
+          "blob": "8e3f08fb514a6fe82376817aa0a0c960cfbc4656",
+          "mode": "100644",
+          "bytes": 7589,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/core/gpt-5.2-codex_prompt.md",
+          "blob": "8e3f08fb514a6fe82376817aa0a0c960cfbc4656",
+          "mode": "100644",
+          "bytes": 7589,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/core/gpt_5_1_prompt.md",
+          "blob": "da2ec674f79c6fccdb0c62cc5023b8eda83d09f0",
+          "mode": "100644",
+          "bytes": 24204,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/core/gpt_5_2_prompt.md",
+          "blob": "8aa188f5e1c507291f329033a94c7a38b9f3c7b8",
+          "mode": "100644",
+          "bytes": 21652,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/core/gpt_5_codex_prompt.md",
+          "blob": "88a569fa723a999da32146ccfdc4ec8bfc8da37c",
+          "mode": "100644",
+          "bytes": 6647,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/core/templates/agents/orchestrator.md",
+          "blob": "c4d4424f7d817c6fcac0becedc9a97ee040c8491",
+          "mode": "100644",
+          "bytes": 4972,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/core/templates/collab/experimental_prompt.md",
+          "blob": "1c390adec9b40168a0a5cdbc0681485c0b4980de",
+          "mode": "100644",
+          "bytes": 1353,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/core/templates/review/history_message_completed.md",
+          "blob": "1f8354f553f49922a032d7b8c57f80a8bb0701b1",
+          "mode": "100644",
+          "bytes": 245,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/core/templates/review/history_message_interrupted.md",
+          "blob": "1c7bd7300212612b9250c4cd4f06de8cb47cb398",
+          "mode": "100644",
+          "bytes": 264,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/core/templates/search_tool/request_plugin_install_description.md",
+          "blob": "437c8651e8532466f1fbe1993a6a8f2201c77f93",
+          "mode": "100644",
+          "bytes": 2173,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/core/templates/search_tool/tool_description.md",
+          "blob": "6472011c207abe5820ecdd5b10ff081d0268ca67",
+          "mode": "100644",
+          "bytes": 554,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/models-manager/prompt.md",
+          "blob": "907ff8b877026871b088f01f4366cea36e1f02cd",
+          "mode": "100644",
+          "bytes": 20903,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/compact/prompt.md",
+          "blob": "42fae605db8a71cb2becb7b4eabd1de963ccb7a3",
+          "mode": "100644",
+          "bytes": 426,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/compact/summary_prefix.md",
+          "blob": "62a7161b89b2d3834f50ae35dadb13ac3f0bd524",
+          "mode": "100644",
+          "bytes": 399,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/guardian/classifier_instructions.md",
+          "blob": "c18a6f7696ca0288d1ea79ab31a937bfa9dcfeed",
+          "mode": "100644",
+          "bytes": 10351,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/guardian/node_repl_policy.md",
+          "blob": "3111a000747c27b0d343d97a59fdb3efab4bce6e",
+          "mode": "100644",
+          "bytes": 2860,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/guardian/policy.md",
+          "blob": "a0c5ed2e32849d0fa3ffef637caa90e85c630d5b",
+          "mode": "100644",
+          "bytes": 8281,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/guardian/policy_template.md",
+          "blob": "db4b114fd3f68c8f78435bfd35a109a7a8f6ddff",
+          "mode": "100644",
+          "bytes": 9614,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/permissions/approval_policy/never.md",
+          "blob": "851609759cf5485889ef6baf3832e8b1ae643a3e",
+          "mode": "100644",
+          "bytes": 120,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/permissions/approval_policy/never_full_access.md",
+          "blob": "14cac5b310e2f312b3104ea6f4a4b9785979d9c3",
+          "mode": "100644",
+          "bytes": 36,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/permissions/approval_policy/on_request.md",
+          "blob": "092f375c13008091acb5902096b26b7bd3402d9c",
+          "mode": "100644",
+          "bytes": 3661,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/permissions/approval_policy/on_request_rule_request_permission.md",
+          "blob": "16d4101cca155cc7fe5048892754c79dcbece9ee",
+          "mode": "100644",
+          "bytes": 1725,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/permissions/approval_policy/unless_trusted.md",
+          "blob": "e997ef283993b7947c5ad8e7b0696954b12cf6e8",
+          "mode": "100644",
+          "bytes": 152,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/permissions/approved_prefixes.md",
+          "blob": "6693ed5fa2eb906f7d3a30f92cccfd50b3e113d4",
+          "mode": "100644",
+          "bytes": 108,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/permissions/sandbox_mode/danger_full_access.md",
+          "blob": "65d282ee65fc490656ffcf41dda4abc37ab4bf4a",
+          "mode": "100644",
+          "bytes": 201,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/permissions/sandbox_mode/read_only.md",
+          "blob": "a43320ae566258ed5945115068b0d6088f07198b",
+          "mode": "100644",
+          "bytes": 177,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/permissions/sandbox_mode/workspace_write.md",
+          "blob": "5d75aaffbef08e71c6def7f75a9e1f6e55b25717",
+          "mode": "100644",
+          "bytes": 281,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/persistent_mode.md",
+          "blob": "75bd534c7424107df3c7ee44154d4cd9a0948b4c",
+          "mode": "100644",
+          "bytes": 3367,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/realtime/backend_prompt.md",
+          "blob": "5ef55a0ce5bed59b3f025194d94aea5600bd3942",
+          "mode": "100644",
+          "bytes": 4913,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/realtime/realtime_end.md",
+          "blob": "abec16da03d372ca225243af470f2d3dc78baae8",
+          "mode": "100644",
+          "bytes": 223,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/realtime/realtime_start.md",
+          "blob": "3159a2b07f692388fba9715d6cd74de880fa5d26",
+          "mode": "100644",
+          "bytes": 796,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "codex-rs/prompts/templates/review/rubric.md",
+          "blob": "85e89cb7eeadb97fa9e4868d2b9977c87225506d",
+          "mode": "100644",
+          "bytes": 7685,
+          "provider": "Codex",
+          "kind": "prompt-document"
+        }
+      ],
+      "selectionNotes": "Selected prompt text, runtime prompt templates/fragments, tool definitions, and applicable license notices. Not a full source-tree mirror. No source code is executed."
+    },
+    {
+      "id": "cline",
+      "repository": "cline/cline",
+      "sourceType": "project-published",
+      "license": "Apache-2.0",
+      "licenses": [
+        "LICENSE",
+        "sdk/packages/shared/LICENSE",
+        "sdk/packages/core/LICENSE"
+      ],
+      "commit": "9989d14323e87ca176c90916100e9437751b9129",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "sourcePath": "LICENSE",
+          "blob": "05ae14a377caf4df24e26edde0c4f7b22ef3ef30",
+          "mode": "100644",
+          "bytes": 11344,
+          "provider": "SourceLicenses",
+          "kind": "license"
+        },
+        {
+          "sourcePath": "sdk/packages/core/LICENSE",
+          "blob": "05ae14a377caf4df24e26edde0c4f7b22ef3ef30",
+          "mode": "100644",
+          "bytes": 11344,
+          "provider": "SourceLicenses",
+          "kind": "license"
+        },
+        {
+          "sourcePath": "sdk/packages/core/src/cloud/computer-use-prompt.ts",
+          "blob": "1d82d5ce56c256213fe1eb30bce05e75f6087a2b",
+          "mode": "100644",
+          "bytes": 6021,
+          "provider": "Cline",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "sdk/packages/core/src/extensions/tools/team/subagent-prompts.ts",
+          "blob": "684d74714af2899b6115990403041c55f7360a7c",
+          "mode": "100644",
+          "bytes": 1189,
+          "provider": "Cline",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "sdk/packages/shared/LICENSE",
+          "blob": "05ae14a377caf4df24e26edde0c4f7b22ef3ef30",
+          "mode": "100644",
+          "bytes": 11344,
+          "provider": "SourceLicenses",
+          "kind": "license"
+        },
+        {
+          "sourcePath": "sdk/packages/shared/src/prompt/cline.ts",
+          "blob": "90f34c174744a8aa6d2238d034ac52ff67cbb746",
+          "mode": "100644",
+          "bytes": 8748,
+          "provider": "Cline",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "sdk/packages/shared/src/prompt/system/act.ts",
+          "blob": "76b68b049a8d940df1f0aafc3c2b4a0e1c60306f",
+          "mode": "100644",
+          "bytes": 3743,
+          "provider": "Cline",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "sdk/packages/shared/src/prompt/system/yolo.ts",
+          "blob": "21403b46f4b23914b77c0aa365b51dd1f3eccdc6",
+          "mode": "100644",
+          "bytes": 4607,
+          "provider": "Cline",
+          "kind": "prompt-source"
+        }
+      ],
+      "selectionNotes": "Selected prompt text, runtime prompt templates/fragments, tool definitions, and applicable license notices. Not a full source-tree mirror. No source code is executed."
+    },
+    {
+      "id": "aider",
+      "repository": "Aider-AI/aider",
+      "sourceType": "project-published",
+      "license": "Apache-2.0",
+      "licenses": [
+        "LICENSE.txt"
+      ],
+      "commit": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "sourcePath": "LICENSE.txt",
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "mode": "100644",
+          "bytes": 11358,
+          "provider": "SourceLicenses",
+          "kind": "license"
+        },
+        {
+          "sourcePath": "aider/coders/architect_prompts.py",
+          "blob": "2ac23f5fc19504ad288f6445369d1ec4b3ba34ee",
+          "mode": "100644",
+          "bytes": 1469,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/coders/ask_prompts.py",
+          "blob": "f48311c2c10bc8268e796eab6e50773839bdc867",
+          "mode": "100644",
+          "bytes": 1395,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/coders/base_prompts.py",
+          "blob": "36f991f1e2a9e5ca93424b855ca5c27b202947db",
+          "mode": "100644",
+          "bytes": 2384,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/coders/context_prompts.py",
+          "blob": "3c71a233463caa12a136315ec5c164fa65146204",
+          "mode": "100644",
+          "bytes": 3082,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/coders/editblock_fenced_prompts.py",
+          "blob": "79fa179d90f2995928cb8013bda5e4200c9e829b",
+          "mode": "100644",
+          "bytes": 4415,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/coders/editblock_func_prompts.py",
+          "blob": "c7f18b8689fbdf29f65b88b848c4aa3d087a7a63",
+          "mode": "100644",
+          "bytes": 886,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/coders/editblock_prompts.py",
+          "blob": "fc494af4f1de7776d55cd252f1b88e54e218123d",
+          "mode": "100644",
+          "bytes": 5723,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/coders/editor_diff_fenced_prompts.py",
+          "blob": "15b906f79c7b62cb71c4cba1d69f403955f2b059",
+          "mode": "100644",
+          "bytes": 272,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/coders/editor_editblock_prompts.py",
+          "blob": "0ec36b47f106d6da4b564d64ecc5d36548701db9",
+          "mode": "100644",
+          "bytes": 547,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/coders/editor_whole_prompts.py",
+          "blob": "39bc38f649247bc34f266266b12e85c5e93436c9",
+          "mode": "100644",
+          "bytes": 279,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/coders/help_prompts.py",
+          "blob": "4157f5e881467465d83adc94f050137c33b61e9c",
+          "mode": "100644",
+          "bytes": 1524,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/coders/patch_prompts.py",
+          "blob": "66832ee16c75865c6a302e71f05145c22f381e55",
+          "mode": "100644",
+          "bytes": 6012,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/coders/single_wholefile_func_prompts.py",
+          "blob": "f97a91be91974e4382d827160be0d21b090d25aa",
+          "mode": "100644",
+          "bytes": 867,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/coders/udiff_prompts.py",
+          "blob": "23d2d8f73222f8da621e2d368777024b67cbfb81",
+          "mode": "100644",
+          "bytes": 3320,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/coders/udiff_simple_prompts.py",
+          "blob": "cd3160e58cb970135eb5a310135f8930f85ad1ce",
+          "mode": "100644",
+          "bytes": 888,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/coders/wholefile_func_prompts.py",
+          "blob": "5f6b7baf397e9dfc24ce60d0918f623ab9381555",
+          "mode": "100644",
+          "bytes": 868,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/coders/wholefile_prompts.py",
+          "blob": "2f3868d6b3ebc7e972995a54a66285fb34342aa6",
+          "mode": "100644",
+          "bytes": 1869,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/prompts.py",
+          "blob": "912bc02c6594006515a76a422bb0a8aa0ac4b81c",
+          "mode": "100644",
+          "bytes": 2354,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "aider/watch_prompts.py",
+          "blob": "93f917f30fcd927d2b31ee2b4716600e2fd4ac8f",
+          "mode": "100644",
+          "bytes": 556,
+          "provider": "Aider",
+          "kind": "prompt-source"
+        }
+      ],
+      "selectionNotes": "Selected prompt text, runtime prompt templates/fragments, tool definitions, and applicable license notices. Not a full source-tree mirror. No source code is executed."
+    },
+    {
+      "id": "goose",
+      "repository": "aaif-goose/goose",
+      "sourceType": "project-published",
+      "license": "Apache-2.0",
+      "licenses": [
+        "LICENSE"
+      ],
+      "commit": "250d77def390b48065d22aa8841e1404361b69d8",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "sourcePath": "LICENSE",
+          "blob": "c83043d4494071fbd93ef245a14e573c5a8280c4",
+          "mode": "100644",
+          "bytes": 11341,
+          "provider": "SourceLicenses",
+          "kind": "license"
+        },
+        {
+          "sourcePath": "crates/goose/src/prompts/apps_create.md",
+          "blob": "ec553f9c3268ef70312aa6a19f2960c216cc1fc6",
+          "mode": "100644",
+          "bytes": 1132,
+          "provider": "Goose",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "crates/goose/src/prompts/apps_iterate.md",
+          "blob": "f248b3eee0de87775ca8a171b0d3226a01510fd4",
+          "mode": "100644",
+          "bytes": 1474,
+          "provider": "Goose",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "crates/goose/src/prompts/permission_judge.md",
+          "blob": "5030c84f878ee86f1572faf7fbb93df255fefe6a",
+          "mode": "100644",
+          "bytes": 408,
+          "provider": "Goose",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "crates/goose/src/prompts/session_name.md",
+          "blob": "b0878055fe4215448e8a1093400a3e1dad172aa0",
+          "mode": "100644",
+          "bytes": 1461,
+          "provider": "Goose",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "crates/goose/src/prompts/subagent_system.md",
+          "blob": "00c70062618f3a3a9d7628aee9be616566100f6b",
+          "mode": "100644",
+          "bytes": 1701,
+          "provider": "Goose",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "crates/goose/src/prompts/system.md",
+          "blob": "27a8d2fc9b454c2d82c476adc326b84ec0d306e0",
+          "mode": "100644",
+          "bytes": 1232,
+          "provider": "Goose",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "crates/goose/src/prompts/tiny_model_system.md",
+          "blob": "2a05d84160a505d815156d4e7f3cfa61a5073f59",
+          "mode": "100644",
+          "bytes": 839,
+          "provider": "Goose",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "crates/oi-kit-context-management/src/prompts/compaction.md",
+          "blob": "fe073103251fd66eac091f70d090e60ec54646bc",
+          "mode": "100644",
+          "bytes": 2593,
+          "provider": "Goose",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "crates/oi-kit-context-management/src/prompts/compaction_request.md",
+          "blob": "68a514e6aae2ef937cec67a1787a2af738108f79",
+          "mode": "100644",
+          "bytes": 3419,
+          "provider": "Goose",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "crates/oi-kit-context-management/src/prompts/compaction_summary.md",
+          "blob": "6098bacf91d7d21f875b147473eac7a141328b70",
+          "mode": "100644",
+          "bytes": 1438,
+          "provider": "Goose",
+          "kind": "prompt-document"
+        },
+        {
+          "sourcePath": "crates/oi-kit-local-inference/src/prompts/tiny_model_system.md",
+          "blob": "2a05d84160a505d815156d4e7f3cfa61a5073f59",
+          "mode": "100644",
+          "bytes": 839,
+          "provider": "Goose",
+          "kind": "prompt-document"
+        }
+      ],
+      "selectionNotes": "Selected prompt text, runtime prompt templates/fragments, tool definitions, and applicable license notices. Not a full source-tree mirror. No source code is executed."
+    },
+    {
+      "id": "continue",
+      "repository": "continuedev/continue",
+      "sourceType": "project-published",
+      "license": "Apache-2.0",
+      "licenses": [
+        "LICENSE"
+      ],
+      "commit": "5522c6f44ca0ac3528b37244818fbfa39b5af470",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "sourcePath": "LICENSE",
+          "blob": "c25dc1768217ba50d454fcc06290d66886512872",
+          "mode": "100644",
+          "bytes": 11348,
+          "provider": "SourceLicenses",
+          "kind": "license"
+        },
+        {
+          "sourcePath": "core/edit/lazy/prompts.ts",
+          "blob": "1f2b5c02614b70a91804f4676f14ddf13f43d407",
+          "mode": "100644",
+          "bytes": 2388,
+          "provider": "Continue",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "core/llm/templates/chat.test.ts",
+          "blob": "0bbe087ad85b35ab9c288cb131262208552d773c",
+          "mode": "100644",
+          "bytes": 12631,
+          "provider": "Continue",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "core/llm/templates/chat.ts",
+          "blob": "6067ad6142f9b504dcdafa0244c91e7a0ae1d846",
+          "mode": "100644",
+          "bytes": 8688,
+          "provider": "Continue",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "core/llm/templates/edit.ts",
+          "blob": "d3a7d390c011c5e2cf2ff087faeb3fb2fa9391cd",
+          "mode": "100644",
+          "bytes": 8656,
+          "provider": "Continue",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "core/llm/templates/edit/claude.ts",
+          "blob": "5ec103fa9af3e19fc05b2aab78d128838d1a4349",
+          "mode": "100644",
+          "bytes": 1461,
+          "provider": "Continue",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "core/llm/templates/edit/codestral.ts",
+          "blob": "5234ac6c60bf4a09b33ab3e534a454ba7806e9e7",
+          "mode": "100644",
+          "bytes": 2490,
+          "provider": "Continue",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "core/llm/templates/edit/gpt.ts",
+          "blob": "9f2ed7c6a714167a2d31fdb29cff0f06234a5629",
+          "mode": "100644",
+          "bytes": 3172,
+          "provider": "Continue",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "extensions/cli/src/systemMessage.ts",
+          "blob": "bdfbfbba044a9056ccc93fec9ba4c449b202dc3e",
+          "mode": "100644",
+          "bytes": 8916,
+          "provider": "Continue",
+          "kind": "prompt-source"
+        }
+      ],
+      "selectionNotes": "Selected prompt text, runtime prompt templates/fragments, tool definitions, and applicable license notices. Not a full source-tree mirror. No source code is executed."
+    },
+    {
+      "id": "gemini-cli",
+      "repository": "google-gemini/gemini-cli",
+      "sourceType": "project-published",
+      "license": "Apache-2.0",
+      "licenses": [
+        "LICENSE"
+      ],
+      "commit": "1d1e2a8ec4a3f062042beefc1992f8150b894a7b",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "sourcePath": "LICENSE",
+          "blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+          "mode": "100644",
+          "bytes": 11357,
+          "provider": "SourceLicenses",
+          "kind": "license"
+        },
+        {
+          "sourcePath": "packages/core/src/core/prompts.ts",
+          "blob": "48e70e4cf457fc456260017f1a10bf175c986ac7",
+          "mode": "100644",
+          "bytes": 1201,
+          "provider": "GeminiCLI",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "packages/core/src/prompts/snippets.legacy.ts",
+          "blob": "dac76c4a56f431b8e03644d32d3a5a8a2bdbfe4d",
+          "mode": "100644",
+          "bytes": 56912,
+          "provider": "GeminiCLI",
+          "kind": "prompt-source"
+        },
+        {
+          "sourcePath": "packages/core/src/prompts/snippets.ts",
+          "blob": "dab03248aac815a9104c7e94f57a255670510e25",
+          "mode": "100644",
+          "bytes": 70505,
+          "provider": "GeminiCLI",
+          "kind": "prompt-source"
+        }
+      ],
+      "selectionNotes": "Selected prompt text, runtime prompt templates/fragments, tool definitions, and applicable license notices. Not a full source-tree mirror. No source code is executed."
+    }
+  ]
+}

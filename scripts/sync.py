@@ -53,6 +53,14 @@ def import_snapshot(cache:Path,ref:str,root:Path=ROOT):
         if 'CC0 1.0 Universal' not in license_text:raise ValueError('Expected source CC0 notice is missing. Review the new license before importing.')
         source={'repository':UPSTREAM,'commit':commit,'commitDate':source_date,'importedAt':datetime.now(timezone.utc).isoformat(timespec='seconds'),'sourceUrl':f'https://github.com/{UPSTREAM}/tree/{commit}','licenseFile':'archive/LICENSE','licenseLabel':'Upstream CC0-1.0; nested notices retained','symlinkPolicy':'Git symlink blobs stored as ordinary target-text files; original modes recorded','authenticity':'Upstream-reported material; not independently authenticated by this project'}
         (staging/'sources/upstream.json').write_text(json.dumps(source,indent=2)+'\n',encoding='utf-8')
+        # Keep independently imported collections when refreshing the primary source.
+        primary_count=len(manifest)
+        existing_manifest=root/'sources/manifest.json'
+        if existing_manifest.exists():
+            manifest.extend(r for r in json.loads(existing_manifest.read_text(encoding='utf-8')) if r.get('sourceId') not in (None,'asgeirtj'))
+        for name in ('collections.json','additions-plan.json'):
+            if (root/'sources'/name).exists():shutil.copy2(root/'sources'/name,staging/'sources'/name)
+        if (root/'collections').exists():shutil.copytree(root/'collections',staging/'collections')
         (staging/'sources/manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
         index=write_catalog(staging)
         # Complete identity/coverage checks happen before any existing data is moved.
@@ -67,7 +75,7 @@ def import_snapshot(cache:Path,ref:str,root:Path=ROOT):
             for name in reversed(installed):(root/name).rename(staging/name)
             for name in moved:(backup/name).rename(root/name)
             raise
-        print(f"Imported {len(manifest):,} exact source blobs at {commit}. Prior data preserved in {backup.relative_to(root)}.")
+        print(f"Imported {primary_count:,} primary source blobs at {commit}; preserved {len(manifest)-primary_count:,} additional-source records. Prior data preserved in {backup.relative_to(root)}.")
         print(json.dumps(index['stats'],indent=2))
         return index
     finally:

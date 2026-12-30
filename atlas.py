@@ -19,7 +19,7 @@ def main(argv=None, root=ROOT):
     for name in ('list','search','export'):
         p=commands.add_parser(name)
         if name=='search': p.add_argument('query');p.add_argument('--content',action='store_true',help='Search actual text as well as metadata')
-        p.add_argument('--provider');p.add_argument('--kind');p.add_argument('--unique',action='store_true',help='Keep one artifact per identical byte sequence')
+        p.add_argument('--provider');p.add_argument('--kind');p.add_argument('--collection');p.add_argument('--provenance',choices=('community-capture','project-published'));p.add_argument('--unique',action='store_true',help='Keep one artifact per identical byte sequence')
         if name!='export':p.add_argument('--limit',type=positive,default=30);p.add_argument('--json',action='store_true')
         else:p.add_argument('--format',choices=('json','jsonl','csv'),default='jsonl');p.add_argument('--output',type=Path,required=True);p.add_argument('--with-text',action='store_true');p.add_argument('--overwrite',action='store_true')
     p=commands.add_parser('show');p.add_argument('artifact');p.add_argument('--source',action='store_true',help='Print metadata instead of file contents')
@@ -31,7 +31,7 @@ def main(argv=None, root=ROOT):
     try:
         index=load_index(root)
         if args.command in ('list','search','export'):
-            options={k:getattr(args,k) for k in ('provider','kind','unique')}
+            options={k:getattr(args,k) for k in ('provider','kind','unique','collection','provenance')}
             entries=search(index,args.query,content=args.content,root=root,**options) if args.command=='search' else select(index,**options)
             if args.command=='export':
                 target=args.output.resolve()
@@ -44,7 +44,7 @@ def main(argv=None, root=ROOT):
                     if args.with_text:row['content']=safe_archive_path(root,e['path']).read_text(encoding='utf-8') if e['text'] else None
                     rows.append(row)
                 target.parent.mkdir(parents=True,exist_ok=True)
-                if args.format=='json':text=json.dumps({'schemaVersion':1,'source':index['source'],'entries':rows},ensure_ascii=False,indent=2)+'\n'
+                if args.format=='json':text=json.dumps({'schemaVersion':index['schemaVersion'],'source':index['source'],'sources':index.get('sources',[]),'entries':rows},ensure_ascii=False,indent=2)+'\n'
                 elif args.format=='jsonl':text=''.join(json.dumps(row,ensure_ascii=False)+'\n' for row in rows)
                 else:
                     import csv,io
@@ -89,7 +89,7 @@ def main(argv=None, root=ROOT):
             if rebuilt!=index:raise ValueError('Index does not match archive. Run scripts/build_catalog.py and review the changes.')
             for name,text in catalog_files(rebuilt).items():
                 if (root/'catalog'/name).read_text(encoding='utf-8')!=text:raise ValueError(f'Generated catalog differs: {name}')
-            result={'verified':True,'artifacts':len(index['entries']),'sourceCommit':index['source']['commit'],'note':'Source identity and catalog consistency checked. Provider authenticity is not established.'}
+            result={'verified':True,'artifacts':len(index['entries']),'sourceCommit':index['source']['commit'],'sourceCommits':{s['id']:s['commit'] for s in index.get('sources',[])},'note':'Source identity and catalog consistency checked. Provider authenticity is not established.'}
             print(json.dumps(result,indent=2) if args.json else f"Verified {result['artifacts']:,} source blobs and all generated catalog files. This does not authenticate provider claims.")
         return 0
     except (ValueError,OSError,KeyError,TypeError,json.JSONDecodeError) as error:

@@ -1,6 +1,6 @@
 # Security notes
 
-The archive contains third-party instructions, code, and data. Treat them as untrusted reference material. Atlas does not execute archived files, follow source symlinks, call a model, or require API keys for local use.
+The archive/ and collections/ directories contain third-party instructions, code, and data. Treat them as untrusted reference material. Atlas does not execute imported files, follow source symlinks, call a model, or require API keys for local use. Project-published provenance is a source label, not an execution or safety approval.
 
 Root CLI commands use literal search, bounded line comparison, path validation, and ordinary text reads. The importer reads pinned Git blobs through a bare repository and validates coverage before replacement. Hash verification establishes source identity, not that a file is harmless or genuinely came from a claimed provider.
 

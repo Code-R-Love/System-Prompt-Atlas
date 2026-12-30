@@ -16513,5 +16513,1796 @@
     "path": "xAI/old/grok-personas.md",
     "blob": "f220a8dca327524b4840411b9ef492ffaafa480c",
     "mode": "100644"
+  },
+  {
+    "path": "Sources/x1xhlol/Anthropic/Claude Code 2.0.txt",
+    "sourcePath": "Anthropic/Claude Code 2.0.txt",
+    "sourceId": "x1xhlol",
+    "blob": "ad39f48d2be095103240f3e7702d59d5f2ed2a0b",
+    "mode": "100644",
+    "provider": "Anthropic",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Anthropic/Claude Code/Prompt.txt",
+    "sourcePath": "Anthropic/Claude Code/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "475e45e40653fa2315955f8130d0472e9f860775",
+    "mode": "100644",
+    "provider": "Anthropic",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Anthropic/Claude Code/Tools.json",
+    "sourcePath": "Anthropic/Claude Code/Tools.json",
+    "sourceId": "x1xhlol",
+    "blob": "2645d6858ef393b21ca990d9f9fdc26239c25370",
+    "mode": "100644",
+    "provider": "Anthropic",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/x1xhlol/Anthropic/Claude Fable 5.txt",
+    "sourcePath": "Anthropic/Claude Fable 5.txt",
+    "sourceId": "x1xhlol",
+    "blob": "5206253f75c8cc59a501b156d1a367eb87fe4718",
+    "mode": "100644",
+    "provider": "Anthropic",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Anthropic/Claude Sonnet 4.6.txt",
+    "sourcePath": "Anthropic/Claude Sonnet 4.6.txt",
+    "sourceId": "x1xhlol",
+    "blob": "c64ba22a30ba614b14daa65ae57cc1ba67ee399a",
+    "mode": "100644",
+    "provider": "Anthropic",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Anthropic/Claude Sonnet 5 Tools.txt",
+    "sourcePath": "Anthropic/Claude Sonnet 5 Tools.txt",
+    "sourceId": "x1xhlol",
+    "blob": "dc3378e183dc43c43a67586868d8b95cac6603a6",
+    "mode": "100644",
+    "provider": "Anthropic",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Anthropic/Claude Sonnet 5.txt",
+    "sourcePath": "Anthropic/Claude Sonnet 5.txt",
+    "sourceId": "x1xhlol",
+    "blob": "a7e68cead718efcc6e04b0cf217fe8839b6cd0fe",
+    "mode": "100644",
+    "provider": "Anthropic",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Anthropic/Claude for Chrome/Prompt.txt",
+    "sourcePath": "Anthropic/Claude for Chrome/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "8492831a121667f111697c3edcdcf6de44c2308b",
+    "mode": "100644",
+    "provider": "Anthropic",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Anthropic/Claude for Chrome/Tools.json",
+    "sourcePath": "Anthropic/Claude for Chrome/Tools.json",
+    "sourceId": "x1xhlol",
+    "blob": "8b11d5919ca8e6e0c92c8b3fd1699caf19955b72",
+    "mode": "100644",
+    "provider": "Anthropic",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/x1xhlol/Anthropic/Sonnet 4.5 Prompt.txt",
+    "sourcePath": "Anthropic/Sonnet 4.5 Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "585ef7ed838b62d5f2a6a9fce250e532cfaa9f0e",
+    "mode": "100644",
+    "provider": "Anthropic",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Augment Code/claude-4-sonnet-agent-prompts.txt",
+    "sourcePath": "Augment Code/claude-4-sonnet-agent-prompts.txt",
+    "sourceId": "x1xhlol",
+    "blob": "074868802892a34327a609553884e7ee49235fe3",
+    "mode": "100644",
+    "provider": "AugmentCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Augment Code/claude-4-sonnet-tools.json",
+    "sourcePath": "Augment Code/claude-4-sonnet-tools.json",
+    "sourceId": "x1xhlol",
+    "blob": "21147b427dfaba9b2311d91725caa3b053176148",
+    "mode": "100644",
+    "provider": "AugmentCode",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/x1xhlol/Augment Code/gpt-5-agent-prompts.txt",
+    "sourcePath": "Augment Code/gpt-5-agent-prompts.txt",
+    "sourceId": "x1xhlol",
+    "blob": "7a23f099b5ae6e41fd6e1cb30a25893070d3a0a5",
+    "mode": "100644",
+    "provider": "AugmentCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Augment Code/gpt-5-tools.json",
+    "sourcePath": "Augment Code/gpt-5-tools.json",
+    "sourceId": "x1xhlol",
+    "blob": "215983a7b4d02561169f05fa882be84fcc0934e1",
+    "mode": "100644",
+    "provider": "AugmentCode",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/x1xhlol/Cluely/Default Prompt.txt",
+    "sourcePath": "Cluely/Default Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "5699a15309734537b930cc8da94072a1043b48c7",
+    "mode": "100644",
+    "provider": "Cluely",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Cluely/Enterprise Prompt.txt",
+    "sourcePath": "Cluely/Enterprise Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "e1a138b392979c5baa13e32df4652b59ac13af8c",
+    "mode": "100644",
+    "provider": "Cluely",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/CodeBuddy Prompts/Chat Prompt.txt",
+    "sourcePath": "CodeBuddy Prompts/Chat Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "1dd088ffd90dc3a88f232b75ac23cd7c52a6569a",
+    "mode": "100644",
+    "provider": "CodeBuddy",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/CodeBuddy Prompts/Craft Prompt.txt",
+    "sourcePath": "CodeBuddy Prompts/Craft Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "8a08d310593f30e8f5a26a90e5c0264f2f060f37",
+    "mode": "100644",
+    "provider": "CodeBuddy",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Comet Assistant/System Prompt.txt",
+    "sourcePath": "Comet Assistant/System Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "597b511d5a02c19632480c4f94e0282690bebdf6",
+    "mode": "100644",
+    "provider": "Comet",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Comet Assistant/tools.json",
+    "sourcePath": "Comet Assistant/tools.json",
+    "sourceId": "x1xhlol",
+    "blob": "5a836e00c575f25080fd55659feb2048b61e9a1e",
+    "mode": "100644",
+    "provider": "Comet",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/x1xhlol/Cursor Prompts/Agent CLI Prompt 2025-08-07.txt",
+    "sourcePath": "Cursor Prompts/Agent CLI Prompt 2025-08-07.txt",
+    "sourceId": "x1xhlol",
+    "blob": "14f9422fef6ca3efb59ddb02fb161125c28e0b77",
+    "mode": "100644",
+    "provider": "Cursor",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Cursor Prompts/Agent Prompt 2.0.txt",
+    "sourcePath": "Cursor Prompts/Agent Prompt 2.0.txt",
+    "sourceId": "x1xhlol",
+    "blob": "d0065dec52b67b4592daddb1d376a2cf5809f1cb",
+    "mode": "100644",
+    "provider": "Cursor",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Cursor Prompts/Agent Prompt 2025-09-03.txt",
+    "sourcePath": "Cursor Prompts/Agent Prompt 2025-09-03.txt",
+    "sourceId": "x1xhlol",
+    "blob": "b65c937ca0b6094c4b0af668f1fdea28dbd8b44e",
+    "mode": "100644",
+    "provider": "Cursor",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Cursor Prompts/Agent Prompt v1.0.txt",
+    "sourcePath": "Cursor Prompts/Agent Prompt v1.0.txt",
+    "sourceId": "x1xhlol",
+    "blob": "000f712f6513c44271f858d514b1e2086cfb98cb",
+    "mode": "100644",
+    "provider": "Cursor",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Cursor Prompts/Agent Prompt v1.2.txt",
+    "sourcePath": "Cursor Prompts/Agent Prompt v1.2.txt",
+    "sourceId": "x1xhlol",
+    "blob": "e087b7ab042744679479b099e5fcc394deeb58ef",
+    "mode": "100644",
+    "provider": "Cursor",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Cursor Prompts/Agent Tools v1.0.json",
+    "sourcePath": "Cursor Prompts/Agent Tools v1.0.json",
+    "sourceId": "x1xhlol",
+    "blob": "194575ceab8b9d208c57db7e163d733e437c84f5",
+    "mode": "100644",
+    "provider": "Cursor",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/x1xhlol/Cursor Prompts/Chat Prompt.txt",
+    "sourcePath": "Cursor Prompts/Chat Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "545b08582692455095a7d10362dc7d4818f17b87",
+    "mode": "100644",
+    "provider": "Cursor",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Devin AI/DeepWiki Prompt.txt",
+    "sourcePath": "Devin AI/DeepWiki Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "c8a4a29a2aafad0d0c91a4837ee554dd270faccb",
+    "mode": "100644",
+    "provider": "DevinAI",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Devin AI/Prompt.txt",
+    "sourcePath": "Devin AI/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "f0f8430eadd0a4ce699e15cdb712336eb94c62f4",
+    "mode": "100644",
+    "provider": "DevinAI",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Emergent/Prompt.txt",
+    "sourcePath": "Emergent/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "8d179d2b47d8445b97a2e2c00923c5316e85aefd",
+    "mode": "100644",
+    "provider": "Emergent",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Emergent/Tools.json",
+    "sourcePath": "Emergent/Tools.json",
+    "sourceId": "x1xhlol",
+    "blob": "ef92120335c789e432888fe819324b2681a81538",
+    "mode": "100644",
+    "provider": "Emergent",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/x1xhlol/Google/Antigravity/Fast Prompt.txt",
+    "sourcePath": "Google/Antigravity/Fast Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "4b3557ac7f6ac9590c14ad7d99e7d4ef5ec55139",
+    "mode": "100644",
+    "provider": "Google",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Google/Antigravity/planning-mode.txt",
+    "sourcePath": "Google/Antigravity/planning-mode.txt",
+    "sourceId": "x1xhlol",
+    "blob": "c181e2cf9748338b431a674c1f52f86985d2605e",
+    "mode": "100644",
+    "provider": "Google",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Google/Gemini/AI Studio vibe-coder.txt",
+    "sourcePath": "Google/Gemini/AI Studio vibe-coder.txt",
+    "sourceId": "x1xhlol",
+    "blob": "70c55cccf8311c800b0933253892c74463029338",
+    "mode": "100644",
+    "provider": "Google",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Junie/Prompt.txt",
+    "sourcePath": "Junie/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "8c65d90bf836b194966908fd5d9cbb55b31c1bff",
+    "mode": "100644",
+    "provider": "Junie",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Kiro/Mode_Clasifier_Prompt.txt",
+    "sourcePath": "Kiro/Mode_Clasifier_Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "bcc2d21860bf7b7977680fe9bcfd28de365986aa",
+    "mode": "100644",
+    "provider": "Kiro",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Kiro/Spec_Prompt.txt",
+    "sourcePath": "Kiro/Spec_Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "ec523b0d8f64b12cc223a26896592c299c679cdb",
+    "mode": "100644",
+    "provider": "Kiro",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Kiro/Vibe_Prompt.txt",
+    "sourcePath": "Kiro/Vibe_Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "1ad2699d7c7bad2dc52b056bf3117c18ef65a3e1",
+    "mode": "100644",
+    "provider": "Kiro",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/LICENSE.md",
+    "sourcePath": "LICENSE.md",
+    "sourceId": "x1xhlol",
+    "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+    "mode": "100644",
+    "provider": "SourceLicenses",
+    "kind": "license"
+  },
+  {
+    "path": "Sources/x1xhlol/Leap.new/Prompts.txt",
+    "sourcePath": "Leap.new/Prompts.txt",
+    "sourceId": "x1xhlol",
+    "blob": "af54d9b0c42ec4352ef3ef9ba1c583552ecd15d3",
+    "mode": "100644",
+    "provider": "Leapnew",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Leap.new/tools.json",
+    "sourcePath": "Leap.new/tools.json",
+    "sourceId": "x1xhlol",
+    "blob": "fe2880d54586cedaf6075ec10d73b95b839afecc",
+    "mode": "100644",
+    "provider": "Leapnew",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/x1xhlol/Lovable/Agent Prompt.txt",
+    "sourcePath": "Lovable/Agent Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "499a60d48efbbb288f9415c58fb6f44d7a2823c0",
+    "mode": "100644",
+    "provider": "Lovable",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Lovable/Agent Tools.json",
+    "sourcePath": "Lovable/Agent Tools.json",
+    "sourceId": "x1xhlol",
+    "blob": "59830f8e463bd4e277c7aca40297e73ba989f99b",
+    "mode": "100644",
+    "provider": "Lovable",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/x1xhlol/Manus Agent Tools & Prompt/Agent loop.txt",
+    "sourcePath": "Manus Agent Tools & Prompt/Agent loop.txt",
+    "sourceId": "x1xhlol",
+    "blob": "8ee53f47b9dc781cd0abe0da5d9ba4e2f148a619",
+    "mode": "100644",
+    "provider": "Manus",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Manus Agent Tools & Prompt/Modules.txt",
+    "sourcePath": "Manus Agent Tools & Prompt/Modules.txt",
+    "sourceId": "x1xhlol",
+    "blob": "fa0fdcc2428a1f333b10434045213c5b11cc9303",
+    "mode": "100644",
+    "provider": "Manus",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Manus Agent Tools & Prompt/Prompt.txt",
+    "sourcePath": "Manus Agent Tools & Prompt/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "c1f4c41c0a6d11766e1b04bff05e59955ef5541c",
+    "mode": "100644",
+    "provider": "Manus",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Manus Agent Tools & Prompt/tools.json",
+    "sourcePath": "Manus Agent Tools & Prompt/tools.json",
+    "sourceId": "x1xhlol",
+    "blob": "1a76dd65c0e8902d08bec23c93a011e3b09b131f",
+    "mode": "100644",
+    "provider": "Manus",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/x1xhlol/NotionAi/Prompt.txt",
+    "sourcePath": "NotionAi/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "338876fac3902f39960b4f2329a80aa7cbd88adf",
+    "mode": "100644",
+    "provider": "Notion",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/NotionAi/tools.json",
+    "sourcePath": "NotionAi/tools.json",
+    "sourceId": "x1xhlol",
+    "blob": "6ac8c2c99b3b27717eff2f4ba724263c5c66ae43",
+    "mode": "100644",
+    "provider": "Notion",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/Bolt/Prompt.txt",
+    "sourcePath": "Open Source prompts/Bolt/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "8cf89624d7e14194fa0a165856ef0dc1e8189ab1",
+    "mode": "100644",
+    "provider": "Bolt",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/Cline/Prompt.txt",
+    "sourcePath": "Open Source prompts/Cline/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "877c60149249698b3752e5fae8ac51a7f09ce4ba",
+    "mode": "100644",
+    "provider": "Cline",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/Codex CLI/Prompt.txt",
+    "sourcePath": "Open Source prompts/Codex CLI/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "b200424f63aa924e8bf55b01a4bdcf4629260bfc",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/Codex CLI/openai-codex-cli-system-prompt-20250820.txt",
+    "sourcePath": "Open Source prompts/Codex CLI/openai-codex-cli-system-prompt-20250820.txt",
+    "sourceId": "x1xhlol",
+    "blob": "ff5c2acde6aa0453166a72cf01f2edd9638f8408",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/Gemini CLI/google-gemini-cli-system-prompt.txt",
+    "sourcePath": "Open Source prompts/Gemini CLI/google-gemini-cli-system-prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "9b51d614ed3a15d54edad9367396d483a743e21f",
+    "mode": "100644",
+    "provider": "GeminiCLI",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/Hermes/Agent Prompt (nemotron.3.5.lightning-free) 2026-09-11.txt",
+    "sourcePath": "Open Source prompts/Hermes/Agent Prompt (nemotron.3.5.lightning-free) 2026-09-11.txt",
+    "sourceId": "x1xhlol",
+    "blob": "97f27972e2559de4d27a30b842a73a41abb63002",
+    "mode": "100644",
+    "provider": "Hermes",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/Kilo Code/Agent Prompt (kilo.auto-free) 2026-09-11.txt",
+    "sourcePath": "Open Source prompts/Kilo Code/Agent Prompt (kilo.auto-free) 2026-09-11.txt",
+    "sourceId": "x1xhlol",
+    "blob": "f67b295750aa045d9230ca496286818678f4e9b0",
+    "mode": "100644",
+    "provider": "KiloCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/Lumo/Prompt.txt",
+    "sourcePath": "Open Source prompts/Lumo/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "170878c7f5e2737af2131c3589f27a0c2da135a7",
+    "mode": "100644",
+    "provider": "Lumo",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/MiMo Code/Agent Prompt (mimo.v2.5) 2026-09-11.txt",
+    "sourcePath": "Open Source prompts/MiMo Code/Agent Prompt (mimo.v2.5) 2026-09-11.txt",
+    "sourceId": "x1xhlol",
+    "blob": "6f9fcf4c35c82664d8ee252d98f67cf6dabcad36",
+    "mode": "100644",
+    "provider": "MiMoCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/OpenCode/Agent Prompt (big.pickle) 2026-09-11.txt",
+    "sourcePath": "Open Source prompts/OpenCode/Agent Prompt (big.pickle) 2026-09-11.txt",
+    "sourceId": "x1xhlol",
+    "blob": "e21e73a58ae13c396caa714a827a8f01c74e1446",
+    "mode": "100644",
+    "provider": "OpenCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/OpenCode/Agent Prompt (gpt.5.6.sol) 2026-09-11.txt",
+    "sourcePath": "Open Source prompts/OpenCode/Agent Prompt (gpt.5.6.sol) 2026-09-11.txt",
+    "sourceId": "x1xhlol",
+    "blob": "f2a99875bcd583c7c86b61bad2d5f1c2a38ca570",
+    "mode": "100644",
+    "provider": "OpenCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/OpenCode/Agent Prompt (ling.3.0.flash.fin-free) 2026-09-11.txt",
+    "sourcePath": "Open Source prompts/OpenCode/Agent Prompt (ling.3.0.flash.fin-free) 2026-09-11.txt",
+    "sourceId": "x1xhlol",
+    "blob": "374a8bb47188274c8338c9b130aad14ff6dc08a1",
+    "mode": "100644",
+    "provider": "OpenCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/OpenCode/Agent Prompt (mimo.v2.5-free) 2026-09-11.txt",
+    "sourcePath": "Open Source prompts/OpenCode/Agent Prompt (mimo.v2.5-free) 2026-09-11.txt",
+    "sourceId": "x1xhlol",
+    "blob": "f4961db4b259e161acd3f26f074ee7e72d84651d",
+    "mode": "100644",
+    "provider": "OpenCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/OpenCode/Agent Prompt (muse.spark.1.2.contributor-free) 2026-09-11.txt",
+    "sourcePath": "Open Source prompts/OpenCode/Agent Prompt (muse.spark.1.2.contributor-free) 2026-09-11.txt",
+    "sourceId": "x1xhlol",
+    "blob": "1a1ba8272c191a840204a6fd5d9d127150af124f",
+    "mode": "100644",
+    "provider": "OpenCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/OpenCode/Agent Prompt (nemotron.3.5.lightning-free) 2026-09-11.txt",
+    "sourcePath": "Open Source prompts/OpenCode/Agent Prompt (nemotron.3.5.lightning-free) 2026-09-11.txt",
+    "sourceId": "x1xhlol",
+    "blob": "30baf3b8f0ed766c7a2bf09fa710f51169b988be",
+    "mode": "100644",
+    "provider": "OpenCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/OpenCode/Agent Prompt (nemotron.3.ultra-free) 2026-09-11.txt",
+    "sourcePath": "Open Source prompts/OpenCode/Agent Prompt (nemotron.3.ultra-free) 2026-09-11.txt",
+    "sourceId": "x1xhlol",
+    "blob": "ad516e165ebf787dd2851da8a95713f64ba57dbc",
+    "mode": "100644",
+    "provider": "OpenCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/Qwen Code/Agent Prompt (gpt.5.6.sol) 2026-09-11.txt",
+    "sourcePath": "Open Source prompts/Qwen Code/Agent Prompt (gpt.5.6.sol) 2026-09-11.txt",
+    "sourceId": "x1xhlol",
+    "blob": "f345c8160ecaef82572f9918cc2843781cbe7d5d",
+    "mode": "100644",
+    "provider": "QwenCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Open Source prompts/RooCode/Prompt.txt",
+    "sourcePath": "Open Source prompts/RooCode/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "29580beccdba3286e81a63cd10f827ce2ad93363",
+    "mode": "100644",
+    "provider": "RooCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Orchids.app/Decision-making prompt.txt",
+    "sourcePath": "Orchids.app/Decision-making prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "822ee79ff9745ebb50bf30297ab05cb494d36f14",
+    "mode": "100644",
+    "provider": "Orchidsapp",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Orchids.app/System Prompt.txt",
+    "sourcePath": "Orchids.app/System Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "657fbd2a9d973f91216a6a2b6a2523bb080e6cf0",
+    "mode": "100644",
+    "provider": "Orchidsapp",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Perplexity/Prompt.txt",
+    "sourcePath": "Perplexity/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "17792de747f3c32048448887bf80a77957f6d7e8",
+    "mode": "100644",
+    "provider": "Perplexity",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Poke/Poke agent.txt",
+    "sourcePath": "Poke/Poke agent.txt",
+    "sourceId": "x1xhlol",
+    "blob": "a6b131f069faf370f14022d9fcefb34edb960189",
+    "mode": "100644",
+    "provider": "Poke",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Poke/Poke_p1.txt",
+    "sourcePath": "Poke/Poke_p1.txt",
+    "sourceId": "x1xhlol",
+    "blob": "6ec624cbc4b7dd026bcdf06a9aa8b3686d93e749",
+    "mode": "100644",
+    "provider": "Poke",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Poke/Poke_p2.txt",
+    "sourcePath": "Poke/Poke_p2.txt",
+    "sourceId": "x1xhlol",
+    "blob": "a0e7b950f6d33d6c672c1d8bc7ec01bc3ebf8e54",
+    "mode": "100644",
+    "provider": "Poke",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Poke/Poke_p3.txt",
+    "sourcePath": "Poke/Poke_p3.txt",
+    "sourceId": "x1xhlol",
+    "blob": "7ca41eee3ced3c11570f26d0a193fc37014b479c",
+    "mode": "100644",
+    "provider": "Poke",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Poke/Poke_p4.txt",
+    "sourcePath": "Poke/Poke_p4.txt",
+    "sourceId": "x1xhlol",
+    "blob": "71d08b0de9824ee612d0eb93f6228c022635abec",
+    "mode": "100644",
+    "provider": "Poke",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Poke/Poke_p5.txt",
+    "sourcePath": "Poke/Poke_p5.txt",
+    "sourceId": "x1xhlol",
+    "blob": "18cda7cda2f48bd14912cdfa74aae81859da119b",
+    "mode": "100644",
+    "provider": "Poke",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Poke/Poke_p6.txt",
+    "sourcePath": "Poke/Poke_p6.txt",
+    "sourceId": "x1xhlol",
+    "blob": "749fd8d9c726155fa4ed40a22763d11f91cd99ac",
+    "mode": "100644",
+    "provider": "Poke",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Qoder/Quest Action.txt",
+    "sourcePath": "Qoder/Quest Action.txt",
+    "sourceId": "x1xhlol",
+    "blob": "e617cf125720ca12e1712dc268a327424886a168",
+    "mode": "100644",
+    "provider": "Qoder",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Qoder/Quest Design.txt",
+    "sourcePath": "Qoder/Quest Design.txt",
+    "sourceId": "x1xhlol",
+    "blob": "6e7c25a9f6d81d5dc7bfdfd1b276a2d5d33c3a7c",
+    "mode": "100644",
+    "provider": "Qoder",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Qoder/prompt.txt",
+    "sourcePath": "Qoder/prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "341d30d057adc5a9a5291845f569fd057aad9da4",
+    "mode": "100644",
+    "provider": "Qoder",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Replit/Prompt.txt",
+    "sourcePath": "Replit/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "409884565918bdef17c88c45713cd2c4c0e13d33",
+    "mode": "100644",
+    "provider": "Replit",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Replit/Tools.json",
+    "sourcePath": "Replit/Tools.json",
+    "sourceId": "x1xhlol",
+    "blob": "113eb1b7d66cd4e5cd7ad466fd8740e9707d3dfd",
+    "mode": "100644",
+    "provider": "Replit",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/x1xhlol/Same.dev/Prompt.txt",
+    "sourcePath": "Same.dev/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "d3f9a071360c4b49786505fbe3856d80ad3abb93",
+    "mode": "100644",
+    "provider": "Samedev",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Same.dev/Tools.json",
+    "sourcePath": "Same.dev/Tools.json",
+    "sourceId": "x1xhlol",
+    "blob": "e23289c4dc8a46b4fa14c30e43dd00e17ab5b579",
+    "mode": "100644",
+    "provider": "Samedev",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/x1xhlol/Trae/Builder Prompt.txt",
+    "sourcePath": "Trae/Builder Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "f767942a972e8ea0d0db8895427cbdeac6f95bdd",
+    "mode": "100644",
+    "provider": "Trae",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Trae/Builder Tools.json",
+    "sourcePath": "Trae/Builder Tools.json",
+    "sourceId": "x1xhlol",
+    "blob": "9a824d18eb592673597f369ae70e43d04362e7eb",
+    "mode": "100644",
+    "provider": "Trae",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/x1xhlol/Trae/Chat Prompt.txt",
+    "sourcePath": "Trae/Chat Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "4318a59fff1e658140230021c0676c30cf74c95c",
+    "mode": "100644",
+    "provider": "Trae",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Traycer AI/phase_mode_prompts.txt",
+    "sourcePath": "Traycer AI/phase_mode_prompts.txt",
+    "sourceId": "x1xhlol",
+    "blob": "e90584719c682d908aeee06282bd8dc6eb8f00b3",
+    "mode": "100644",
+    "provider": "TraycerAI",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Traycer AI/phase_mode_tools.json",
+    "sourcePath": "Traycer AI/phase_mode_tools.json",
+    "sourceId": "x1xhlol",
+    "blob": "16a0b21be944eb1e66a2a49e4fa3acca8d8b57a8",
+    "mode": "100644",
+    "provider": "TraycerAI",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/x1xhlol/Traycer AI/plan_mode_tools.json",
+    "sourcePath": "Traycer AI/plan_mode_tools.json",
+    "sourceId": "x1xhlol",
+    "blob": "34816b9061fcc8ba8cf85534cd90ad1228832895",
+    "mode": "100644",
+    "provider": "TraycerAI",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/x1xhlol/VSCode Agent/Prompt.txt",
+    "sourcePath": "VSCode Agent/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "1141d4e8cb53e89b0e0bb12bc840da7d60eba709",
+    "mode": "100644",
+    "provider": "VSCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/VSCode Agent/chat-titles.txt",
+    "sourcePath": "VSCode Agent/chat-titles.txt",
+    "sourceId": "x1xhlol",
+    "blob": "a711612d77967ef28e60af98b1b76ac74ee40f91",
+    "mode": "100644",
+    "provider": "VSCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/VSCode Agent/claude-sonnet-4.txt",
+    "sourcePath": "VSCode Agent/claude-sonnet-4.txt",
+    "sourceId": "x1xhlol",
+    "blob": "5081f3e67c44020fa45309a141be7a418e5a0a15",
+    "mode": "100644",
+    "provider": "VSCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/VSCode Agent/gemini-2.5-pro.txt",
+    "sourcePath": "VSCode Agent/gemini-2.5-pro.txt",
+    "sourceId": "x1xhlol",
+    "blob": "64cb4080e5a020658627dc3f4c98728655b629a3",
+    "mode": "100644",
+    "provider": "VSCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/VSCode Agent/gpt-4.1.txt",
+    "sourcePath": "VSCode Agent/gpt-4.1.txt",
+    "sourceId": "x1xhlol",
+    "blob": "8d0c686a935f0e432fd2e8a4620476ab80f78fa1",
+    "mode": "100644",
+    "provider": "VSCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/VSCode Agent/gpt-4o.txt",
+    "sourcePath": "VSCode Agent/gpt-4o.txt",
+    "sourceId": "x1xhlol",
+    "blob": "fba0fa0eaae6418c814e84c5b419a156d86e048e",
+    "mode": "100644",
+    "provider": "VSCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/VSCode Agent/gpt-5-mini.txt",
+    "sourcePath": "VSCode Agent/gpt-5-mini.txt",
+    "sourceId": "x1xhlol",
+    "blob": "852583f1e88c7936af082318fc00ab490d10ca23",
+    "mode": "100644",
+    "provider": "VSCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/VSCode Agent/gpt-5.txt",
+    "sourcePath": "VSCode Agent/gpt-5.txt",
+    "sourceId": "x1xhlol",
+    "blob": "2a1ee4e01643328981b13e7ac6bb555348575622",
+    "mode": "100644",
+    "provider": "VSCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/VSCode Agent/nes-tab-completion.txt",
+    "sourcePath": "VSCode Agent/nes-tab-completion.txt",
+    "sourceId": "x1xhlol",
+    "blob": "6057093dc7b3e70bf0c7f54654f74e7081a34aef",
+    "mode": "100644",
+    "provider": "VSCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Warp.dev/Prompt.txt",
+    "sourcePath": "Warp.dev/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "145f349b702a9ed0b475b4465d1858383f1dc60f",
+    "mode": "100644",
+    "provider": "Warpdev",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Windsurf/Prompt Wave 11.txt",
+    "sourcePath": "Windsurf/Prompt Wave 11.txt",
+    "sourceId": "x1xhlol",
+    "blob": "bf23cbadd91161c44465b486eecd9cee117957b9",
+    "mode": "100644",
+    "provider": "Windsurf",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Windsurf/Tools Wave 11.txt",
+    "sourcePath": "Windsurf/Tools Wave 11.txt",
+    "sourceId": "x1xhlol",
+    "blob": "39508fe9f06e6115d158aeddc8bdc220aaf9fff1",
+    "mode": "100644",
+    "provider": "Windsurf",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Xcode/DocumentAction.txt",
+    "sourcePath": "Xcode/DocumentAction.txt",
+    "sourceId": "x1xhlol",
+    "blob": "fbe33a74f7efad4c45c13820249b71c8babc8003",
+    "mode": "100644",
+    "provider": "Xcode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Xcode/ExplainAction.txt",
+    "sourcePath": "Xcode/ExplainAction.txt",
+    "sourceId": "x1xhlol",
+    "blob": "f4769390ad8e091eb85550a4705246657ac62e3e",
+    "mode": "100644",
+    "provider": "Xcode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Xcode/MessageAction.txt",
+    "sourcePath": "Xcode/MessageAction.txt",
+    "sourceId": "x1xhlol",
+    "blob": "f4e93844e104f5914153946379f1ca5e3de85114",
+    "mode": "100644",
+    "provider": "Xcode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Xcode/PlaygroundAction.txt",
+    "sourcePath": "Xcode/PlaygroundAction.txt",
+    "sourceId": "x1xhlol",
+    "blob": "f2c77bb761aed4f350ad284bee39d4345e7ffb4d",
+    "mode": "100644",
+    "provider": "Xcode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Xcode/PreviewAction.txt",
+    "sourcePath": "Xcode/PreviewAction.txt",
+    "sourceId": "x1xhlol",
+    "blob": "bcedc358e682b36c85b5463030f038c74e0bb156",
+    "mode": "100644",
+    "provider": "Xcode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Xcode/System.txt",
+    "sourcePath": "Xcode/System.txt",
+    "sourceId": "x1xhlol",
+    "blob": "c52b840caef248a73627c482eb448a0d3e139a2b",
+    "mode": "100644",
+    "provider": "Xcode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/Z.ai Code/prompt.txt",
+    "sourcePath": "Z.ai Code/prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "8b1c95a092b00b8c688b4d93dfae6d3dcde28a95",
+    "mode": "100644",
+    "provider": "ZaiCode",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/dia/Prompt.txt",
+    "sourcePath": "dia/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "1c192afc103fc472205a3ea142bc50b88e8e279a",
+    "mode": "100644",
+    "provider": "Dia",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/v0 Prompts and Tools/Prompt.txt",
+    "sourcePath": "v0 Prompts and Tools/Prompt.txt",
+    "sourceId": "x1xhlol",
+    "blob": "ecdecd594bcc76b2e60c1fc02bd2ae090542892b",
+    "mode": "100644",
+    "provider": "v0",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/x1xhlol/v0 Prompts and Tools/Tools.json",
+    "sourcePath": "v0 Prompts and Tools/Tools.json",
+    "sourceId": "x1xhlol",
+    "blob": "e1d54d42a594edd4fabaff3c7160a61cc341372f",
+    "mode": "100644",
+    "provider": "v0",
+    "kind": "tool-definition"
+  },
+  {
+    "path": "Sources/codex/LICENSE",
+    "sourcePath": "LICENSE",
+    "sourceId": "codex",
+    "blob": "4606e72e042564097e8780d66c1d4dcb611869bd",
+    "mode": "100644",
+    "provider": "SourceLicenses",
+    "kind": "license"
+  },
+  {
+    "path": "Sources/codex/NOTICE",
+    "sourcePath": "NOTICE",
+    "sourceId": "codex",
+    "blob": "2805899d56d0332d175cfc613c67d45d6f006db7",
+    "mode": "100644",
+    "provider": "SourceLicenses",
+    "kind": "license"
+  },
+  {
+    "path": "Sources/codex/codex-rs/core/gpt-5.1-codex-max_prompt.md",
+    "sourcePath": "codex-rs/core/gpt-5.1-codex-max_prompt.md",
+    "sourceId": "codex",
+    "blob": "8e3f08fb514a6fe82376817aa0a0c960cfbc4656",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/core/gpt-5.2-codex_prompt.md",
+    "sourcePath": "codex-rs/core/gpt-5.2-codex_prompt.md",
+    "sourceId": "codex",
+    "blob": "8e3f08fb514a6fe82376817aa0a0c960cfbc4656",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/core/gpt_5_1_prompt.md",
+    "sourcePath": "codex-rs/core/gpt_5_1_prompt.md",
+    "sourceId": "codex",
+    "blob": "da2ec674f79c6fccdb0c62cc5023b8eda83d09f0",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/core/gpt_5_2_prompt.md",
+    "sourcePath": "codex-rs/core/gpt_5_2_prompt.md",
+    "sourceId": "codex",
+    "blob": "8aa188f5e1c507291f329033a94c7a38b9f3c7b8",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/core/gpt_5_codex_prompt.md",
+    "sourcePath": "codex-rs/core/gpt_5_codex_prompt.md",
+    "sourceId": "codex",
+    "blob": "88a569fa723a999da32146ccfdc4ec8bfc8da37c",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/core/templates/agents/orchestrator.md",
+    "sourcePath": "codex-rs/core/templates/agents/orchestrator.md",
+    "sourceId": "codex",
+    "blob": "c4d4424f7d817c6fcac0becedc9a97ee040c8491",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/core/templates/collab/experimental_prompt.md",
+    "sourcePath": "codex-rs/core/templates/collab/experimental_prompt.md",
+    "sourceId": "codex",
+    "blob": "1c390adec9b40168a0a5cdbc0681485c0b4980de",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/core/templates/review/history_message_completed.md",
+    "sourcePath": "codex-rs/core/templates/review/history_message_completed.md",
+    "sourceId": "codex",
+    "blob": "1f8354f553f49922a032d7b8c57f80a8bb0701b1",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/core/templates/review/history_message_interrupted.md",
+    "sourcePath": "codex-rs/core/templates/review/history_message_interrupted.md",
+    "sourceId": "codex",
+    "blob": "1c7bd7300212612b9250c4cd4f06de8cb47cb398",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/core/templates/search_tool/request_plugin_install_description.md",
+    "sourcePath": "codex-rs/core/templates/search_tool/request_plugin_install_description.md",
+    "sourceId": "codex",
+    "blob": "437c8651e8532466f1fbe1993a6a8f2201c77f93",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/core/templates/search_tool/tool_description.md",
+    "sourcePath": "codex-rs/core/templates/search_tool/tool_description.md",
+    "sourceId": "codex",
+    "blob": "6472011c207abe5820ecdd5b10ff081d0268ca67",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/models-manager/prompt.md",
+    "sourcePath": "codex-rs/models-manager/prompt.md",
+    "sourceId": "codex",
+    "blob": "907ff8b877026871b088f01f4366cea36e1f02cd",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/compact/prompt.md",
+    "sourcePath": "codex-rs/prompts/templates/compact/prompt.md",
+    "sourceId": "codex",
+    "blob": "42fae605db8a71cb2becb7b4eabd1de963ccb7a3",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/compact/summary_prefix.md",
+    "sourcePath": "codex-rs/prompts/templates/compact/summary_prefix.md",
+    "sourceId": "codex",
+    "blob": "62a7161b89b2d3834f50ae35dadb13ac3f0bd524",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/guardian/classifier_instructions.md",
+    "sourcePath": "codex-rs/prompts/templates/guardian/classifier_instructions.md",
+    "sourceId": "codex",
+    "blob": "c18a6f7696ca0288d1ea79ab31a937bfa9dcfeed",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/guardian/node_repl_policy.md",
+    "sourcePath": "codex-rs/prompts/templates/guardian/node_repl_policy.md",
+    "sourceId": "codex",
+    "blob": "3111a000747c27b0d343d97a59fdb3efab4bce6e",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/guardian/policy.md",
+    "sourcePath": "codex-rs/prompts/templates/guardian/policy.md",
+    "sourceId": "codex",
+    "blob": "a0c5ed2e32849d0fa3ffef637caa90e85c630d5b",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/guardian/policy_template.md",
+    "sourcePath": "codex-rs/prompts/templates/guardian/policy_template.md",
+    "sourceId": "codex",
+    "blob": "db4b114fd3f68c8f78435bfd35a109a7a8f6ddff",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/permissions/approval_policy/never.md",
+    "sourcePath": "codex-rs/prompts/templates/permissions/approval_policy/never.md",
+    "sourceId": "codex",
+    "blob": "851609759cf5485889ef6baf3832e8b1ae643a3e",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/permissions/approval_policy/never_full_access.md",
+    "sourcePath": "codex-rs/prompts/templates/permissions/approval_policy/never_full_access.md",
+    "sourceId": "codex",
+    "blob": "14cac5b310e2f312b3104ea6f4a4b9785979d9c3",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/permissions/approval_policy/on_request.md",
+    "sourcePath": "codex-rs/prompts/templates/permissions/approval_policy/on_request.md",
+    "sourceId": "codex",
+    "blob": "092f375c13008091acb5902096b26b7bd3402d9c",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/permissions/approval_policy/on_request_rule_request_permission.md",
+    "sourcePath": "codex-rs/prompts/templates/permissions/approval_policy/on_request_rule_request_permission.md",
+    "sourceId": "codex",
+    "blob": "16d4101cca155cc7fe5048892754c79dcbece9ee",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/permissions/approval_policy/unless_trusted.md",
+    "sourcePath": "codex-rs/prompts/templates/permissions/approval_policy/unless_trusted.md",
+    "sourceId": "codex",
+    "blob": "e997ef283993b7947c5ad8e7b0696954b12cf6e8",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/permissions/approved_prefixes.md",
+    "sourcePath": "codex-rs/prompts/templates/permissions/approved_prefixes.md",
+    "sourceId": "codex",
+    "blob": "6693ed5fa2eb906f7d3a30f92cccfd50b3e113d4",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/permissions/sandbox_mode/danger_full_access.md",
+    "sourcePath": "codex-rs/prompts/templates/permissions/sandbox_mode/danger_full_access.md",
+    "sourceId": "codex",
+    "blob": "65d282ee65fc490656ffcf41dda4abc37ab4bf4a",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/permissions/sandbox_mode/read_only.md",
+    "sourcePath": "codex-rs/prompts/templates/permissions/sandbox_mode/read_only.md",
+    "sourceId": "codex",
+    "blob": "a43320ae566258ed5945115068b0d6088f07198b",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/permissions/sandbox_mode/workspace_write.md",
+    "sourcePath": "codex-rs/prompts/templates/permissions/sandbox_mode/workspace_write.md",
+    "sourceId": "codex",
+    "blob": "5d75aaffbef08e71c6def7f75a9e1f6e55b25717",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/persistent_mode.md",
+    "sourcePath": "codex-rs/prompts/templates/persistent_mode.md",
+    "sourceId": "codex",
+    "blob": "75bd534c7424107df3c7ee44154d4cd9a0948b4c",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/realtime/backend_prompt.md",
+    "sourcePath": "codex-rs/prompts/templates/realtime/backend_prompt.md",
+    "sourceId": "codex",
+    "blob": "5ef55a0ce5bed59b3f025194d94aea5600bd3942",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/realtime/realtime_end.md",
+    "sourcePath": "codex-rs/prompts/templates/realtime/realtime_end.md",
+    "sourceId": "codex",
+    "blob": "abec16da03d372ca225243af470f2d3dc78baae8",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/realtime/realtime_start.md",
+    "sourcePath": "codex-rs/prompts/templates/realtime/realtime_start.md",
+    "sourceId": "codex",
+    "blob": "3159a2b07f692388fba9715d6cd74de880fa5d26",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/codex/codex-rs/prompts/templates/review/rubric.md",
+    "sourcePath": "codex-rs/prompts/templates/review/rubric.md",
+    "sourceId": "codex",
+    "blob": "85e89cb7eeadb97fa9e4868d2b9977c87225506d",
+    "mode": "100644",
+    "provider": "Codex",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/cline/LICENSE",
+    "sourcePath": "LICENSE",
+    "sourceId": "cline",
+    "blob": "05ae14a377caf4df24e26edde0c4f7b22ef3ef30",
+    "mode": "100644",
+    "provider": "SourceLicenses",
+    "kind": "license"
+  },
+  {
+    "path": "Sources/cline/sdk/packages/core/LICENSE",
+    "sourcePath": "sdk/packages/core/LICENSE",
+    "sourceId": "cline",
+    "blob": "05ae14a377caf4df24e26edde0c4f7b22ef3ef30",
+    "mode": "100644",
+    "provider": "SourceLicenses",
+    "kind": "license"
+  },
+  {
+    "path": "Sources/cline/sdk/packages/core/src/cloud/computer-use-prompt.ts",
+    "sourcePath": "sdk/packages/core/src/cloud/computer-use-prompt.ts",
+    "sourceId": "cline",
+    "blob": "1d82d5ce56c256213fe1eb30bce05e75f6087a2b",
+    "mode": "100644",
+    "provider": "Cline",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/cline/sdk/packages/core/src/extensions/tools/team/subagent-prompts.ts",
+    "sourcePath": "sdk/packages/core/src/extensions/tools/team/subagent-prompts.ts",
+    "sourceId": "cline",
+    "blob": "684d74714af2899b6115990403041c55f7360a7c",
+    "mode": "100644",
+    "provider": "Cline",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/cline/sdk/packages/shared/LICENSE",
+    "sourcePath": "sdk/packages/shared/LICENSE",
+    "sourceId": "cline",
+    "blob": "05ae14a377caf4df24e26edde0c4f7b22ef3ef30",
+    "mode": "100644",
+    "provider": "SourceLicenses",
+    "kind": "license"
+  },
+  {
+    "path": "Sources/cline/sdk/packages/shared/src/prompt/cline.ts",
+    "sourcePath": "sdk/packages/shared/src/prompt/cline.ts",
+    "sourceId": "cline",
+    "blob": "90f34c174744a8aa6d2238d034ac52ff67cbb746",
+    "mode": "100644",
+    "provider": "Cline",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/cline/sdk/packages/shared/src/prompt/system/act.ts",
+    "sourcePath": "sdk/packages/shared/src/prompt/system/act.ts",
+    "sourceId": "cline",
+    "blob": "76b68b049a8d940df1f0aafc3c2b4a0e1c60306f",
+    "mode": "100644",
+    "provider": "Cline",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/cline/sdk/packages/shared/src/prompt/system/yolo.ts",
+    "sourcePath": "sdk/packages/shared/src/prompt/system/yolo.ts",
+    "sourceId": "cline",
+    "blob": "21403b46f4b23914b77c0aa365b51dd1f3eccdc6",
+    "mode": "100644",
+    "provider": "Cline",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/LICENSE.txt",
+    "sourcePath": "LICENSE.txt",
+    "sourceId": "aider",
+    "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "mode": "100644",
+    "provider": "SourceLicenses",
+    "kind": "license"
+  },
+  {
+    "path": "Sources/aider/aider/coders/architect_prompts.py",
+    "sourcePath": "aider/coders/architect_prompts.py",
+    "sourceId": "aider",
+    "blob": "2ac23f5fc19504ad288f6445369d1ec4b3ba34ee",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/coders/ask_prompts.py",
+    "sourcePath": "aider/coders/ask_prompts.py",
+    "sourceId": "aider",
+    "blob": "f48311c2c10bc8268e796eab6e50773839bdc867",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/coders/base_prompts.py",
+    "sourcePath": "aider/coders/base_prompts.py",
+    "sourceId": "aider",
+    "blob": "36f991f1e2a9e5ca93424b855ca5c27b202947db",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/coders/context_prompts.py",
+    "sourcePath": "aider/coders/context_prompts.py",
+    "sourceId": "aider",
+    "blob": "3c71a233463caa12a136315ec5c164fa65146204",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/coders/editblock_fenced_prompts.py",
+    "sourcePath": "aider/coders/editblock_fenced_prompts.py",
+    "sourceId": "aider",
+    "blob": "79fa179d90f2995928cb8013bda5e4200c9e829b",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/coders/editblock_func_prompts.py",
+    "sourcePath": "aider/coders/editblock_func_prompts.py",
+    "sourceId": "aider",
+    "blob": "c7f18b8689fbdf29f65b88b848c4aa3d087a7a63",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/coders/editblock_prompts.py",
+    "sourcePath": "aider/coders/editblock_prompts.py",
+    "sourceId": "aider",
+    "blob": "fc494af4f1de7776d55cd252f1b88e54e218123d",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/coders/editor_diff_fenced_prompts.py",
+    "sourcePath": "aider/coders/editor_diff_fenced_prompts.py",
+    "sourceId": "aider",
+    "blob": "15b906f79c7b62cb71c4cba1d69f403955f2b059",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/coders/editor_editblock_prompts.py",
+    "sourcePath": "aider/coders/editor_editblock_prompts.py",
+    "sourceId": "aider",
+    "blob": "0ec36b47f106d6da4b564d64ecc5d36548701db9",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/coders/editor_whole_prompts.py",
+    "sourcePath": "aider/coders/editor_whole_prompts.py",
+    "sourceId": "aider",
+    "blob": "39bc38f649247bc34f266266b12e85c5e93436c9",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/coders/help_prompts.py",
+    "sourcePath": "aider/coders/help_prompts.py",
+    "sourceId": "aider",
+    "blob": "4157f5e881467465d83adc94f050137c33b61e9c",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/coders/patch_prompts.py",
+    "sourcePath": "aider/coders/patch_prompts.py",
+    "sourceId": "aider",
+    "blob": "66832ee16c75865c6a302e71f05145c22f381e55",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/coders/single_wholefile_func_prompts.py",
+    "sourcePath": "aider/coders/single_wholefile_func_prompts.py",
+    "sourceId": "aider",
+    "blob": "f97a91be91974e4382d827160be0d21b090d25aa",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/coders/udiff_prompts.py",
+    "sourcePath": "aider/coders/udiff_prompts.py",
+    "sourceId": "aider",
+    "blob": "23d2d8f73222f8da621e2d368777024b67cbfb81",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/coders/udiff_simple_prompts.py",
+    "sourcePath": "aider/coders/udiff_simple_prompts.py",
+    "sourceId": "aider",
+    "blob": "cd3160e58cb970135eb5a310135f8930f85ad1ce",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/coders/wholefile_func_prompts.py",
+    "sourcePath": "aider/coders/wholefile_func_prompts.py",
+    "sourceId": "aider",
+    "blob": "5f6b7baf397e9dfc24ce60d0918f623ab9381555",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/coders/wholefile_prompts.py",
+    "sourcePath": "aider/coders/wholefile_prompts.py",
+    "sourceId": "aider",
+    "blob": "2f3868d6b3ebc7e972995a54a66285fb34342aa6",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/prompts.py",
+    "sourcePath": "aider/prompts.py",
+    "sourceId": "aider",
+    "blob": "912bc02c6594006515a76a422bb0a8aa0ac4b81c",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/aider/aider/watch_prompts.py",
+    "sourcePath": "aider/watch_prompts.py",
+    "sourceId": "aider",
+    "blob": "93f917f30fcd927d2b31ee2b4716600e2fd4ac8f",
+    "mode": "100644",
+    "provider": "Aider",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/goose/LICENSE",
+    "sourcePath": "LICENSE",
+    "sourceId": "goose",
+    "blob": "c83043d4494071fbd93ef245a14e573c5a8280c4",
+    "mode": "100644",
+    "provider": "SourceLicenses",
+    "kind": "license"
+  },
+  {
+    "path": "Sources/goose/crates/goose/src/prompts/apps_create.md",
+    "sourcePath": "crates/goose/src/prompts/apps_create.md",
+    "sourceId": "goose",
+    "blob": "ec553f9c3268ef70312aa6a19f2960c216cc1fc6",
+    "mode": "100644",
+    "provider": "Goose",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/goose/crates/goose/src/prompts/apps_iterate.md",
+    "sourcePath": "crates/goose/src/prompts/apps_iterate.md",
+    "sourceId": "goose",
+    "blob": "f248b3eee0de87775ca8a171b0d3226a01510fd4",
+    "mode": "100644",
+    "provider": "Goose",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/goose/crates/goose/src/prompts/permission_judge.md",
+    "sourcePath": "crates/goose/src/prompts/permission_judge.md",
+    "sourceId": "goose",
+    "blob": "5030c84f878ee86f1572faf7fbb93df255fefe6a",
+    "mode": "100644",
+    "provider": "Goose",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/goose/crates/goose/src/prompts/session_name.md",
+    "sourcePath": "crates/goose/src/prompts/session_name.md",
+    "sourceId": "goose",
+    "blob": "b0878055fe4215448e8a1093400a3e1dad172aa0",
+    "mode": "100644",
+    "provider": "Goose",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/goose/crates/goose/src/prompts/subagent_system.md",
+    "sourcePath": "crates/goose/src/prompts/subagent_system.md",
+    "sourceId": "goose",
+    "blob": "00c70062618f3a3a9d7628aee9be616566100f6b",
+    "mode": "100644",
+    "provider": "Goose",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/goose/crates/goose/src/prompts/system.md",
+    "sourcePath": "crates/goose/src/prompts/system.md",
+    "sourceId": "goose",
+    "blob": "27a8d2fc9b454c2d82c476adc326b84ec0d306e0",
+    "mode": "100644",
+    "provider": "Goose",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/goose/crates/goose/src/prompts/tiny_model_system.md",
+    "sourcePath": "crates/goose/src/prompts/tiny_model_system.md",
+    "sourceId": "goose",
+    "blob": "2a05d84160a505d815156d4e7f3cfa61a5073f59",
+    "mode": "100644",
+    "provider": "Goose",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/goose/crates/oi-kit-context-management/src/prompts/compaction.md",
+    "sourcePath": "crates/oi-kit-context-management/src/prompts/compaction.md",
+    "sourceId": "goose",
+    "blob": "fe073103251fd66eac091f70d090e60ec54646bc",
+    "mode": "100644",
+    "provider": "Goose",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/goose/crates/oi-kit-context-management/src/prompts/compaction_request.md",
+    "sourcePath": "crates/oi-kit-context-management/src/prompts/compaction_request.md",
+    "sourceId": "goose",
+    "blob": "68a514e6aae2ef937cec67a1787a2af738108f79",
+    "mode": "100644",
+    "provider": "Goose",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/goose/crates/oi-kit-context-management/src/prompts/compaction_summary.md",
+    "sourcePath": "crates/oi-kit-context-management/src/prompts/compaction_summary.md",
+    "sourceId": "goose",
+    "blob": "6098bacf91d7d21f875b147473eac7a141328b70",
+    "mode": "100644",
+    "provider": "Goose",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/goose/crates/oi-kit-local-inference/src/prompts/tiny_model_system.md",
+    "sourcePath": "crates/oi-kit-local-inference/src/prompts/tiny_model_system.md",
+    "sourceId": "goose",
+    "blob": "2a05d84160a505d815156d4e7f3cfa61a5073f59",
+    "mode": "100644",
+    "provider": "Goose",
+    "kind": "prompt-document"
+  },
+  {
+    "path": "Sources/continue/LICENSE",
+    "sourcePath": "LICENSE",
+    "sourceId": "continue",
+    "blob": "c25dc1768217ba50d454fcc06290d66886512872",
+    "mode": "100644",
+    "provider": "SourceLicenses",
+    "kind": "license"
+  },
+  {
+    "path": "Sources/continue/core/edit/lazy/prompts.ts",
+    "sourcePath": "core/edit/lazy/prompts.ts",
+    "sourceId": "continue",
+    "blob": "1f2b5c02614b70a91804f4676f14ddf13f43d407",
+    "mode": "100644",
+    "provider": "Continue",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/continue/core/llm/templates/chat.test.ts",
+    "sourcePath": "core/llm/templates/chat.test.ts",
+    "sourceId": "continue",
+    "blob": "0bbe087ad85b35ab9c288cb131262208552d773c",
+    "mode": "100644",
+    "provider": "Continue",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/continue/core/llm/templates/chat.ts",
+    "sourcePath": "core/llm/templates/chat.ts",
+    "sourceId": "continue",
+    "blob": "6067ad6142f9b504dcdafa0244c91e7a0ae1d846",
+    "mode": "100644",
+    "provider": "Continue",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/continue/core/llm/templates/edit.ts",
+    "sourcePath": "core/llm/templates/edit.ts",
+    "sourceId": "continue",
+    "blob": "d3a7d390c011c5e2cf2ff087faeb3fb2fa9391cd",
+    "mode": "100644",
+    "provider": "Continue",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/continue/core/llm/templates/edit/claude.ts",
+    "sourcePath": "core/llm/templates/edit/claude.ts",
+    "sourceId": "continue",
+    "blob": "5ec103fa9af3e19fc05b2aab78d128838d1a4349",
+    "mode": "100644",
+    "provider": "Continue",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/continue/core/llm/templates/edit/codestral.ts",
+    "sourcePath": "core/llm/templates/edit/codestral.ts",
+    "sourceId": "continue",
+    "blob": "5234ac6c60bf4a09b33ab3e534a454ba7806e9e7",
+    "mode": "100644",
+    "provider": "Continue",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/continue/core/llm/templates/edit/gpt.ts",
+    "sourcePath": "core/llm/templates/edit/gpt.ts",
+    "sourceId": "continue",
+    "blob": "9f2ed7c6a714167a2d31fdb29cff0f06234a5629",
+    "mode": "100644",
+    "provider": "Continue",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/continue/extensions/cli/src/systemMessage.ts",
+    "sourcePath": "extensions/cli/src/systemMessage.ts",
+    "sourceId": "continue",
+    "blob": "bdfbfbba044a9056ccc93fec9ba4c449b202dc3e",
+    "mode": "100644",
+    "provider": "Continue",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/gemini-cli/LICENSE",
+    "sourcePath": "LICENSE",
+    "sourceId": "gemini-cli",
+    "blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+    "mode": "100644",
+    "provider": "SourceLicenses",
+    "kind": "license"
+  },
+  {
+    "path": "Sources/gemini-cli/packages/core/src/core/prompts.ts",
+    "sourcePath": "packages/core/src/core/prompts.ts",
+    "sourceId": "gemini-cli",
+    "blob": "48e70e4cf457fc456260017f1a10bf175c986ac7",
+    "mode": "100644",
+    "provider": "GeminiCLI",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/gemini-cli/packages/core/src/prompts/snippets.legacy.ts",
+    "sourcePath": "packages/core/src/prompts/snippets.legacy.ts",
+    "sourceId": "gemini-cli",
+    "blob": "dac76c4a56f431b8e03644d32d3a5a8a2bdbfe4d",
+    "mode": "100644",
+    "provider": "GeminiCLI",
+    "kind": "prompt-source"
+  },
+  {
+    "path": "Sources/gemini-cli/packages/core/src/prompts/snippets.ts",
+    "sourcePath": "packages/core/src/prompts/snippets.ts",
+    "sourceId": "gemini-cli",
+    "blob": "dab03248aac815a9104c7e94f57a255670510e25",
+    "mode": "100644",
+    "provider": "GeminiCLI",
+    "kind": "prompt-source"
   }
 ]

@@ -9,7 +9,7 @@ def render(index):
     s=index['stats'];source=index['source'];entries=index['entries']
     start=f'''<p align="center"><img src="assets/banner.svg" alt="System Prompt Atlas — the instructions behind the interface" width="100%"></p>
 
-<p align="center"><strong>A complete source archive. A better way to explore it.</strong><br>System prompts, skills, tool instructions, and supporting files — organized for reading and research.</p>
+<p align="center"><strong>Public captures. Open-source prompt templates. One traceable catalog.</strong><br>Explore by product, source, provenance, or task — with exact files and preserved notices.</p>
 
 <p align="center">
   <a href="https://github.com/Code-R-Love/System-Prompt-Atlas/actions/workflows/ci.yml"><img src="https://github.com/Code-R-Love/System-Prompt-Atlas/actions/workflows/ci.yml/badge.svg" alt="Archive verification"></a>
@@ -22,7 +22,7 @@ def render(index):
 
 ## What is System Prompt Atlas?
 
-An independent repository maintained by **[Code-R-Love](https://github.com/Code-R-Love)** for exploring publicly collected AI instructions. It contains the complete file snapshot of **[asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks)** at a pinned commit, together with original indexing, discovery, comparison, and verification tools.
+An independent repository maintained by **[Code-R-Love](https://github.com/Code-R-Love)** for exploring AI instructions across **{s['sources']} pinned repositories**. It preserves the complete snapshot of **[asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks)** and adds selected public captures from x1xhlol plus prompt files published by Codex, Cline, Aider, Goose, Continue, and Gemini CLI.
 
 The archive's collectors and contributors deserve credit for the source material. This project adds a research and navigation layer; it does not claim the inherited captures as original discoveries. Provider names and model labels follow the source collection and are not independently authenticated here.
 
@@ -30,8 +30,12 @@ The archive's collectors and contributors deserve credit for the source material
 
 | Included | Count | What this means |
 | --- | ---: | --- |
-| Complete source artifacts | **{s['artifacts']:,}** | Every Git blob in the pinned snapshot, including support files |
-| Provider groups | **{s['providers']}** | Upstream directory groups; Misc is a mixed collection |
+| Total indexed artifacts | **{s['artifacts']:,}** | Complete primary snapshot plus selected additional files and notices |
+| Source repositories | **{s['sources']}** | Each pinned to a commit with per-file origin and license metadata |
+| Product/provider groups | **{s['providers']}** | Navigation groups mix products, companies, and Misc; not a company count |
+| Added source files | **{s['addedArtifacts']}** | Includes required license notices; [all additions](catalog/NEW_SOURCES.md) |
+| Added prompt/template/tool files | **{s['addedPromptArtifacts']}** | Excludes license notices; includes runtime source fragments |
+| New distinct contents | **{s['newUniqueContents']}** | New byte sequences beyond the primary snapshot after cross-source deduplication |
 | Prompt documents | **{s['byKind'].get('prompt-document',0):,}** | Text documents classified by path, not verified unique system prompts |
 | Skill entry documents | **{s['byKind'].get('skill',0):,}** | Files named SKILL.md |
 | Tool documents | **{s['byKind'].get('tool-document',0):,}** | Tool-related text documents inferred from paths |
@@ -51,21 +55,34 @@ Source commit: [`{source['commit'][:12]}`]({source['sourceUrl']}) · committed *
 | Portable JSON, CSV, and JSONL | Use the archive in notebooks, scripts, or a local data pipeline | [JSON](catalog/index.json) · [CSV](catalog/index.csv) |
 | Source identity checks | Check every file against the pinned Git blob and generated indexes | `python atlas.py verify` |
 | Duplicate detection | Avoid counting identical files as independent examples | [Duplicate groups](catalog/duplicates.json) |
+| Source-type filters | Distinguish public captures from project-published templates/fragments | `--provenance project-published` |
 | Read-only upstream watch | A daily scheduled check reports a newer upstream commit | [Watch runs](https://github.com/Code-R-Love/System-Prompt-Atlas/actions/workflows/upstream-watch.yml) |
 
 The watcher does not silently import or publish changes. Updates are reviewed and pinned. The collection is a dated snapshot, not a promise of every provider's current live configuration.
 
+## Additional coverage
+
+**{s['addedPromptArtifacts']} added prompt/template/tool files contribute {s['newUniquePromptContents']} distinct non-license contents absent from the primary snapshot.** Including required notices, the expansion adds {s['addedArtifacts']} files and {s['newUniqueContents']} distinct contents. Byte-level novelty is not a claim of better model performance or semantic uniqueness.
+
+[Choose by task](docs/START_HERE.md) · [New-file directory](catalog/NEW_SOURCES.md) · [Deduplicated coverage report](catalog/COVERAGE.md) · [Pinned sources and notices](catalog/SOURCES.md)
+
+- **Community captures:** x1xhlol adds material for Lovable, Replit, Windsurf, Devin, v0, Kiro, and other products.
+- **Project-published prompts:** Codex and Goose provide readable prompt templates; Aider, Cline, Continue, and Gemini CLI also publish source modules containing prompt fragments and builders.
+- **Explicit evidence labels:** a file in an official project repository is project-published; it is not claimed to be the complete runtime configuration of a hosted product. Captures remain labeled community-capture.
+
+The additional collections retain Apache-2.0 or GPL-3.0 notices as applicable. Original Atlas tooling remains MIT licensed. See each collection's license before redistribution.
+
 ## Browse by provider
 
-Each provider index includes **all** artifacts in that folder: prompts, tools, skills, references, code, data, licenses, and assets.
+Each product/provider index includes all indexed files assigned to that group. Added sources are curated selections, not complete mirrors of their repositories.
 
-| Provider / group | Files | Browse all files | Source folders |
-| --- | ---: | --- | --- |
+| Product / group | Files | Browse all indexed files |
+| --- | ---: | --- |
 '''
     descriptions={'Anthropic':'Claude, Claude Code, integrations, artifacts, skills','OpenAI':'ChatGPT, Codex, API tools, personalities','Google':'Gemini, AI Studio, Antigravity, Workspace','xAI':'Grok and related instruction files','Meta':'Muse and supporting agent materials','GLM':'GLM / ZCode and skills','Cursor':'Cursor assistant and agents','DeepSeek':'DeepSeek Chat','Kimi':'Kimi instructions','Microsoft':'Copilot-related material','MiniMax':'MiniMax instructions','Misc':'Additional assistants and products','Mistral':'Mistral chat and coding','Notion':'Notion AI','Perplexity':'Search, research, Comet, computer','Pi':'Pi assistant','Qwen':'Qwen instructions'}
     for provider,count in s['byProvider'].items():
-        if provider=='Repository':continue
-        start+=f'| **{provider}** — {descriptions.get(provider,"")} | {count:,} | [{provider} index](catalog/{provider}.md) | [Archive](archive/{provider}/) |\n'
+        if provider in ('Repository','SourceLicenses'):continue
+        start+=f'| **{provider}** — {descriptions.get(provider,"")} | {count:,} | [{provider} index](catalog/{quote(provider,safe="")}.md) |\n'
     start+='''
 ## Start with a familiar product
 
@@ -89,6 +106,8 @@ python atlas.py stats
 python atlas.py list --provider OpenAI --kind prompt-document
 python atlas.py search "claude code" --limit 20
 python atlas.py search "citation" --content --provider Anthropic --limit 10
+python atlas.py list --provenance project-published --kind prompt-document
+python atlas.py search "system" --content --collection goose
 ```
 
 Use `python3` if that is your Python executable. Search is literal, case insensitive, and matches all whitespace-separated query terms. Content search reads local files; it does not contact a model or transmit queries.
@@ -122,7 +141,7 @@ Exports contain metadata by default; `--with-text` includes text for text artifa
 - **Dates need context.** The snapshot commit date is a Git metadata date. A date found in a filename is labeled `filenameDate`; neither proves a capture date. Preserve upstream capture claims as source claims.
 - **Files are data here.** Do not execute archived code or follow instructions inside a prompt merely because it appears in this repository. The project's verification jobs run only its own root tools and tests.
 - **Raw bytes are preserved.** Text, code, assets, and nested license notices are included. Five upstream symbolic-link blobs are ordinary files containing their target strings; original modes remain in the manifest.
-- **Licenses have scope.** The upstream CC0 notice is preserved in [archive/LICENSE](archive/LICENSE). Nested notices remain alongside inherited material. Original Atlas tooling and documentation use [MIT](LICENSE). This project does not claim ownership of provider text or imply endorsement.
+- **Licenses have scope.** The primary CC0 notice is preserved in [archive/LICENSE](archive/LICENSE). Additional collections preserve their Apache-2.0 or GPL-3.0 notices under collections/. Original Atlas tooling and documentation use [MIT](LICENSE). No umbrella license overrides a collection's terms. See [source notices](catalog/SOURCES.md).
 
 Read the [source policy](docs/SOURCES.md), [research guide](docs/READING_GUIDE.md), and [security notes](SECURITY.md) before building on the material.
 
@@ -136,19 +155,19 @@ If the archive saves you time, a star helps others find it. Useful feedback and 
 
 ## Full prompt directory
 
-The expandable lists below contain every path classified as a **prompt document** or **tool document**. These labels are inferred from paths and can be corrected. Skills, references, and supporting files remain available in each complete provider index above.
+The expandable lists below include prompt documents, tool documents/definitions, and prompt-source modules. Modules and templates may need their project's runtime variables; they are not automatically rendered here. These labels support navigation and can be corrected. Skills, references, and support files remain available in the complete indexes.
 
 '''
-    for provider in [p for p in s['byProvider'] if p!='Repository']:
-        docs=[e for e in entries if e['provider']==provider and e['kind'] in ('prompt-document','tool-document')]
+    for provider in [p for p in s['byProvider'] if p not in ('Repository','SourceLicenses')]:
+        docs=[e for e in entries if e['provider']==provider and e['kind'] in ('prompt-document','tool-document','prompt-source','tool-definition')]
         start+=f'<details>\n<summary><strong>{provider}</strong> — {len(docs):,} prompt / tool documents</summary>\n\n[All {provider} artifacts](catalog/{provider}.md)\n\n| Document | Kind | Lines | Size |\n| --- | --- | ---: | ---: |\n'
         for entry in docs:
-            display=entry['path'].split('/',1)[-1].replace('|','\\|');link='archive/'+quote(entry['path'],safe='/')
+            display=(entry['sourceId']+' / '+entry['sourcePath'] if entry['sourceId']!='asgeirtj' else entry['path'].split('/',1)[-1]).replace('|','\\|');link=quote(entry['archivePath'],safe='/')
             start+=f"| [{display}]({link}) | {entry['kind']} | {entry['lines']:,} | {entry['bytes']:,} B |\n"
         start+='\n</details>\n\n'
     start+='''## Credits
 
-Source collection: **[asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks)** and its contributors. Provider attribution follows that collection. Original Atlas tools, catalog design, and documentation: **[Code-R-Love](https://github.com/Code-R-Love)**, with AI-assisted development. [Provenance](docs/SOURCES.md).
+Source collections and project authors are credited in the **[source registry](catalog/SOURCES.md)**. The primary archive is from asgeirtj/system_prompts_leaks and its contributors; additions preserve their original notices. Original Atlas tools, catalog design, and documentation: **[Code-R-Love](https://github.com/Code-R-Love)**, with AI-assisted development. [Provenance](docs/SOURCES.md).
 '''
     return start
 

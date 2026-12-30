@@ -1,6 +1,6 @@
 # Anthropic — artifact index
 
-1,611 source artifacts. [Complete catalog](README.md) · [Source and limits](../docs/SOURCES.md)
+1,621 source artifacts. [Complete catalog](README.md) · [Source and limits](../docs/SOURCES.md)
 
 Artifact kinds are path-based navigation labels, not independent verification of origin. `filenameDate` is a date found in a filename, not a verified capture or modification date.
 
@@ -1617,3 +1617,13 @@ Artifact kinds are path-based navigation labels, not independent verification of
 | [Anthropic/tools/web-fetch-tool.md](../archive/Anthropic/tools/web-fetch-tool.md) | tool-document | 2,981 B | `423ebf0ae5d81b70` |
 | [Anthropic/tools/web-search-tool.md](../archive/Anthropic/tools/web-search-tool.md) | tool-document | 7,532 B | `84f27588f71f5d1d` |
 | [Anthropic/visualize.md](../archive/Anthropic/visualize.md) | prompt-document | 124,194 B | `35d3b09cf3323855` |
+| [Sources/x1xhlol/Anthropic/Claude Code 2.0.txt](../collections/x1xhlol/Anthropic/Claude%20Code%202.0.txt) | prompt-document | 57,324 B | `fa68bf0725ea28b0` |
+| [Sources/x1xhlol/Anthropic/Claude Code/Prompt.txt](../collections/x1xhlol/Anthropic/Claude%20Code/Prompt.txt) | prompt-document | 13,019 B | `fc1762cc057708a4` |
+| [Sources/x1xhlol/Anthropic/Claude Code/Tools.json](../collections/x1xhlol/Anthropic/Claude%20Code/Tools.json) | tool-definition | 48,962 B | `455e51b016043451` |
+| [Sources/x1xhlol/Anthropic/Claude Fable 5.txt](../collections/x1xhlol/Anthropic/Claude%20Fable%205.txt) | prompt-document | 119,995 B | `b297c173695ce2fe` |
+| [Sources/x1xhlol/Anthropic/Claude for Chrome/Prompt.txt](../collections/x1xhlol/Anthropic/Claude%20for%20Chrome/Prompt.txt) | prompt-document | 43,595 B | `bcc6bc2a70ba9ddc` |
+| [Sources/x1xhlol/Anthropic/Claude for Chrome/Tools.json](../collections/x1xhlol/Anthropic/Claude%20for%20Chrome/Tools.json) | tool-definition | 24,056 B | `689697eaf3cbe639` |
+| [Sources/x1xhlol/Anthropic/Claude Sonnet 4.6.txt](../collections/x1xhlol/Anthropic/Claude%20Sonnet%204.6.txt) | prompt-document | 98,989 B | `ee5711dcccead926` |
+| [Sources/x1xhlol/Anthropic/Claude Sonnet 5 Tools.txt](../collections/x1xhlol/Anthropic/Claude%20Sonnet%205%20Tools.txt) | prompt-document | 33,246 B | `a64bcd4f96078c56` |
+| [Sources/x1xhlol/Anthropic/Claude Sonnet 5.txt](../collections/x1xhlol/Anthropic/Claude%20Sonnet%205.txt) | prompt-document | 55,746 B | `8998fff0880bc3a8` |
+| [Sources/x1xhlol/Anthropic/Sonnet 4.5 Prompt.txt](../collections/x1xhlol/Anthropic/Sonnet%204.5%20Prompt.txt) | prompt-document | 43,200 B | `4472e272f4cee7a9` |

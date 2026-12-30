@@ -2,5 +2,6 @@
 archive/** -text
 archive/** linguist-vendored=true
 catalog/** linguist-generated=true
+collections/** -text linguist-vendored=true
 *.png binary
 *.woff2 binary

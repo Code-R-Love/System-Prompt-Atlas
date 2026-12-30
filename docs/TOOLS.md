@@ -21,7 +21,7 @@ The CLI uses UTF-8 output. Empty search terms are rejected. Binary files cannot 
 
 ## Machine-readable catalog
 
-`catalog/index.json` contains schemaVersion, source, stats, entries, and duplicates. `catalog/index.csv` is the flattened artifact metadata. `catalog/duplicates.json` groups identical bytes.
+`catalog/index.json` schemaVersion 2 contains source (the preserved primary source record), sources (all registered source records), stats, entries, and duplicates. Version 2 adds sourceId, sourceRepository, sourceType, sourceLicense, and sourcePath to every artifact. Existing primary path-derived IDs remain stable. `catalog/index.csv` flattens these fields; `catalog/duplicates.json` groups identical bytes.
 
 | Field | Meaning |
 | --- | --- |
@@ -50,3 +50,15 @@ python -m unittest discover -s tests -v
 ```
 
 The index is deterministic for a fixed source record and file snapshot. An import record includes its actual import time; regenerating the catalog does not change that timestamp. The root README and banner are generated from catalog counts. Manual prose changes should be made in scripts/build_readme.py, then regenerated.
+
+## Source-aware discovery in 1.1
+
+List, search, and export accept `--collection SOURCE_ID` and `--provenance community-capture|project-published`. Both combine with provider, kind, and uniqueness filters. Unknown source IDs fail with an error. `show --source` retains its original meaning: print an artifact's metadata rather than its body.
+
+```sh
+python atlas.py list --collection aider --kind prompt-source
+python atlas.py list --provenance project-published --kind prompt-document
+python atlas.py search "system" --content --collection goose
+```
+
+Kinds prompt-source and tool-definition identify selected modules containing prompt strings/builders and structured tool definitions. They are not necessarily standalone system messages. Virtual paths beginning Sources/ID/ map to collections/ID/; archivePath always gives the actual checkout path. Source URLs use the artifact's own repository, commit, and original path. JSON exports include all source records; preserve applicable notices when redistributing content exports.

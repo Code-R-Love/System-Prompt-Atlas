@@ -36,5 +36,17 @@ class ImportTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'synthetic validation failure'):sync.import_snapshot(self.cache,self.sha,self.root)
         self.assertEqual((self.root/'archive/old.txt').read_text(),'Preserve me');self.assertFalse((self.root/'catalog').exists())
         self.assertFalse(list((self.root/'.local').glob('snapshot-*')))
+    def test_primary_refresh_keeps_additional_collections_and_their_sources(self):
+        from atlaslib import safe_archive_path,write_catalog
+        import hashlib
+        with redirect_stdout(io.StringIO()):sync.import_snapshot(self.cache,self.sha,self.root)
+        data=b'Independent source template.\n';path='Sources/extra/system.md';target=safe_archive_path(self.root,path);target.parent.mkdir(parents=True);target.write_bytes(data)
+        manifest=json.loads((self.root/'sources/manifest.json').read_text());manifest.append({'path':path,'sourcePath':'system.md','sourceId':'extra','provider':'ExtraAgent','kind':'prompt-document','mode':'100644','blob':hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()})
+        (self.root/'sources/manifest.json').write_text(json.dumps(manifest))
+        registry={'schemaVersion':1,'collections':[{'id':'extra','repository':'example/extra','commit':'f'*40,'sourceType':'project-published','license':'Apache-2.0'}]}
+        (self.root/'sources/collections.json').write_text(json.dumps(registry));write_catalog(self.root)
+        with redirect_stdout(io.StringIO()):index=sync.import_snapshot(self.cache,self.sha,self.root)
+        self.assertEqual(target.read_bytes(),data);self.assertEqual(index['stats']['artifacts'],5);self.assertEqual(index['stats']['sources'],2)
+        self.assertEqual(json.loads((self.root/'sources/collections.json').read_text()),registry)
 
 if __name__=='__main__':unittest.main()

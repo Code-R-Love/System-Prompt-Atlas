@@ -1,6 +1,6 @@
 # Perplexity — artifact index
 
-8 source artifacts. [Complete catalog](README.md) · [Source and limits](../docs/SOURCES.md)
+9 source artifacts. [Complete catalog](README.md) · [Source and limits](../docs/SOURCES.md)
 
 Artifact kinds are path-based navigation labels, not independent verification of origin. `filenameDate` is a date found in a filename, not a verified capture or modification date.
 
@@ -14,3 +14,4 @@ Artifact kinds are path-based navigation labels, not independent verification of
 | [Perplexity/perplexity-search.md](../archive/Perplexity/perplexity-search.md) | prompt-document | 33,692 B | `97b7410b9c076ccc` |
 | [Perplexity/skills/model-council/SKILL.md](../archive/Perplexity/skills/model-council/SKILL.md) | skill | 10,811 B | `ee415577ea6c105c` |
 | [Perplexity/voice-assistant.md](../archive/Perplexity/voice-assistant.md) | prompt-document | 2,082 B | `08113522a8f0f73d` |
+| [Sources/x1xhlol/Perplexity/Prompt.txt](../collections/x1xhlol/Perplexity/Prompt.txt) | prompt-document | 9,585 B | `445d666f34918421` |

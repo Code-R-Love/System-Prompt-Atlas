@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "collections": [
+    {
+      "id": "x1xhlol",
+      "repository": "x1xhlol/system-prompts-and-models-of-ai-tools",
+      "commit": "162db92f54d717d8ebd12292e155aeef32bb4b3c",
+      "defaultBranch": "main",
+      "sourceType": "community-capture",
+      "license": "GPL-3.0",
+      "selectionNotes": "Selected prompt text, runtime prompt templates/fragments, tool definitions, and applicable license notices. Not a full source-tree mirror. No source code is executed.",
+      "commitDate": "2026-10-12T15:19:01Z",
+      "importedAt": "2026-12-30T20:49:22+00:00",
+      "sourceUrl": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/tree/162db92f54d717d8ebd12292e155aeef32bb4b3c",
+      "licensePaths": [
+        "collections/x1xhlol/LICENSE.md"
+      ]
+    },
+    {
+      "id": "codex",
+      "repository": "openai/codex",
+      "commit": "cfbdbdcc4a6308425c91e70d30fca332f1bdd530",
+      "defaultBranch": "main",
+      "sourceType": "project-published",
+      "license": "Apache-2.0",
+      "selectionNotes": "Selected prompt text, runtime prompt templates/fragments, tool definitions, and applicable license notices. Not a full source-tree mirror. No source code is executed.",
+      "commitDate": "2026-12-28T16:19:28Z",
+      "importedAt": "2026-12-30T20:49:24+00:00",
+      "sourceUrl": "https://github.com/openai/codex/tree/cfbdbdcc4a6308425c91e70d30fca332f1bdd530",
+      "licensePaths": [
+        "collections/codex/LICENSE",
+        "collections/codex/NOTICE"
+      ]
+    },
+    {
+      "id": "cline",
+      "repository": "cline/cline",
+      "commit": "9989d14323e87ca176c90916100e9437751b9129",
+      "defaultBranch": "main",
+      "sourceType": "project-published",
+      "license": "Apache-2.0",
+      "selectionNotes": "Selected prompt text, runtime prompt templates/fragments, tool definitions, and applicable license notices. Not a full source-tree mirror. No source code is executed.",
+      "commitDate": "2026-12-16T19:26:01Z",
+      "importedAt": "2026-12-30T20:49:25+00:00",
+      "sourceUrl": "https://github.com/cline/cline/tree/9989d14323e87ca176c90916100e9437751b9129",
+      "licensePaths": [
+        "collections/cline/LICENSE",
+        "collections/cline/sdk/packages/shared/LICENSE",
+        "collections/cline/sdk/packages/core/LICENSE"
+      ]
+    },
+    {
+      "id": "aider",
+      "repository": "Aider-AI/aider",
+      "commit": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+      "defaultBranch": "main",
+      "sourceType": "project-published",
+      "license": "Apache-2.0",
+      "selectionNotes": "Selected prompt text, runtime prompt templates/fragments, tool definitions, and applicable license notices. Not a full source-tree mirror. No source code is executed.",
+      "commitDate": "2026-05-22T14:02:20Z",
+      "importedAt": "2026-12-30T20:49:48+00:00",
+      "sourceUrl": "https://github.com/Aider-AI/aider/tree/5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+      "licensePaths": [
+        "collections/aider/LICENSE.txt"
+      ]
+    },
+    {
+      "id": "goose",
+      "repository": "aaif-goose/goose",
+      "commit": "250d77def390b48065d22aa8841e1404361b69d8",
+      "defaultBranch": "main",
+      "sourceType": "project-published",
+      "license": "Apache-2.0",
+      "selectionNotes": "Selected prompt text, runtime prompt templates/fragments, tool definitions, and applicable license notices. Not a full source-tree mirror. No source code is executed.",
+      "commitDate": "2026-12-24T16:35:10Z",
+      "importedAt": "2026-12-30T20:49:50+00:00",
+      "sourceUrl": "https://github.com/aaif-goose/goose/tree/250d77def390b48065d22aa8841e1404361b69d8",
+      "licensePaths": [
+        "collections/goose/LICENSE"
+      ]
+    },
+    {
+      "id": "continue",
+      "repository": "continuedev/continue",
+      "commit": "5522c6f44ca0ac3528b37244818fbfa39b5af470",
+      "defaultBranch": "main",
+      "sourceType": "project-published",
+      "license": "Apache-2.0",
+      "selectionNotes": "Selected prompt text, runtime prompt templates/fragments, tool definitions, and applicable license notices. Not a full source-tree mirror. No source code is executed.",
+      "commitDate": "2026-07-21T04:00:09Z",
+      "importedAt": "2026-12-30T20:49:52+00:00",
+      "sourceUrl": "https://github.com/continuedev/continue/tree/5522c6f44ca0ac3528b37244818fbfa39b5af470",
+      "licensePaths": [
+        "collections/continue/LICENSE"
+      ]
+    },
+    {
+      "id": "gemini-cli",
+      "repository": "google-gemini/gemini-cli",
+      "commit": "1d1e2a8ec4a3f062042beefc1992f8150b894a7b",
+      "defaultBranch": "main",
+      "sourceType": "project-published",
+      "license": "Apache-2.0",
+      "selectionNotes": "Selected prompt text, runtime prompt templates/fragments, tool definitions, and applicable license notices. Not a full source-tree mirror. No source code is executed.",
+      "commitDate": "2026-12-30T20:04:31Z",
+      "importedAt": "2026-12-30T20:49:53+00:00",
+      "sourceUrl": "https://github.com/google-gemini/gemini-cli/tree/1d1e2a8ec4a3f062042beefc1992f8150b894a7b",
+      "licensePaths": [
+        "collections/gemini-cli/LICENSE"
+      ]
+    }
+  ]
+}

@@ -27,6 +27,26 @@ The upstream root license is CC0-1.0 and is preserved unmodified in [archive/LIC
 
 ## Adding or updating sources
 
-New sources need an explicit source URL, a pinned revision or dated capture, applicable notices, and a reviewable explanation. Do not add credentials, private conversations, personal account exports, or instructions for extracting material from live services. The initial project imports only this public, pinned source collection.
+New sources need an explicit source URL, a pinned revision or dated capture, applicable notices, and a reviewable explanation. Do not add credentials, private conversations, personal account exports, or instructions for extracting material from live services. Version 1.1 adds curated selections from seven further public repositories; the primary snapshot remains complete and unchanged.
 
-The scheduled upstream watcher is read-only. A newer upstream commit does not automatically replace the published archive. A maintainer reviews the source and imports a full SHA, checks coverage and identities, regenerates metadata, and reviews a diff before publication. Existing local snapshots are backed up before replacement. See [MAINTAINING.md](MAINTAINING.md).
+The scheduled upstream watcher is read-only and checks every registered source. A newer source commit does not automatically replace published data. A maintainer reviews the selection and full SHA, checks identities, regenerates metadata, and reviews a diff before publication. Existing local snapshots are backed up before replacement. See [MAINTAINING.md](MAINTAINING.md).
+
+## Additional collections in 1.1
+
+The registry is [sources/collections.json](../sources/collections.json). The reviewed selection is [sources/additions-plan.json](../sources/additions-plan.json). Files live under collections/SOURCE_ID/ with original relative paths; catalog identifiers use a virtual Sources/SOURCE_ID/ prefix so existing IDs remain stable.
+
+| Source | Provenance | Selected material | Preserved terms |
+| --- | --- | --- | --- |
+| x1xhlol/system-prompts-and-models-of-ai-tools | community-capture | Text prompts and JSON tool definitions | GPL-3.0 |
+| openai/codex | project-published | Markdown instructions/templates and notices | Apache-2.0 |
+| cline/cline | project-published | Prompt string/builder source modules, root and package notices | Apache-2.0 |
+| Aider-AI/aider | project-published | Coder, chat, and watch prompt modules | Apache-2.0 |
+| aaif-goose/goose | project-published | System, subagent, compaction, and related templates | Apache-2.0 |
+| continuedev/continue | project-published | Chat/edit templates and system-message source | Apache-2.0 |
+| google-gemini/gemini-cli | project-published | Core prompt/snippet source modules | Apache-2.0 |
+
+These are selected files, not complete source-tree mirrors. Project-published does not mean a static file is the complete rendered runtime prompt. No selected module is executed by Atlas. Every file records its source ID, repository, source type, license label, original path, original blob identity, and commit-pinned URL. License notices are separate indexed files and do not count as added prompt/template/tool files.
+
+Collections retain their own notices; Atlas does not replace GPL-3.0 or Apache-2.0 terms with MIT. Complete unmodified selected files and pinned original repositories are supplied. Original Atlas tooling is separate. Review preserved terms before redistributing exports. No provider endorsement or third-party rights-clearance claim is made.
+
+See [notices](../catalog/SOURCES.md), the [additions directory](../catalog/NEW_SOURCES.md), and [coverage report](../catalog/COVERAGE.md). New-content counts compare exact bytes against the primary snapshot and across additions; they do not establish semantic novelty or better model output.
