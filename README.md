@@ -955,4 +955,4 @@ The expandable lists below contain every path classified as a **prompt document*
 
 ## Credits
 
-Source collection: **[asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks)** and its contributors. Provider attribution follows that collection. Original Atlas tools, catalog design, and documentation: **[Code-R-Love](https://github.com/Code-R-Love)**, with AI-assisted development. [Provenance](docs/SOURCES.md).
+Source collection: Provider attribution follows that collection. Original Atlas tools, catalog design, and documentation: **[Code-R-Love](https://github.com/Code-R-Love)**
