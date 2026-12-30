@@ -167,7 +167,7 @@ The expandable lists below include prompt documents, tool documents/definitions,
         start+='\n</details>\n\n'
     start+='''## Credits
 
-Source collections and project authors are credited in the **[source registry](catalog/SOURCES.md)**. The primary archive is from asgeirtj/system_prompts_leaks and its contributors; additions preserve their original notices. Original Atlas tools, catalog design, and documentation: **[Code-R-Love](https://github.com/Code-R-Love)**, with AI-assisted development. [Provenance](docs/SOURCES.md).
+Original Atlas tools, catalog design, and documentation: **[Code-R-Love](https://github.com/Code-R-Love)**.
 '''
     return start
 
