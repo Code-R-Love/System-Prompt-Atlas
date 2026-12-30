@@ -1,0 +1,6 @@
+* text=auto eol=lf
+archive/** -text
+archive/** linguist-vendored=true
+catalog/** linguist-generated=true
+*.png binary
+*.woff2 binary

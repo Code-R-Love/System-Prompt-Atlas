@@ -1,0 +1,16 @@
+name: Metadata or navigation correction
+description: Correct an index label, broken link, or source record.
+body:
+  - type: input
+    id: artifact
+    attributes:
+      label: Artifact path or ID
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Proposed correction and supporting evidence
+      description: Keep source claims separate from facts you independently checked.
+    validations:
+      required: true

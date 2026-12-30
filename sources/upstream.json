@@ -1,0 +1,11 @@
+{
+  "repository": "asgeirtj/system_prompts_leaks",
+  "commit": "b805324127e6ba43fda2d1d39b4c8633d6ffe3dd",
+  "commitDate": "2026-12-27T07:16:04Z",
+  "importedAt": "2026-12-30T08:57:18+00:00",
+  "sourceUrl": "https://github.com/asgeirtj/system_prompts_leaks/tree/b805324127e6ba43fda2d1d39b4c8633d6ffe3dd",
+  "licenseFile": "archive/LICENSE",
+  "licenseLabel": "Upstream CC0-1.0; nested notices retained",
+  "symlinkPolicy": "Git symlink blobs stored as ordinary target-text files; original modes recorded",
+  "authenticity": "Upstream-reported material; not independently authenticated by this project"
+}

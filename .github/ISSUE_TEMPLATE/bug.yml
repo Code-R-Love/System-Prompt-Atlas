@@ -1,0 +1,16 @@
+name: Tool bug
+description: Report a reproducible issue in Atlas tools.
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Command, synthetic input, expected result, and actual result
+      description: Remove private text and credentials.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Python version and operating system
+    validations:
+      required: true
